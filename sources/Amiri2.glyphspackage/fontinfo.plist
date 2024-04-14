@@ -6839,7 +6839,7 @@ date = "2010-05-07 21:08:01 +0000";
 designer = "Khaled Hosny";
 designerURL = "https://khaledhosny.com";
 disablesAutomaticAlignment = 1;
-familyName = Amiri;
+familyName = "Amiri 2";
 fontMaster = (
 {
 ascender = 1124;
@@ -6931,6 +6931,6 @@ unitsPerEm = 1000;
 userData = {
 GSDontShowVersionAlert = 1;
 };
-versionMajor = 1;
+versionMajor = 0;
 versionMinor = 0;
 }
