@@ -2265,9 +2265,6 @@ key = vendorID;
 value = ALIF;
 }
 );
-settings = {
-disablesAutomaticAlignment = 1;
-};
 unitsPerEm = 1000;
 userData = {
 GSDontShowVersionAlert = 1;
