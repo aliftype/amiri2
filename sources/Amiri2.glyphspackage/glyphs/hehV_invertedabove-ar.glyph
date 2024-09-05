@@ -8,7 +8,8 @@ shapes = (
 ref = "hehDoachashmee-ar";
 },
 {
-pos = (342,337);
+anchor = VAbove;
+pos = (342,-34);
 ref = "vinvertedabove-ar";
 }
 );
