@@ -1,5 +1,1 @@
-fonttools[lxml]
-pcpp
-ufo2ft[pathops]
-ufoLib2
-glyphsLib
+fontmake
