@@ -12,7 +12,6 @@ DOC=documentation
 FONTS=$(NAME)-Regular $(NAME)-Bold
 DIST=$(NAME)-$(VERSION)
 
-BUILD=${SCRIPTSDIR}/build.py
 PY ?= python
 
 TTF=$(FONTS:%=${FONTSDIR}/%.ttf)
@@ -20,25 +19,28 @@ HTML=$(DOC)/Documentation-Arabic.html
 
 export SOURCE_DATE_EPOCH ?= 0
 
+.SECONDARY:
+
 all: ttf
 
 ttf: $(TTF)
 doc: $(HTML)
 
-$(BUILDDIR)/$(NAME).designspace: $(SRC)/$(NAME).glyphspackage
+$(BUILDDIR)/%.glyphspackage: $(SRC)/%.glyphspackage
+	@echo "   PREPARE  $(@F)"
+	@mkdir -p $(BUILDDIR)
+	@$(PY) $(SCRIPTSDIR)/setversion.py $< $@ $(VERSION)
+
+$(BUILDDIR)/%.designspace: $(BUILDDIR)/%.glyphspackage
 	@echo "   UFO	$@"
-	@glyphs2ufo --minimal --generate-GDEF --no-preserve-glyphsapp-metadata --output-dir=$(BUILDDIR) $<
+	@$(PY) -m glyphsLib glyphs2ufo --minimal --generate-GDEF --no-preserve-glyphsapp-metadata --output-dir=$(BUILDDIR) $<
 
 $(BUILDDIR)/%.ufo: $(BUILDDIR)/$(NAME).designspace
 	@echo "   UFO	$@"
 
-${FONTSDIR}/$(NAME)-Regular.ttf: $(BUILDDIR)/$(NAME)-Regular.ufo $(BUILD)
+${FONTSDIR}/%.ttf: $(BUILDDIR)/%.ufo
 	@echo "   GEN	$@"
-	@$(PY) $(BUILD) --input $< --output $@ --version $(VERSION)
-
-${FONTSDIR}/$(NAME)-Bold.ttf: $(BUILDDIR)/$(NAME)-Bold.ufo $(BUILD)
-	@echo "   GEN	$@"
-	@$(PY) $(BUILD) --input $< --output $@ --version $(VERSION)
+	@$(PY) -m fontmake $< --output ttf --output-path=$@ --verbose=WARNING
 
 $(DOC)/Documentation-Arabic.html: $(DOC)/Documentation-Arabic.md
 	@echo "   GEN	$@"
