@@ -10,7 +10,8 @@ shapes = (
 ref = "noonghunna-ar";
 },
 {
-pos = (269,337);
+anchor = VAbove;
+pos = (269,24);
 ref = "vinvertedabove-ar";
 }
 );
@@ -23,7 +24,8 @@ shapes = (
 ref = "noonghunna-ar";
 },
 {
-pos = (269,337);
+anchor = VAbove;
+pos = (269,24);
 ref = "vinvertedabove-ar";
 }
 );
