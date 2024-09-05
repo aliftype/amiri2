@@ -8,7 +8,8 @@ shapes = (
 ref = "behDotless-ar";
 },
 {
-pos = (461,337);
+anchor = VAbove;
+pos = (461,-39);
 ref = "vabove-ar";
 }
 );
@@ -21,7 +22,8 @@ shapes = (
 ref = "behDotless-ar";
 },
 {
-pos = (461,337);
+anchor = VAbove;
+pos = (461,-39);
 ref = "vabove-ar";
 }
 );

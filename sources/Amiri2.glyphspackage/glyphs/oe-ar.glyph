@@ -22,7 +22,8 @@ shapes = (
 ref = "waw-ar";
 },
 {
-pos = (210,337);
+anchor = VAbove;
+pos = (243,-53);
 ref = "vabove-ar";
 }
 );
