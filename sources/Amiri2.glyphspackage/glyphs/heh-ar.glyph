@@ -22,6 +22,10 @@ pos = (200,-327);
 {
 name = TwoDotsAbove;
 pos = (125,532);
+},
+{
+name = VAbove;
+pos = (180,532);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -108,6 +112,10 @@ pos = (200,-327);
 {
 name = TwoDotsAbove;
 pos = (125,532);
+},
+{
+name = VAbove;
+pos = (180,532);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

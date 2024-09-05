@@ -22,6 +22,7 @@ shapes = (
 ref = "heh-ar";
 },
 {
+anchor = HamzaAbove;
 pos = (180,68);
 ref = "hamzaabove-ar";
 }

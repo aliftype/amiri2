@@ -16,6 +16,10 @@ name = TashkilBelow;
 pos = (461,-127);
 },
 {
+name = VAbove;
+pos = (312,771);
+},
+{
 name = exit;
 pos = (0,187);
 }
@@ -43,6 +47,10 @@ pos = (0,801);
 {
 name = TashkilBelow;
 pos = (461,-127);
+},
+{
+name = VAbove;
+pos = (312,771);
 },
 {
 name = exit;
