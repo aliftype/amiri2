@@ -2,24 +2,6 @@
 glyphname = "ae-ar.fina.KafHeh";
 layers = (
 {
-anchors = (
-{
-name = HamzaAbove;
-pos = (83,425);
-},
-{
-name = TashkilAbove;
-pos = (161,801);
-},
-{
-name = TashkilBelow;
-pos = (195,-327);
-},
-{
-name = VAbove;
-pos = (83,425);
-}
-);
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
@@ -30,24 +12,6 @@ ref = "heh-ar.fina.KafHeh";
 width = 336;
 },
 {
-anchors = (
-{
-name = HamzaAbove;
-pos = (83,425);
-},
-{
-name = TashkilAbove;
-pos = (161,801);
-},
-{
-name = TashkilBelow;
-pos = (195,-327);
-},
-{
-name = VAbove;
-pos = (83,425);
-}
-);
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
