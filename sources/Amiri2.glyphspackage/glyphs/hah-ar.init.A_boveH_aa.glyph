@@ -48,6 +48,10 @@ name = TwoDotsBelow;
 pos = (570,-59);
 },
 {
+name = VAbove;
+pos = (619,654);
+},
+{
 name = exit;
 pos = (0,205);
 }
@@ -151,6 +155,10 @@ pos = (570,654);
 {
 name = TwoDotsBelow;
 pos = (570,-59);
+},
+{
+name = VAbove;
+pos = (619,654);
 },
 {
 name = exit;
