@@ -350,11 +350,11 @@ code = "feature ccmp {
 	sub kehehThreedotsbelow-ar by keheh-ar threedotsdownbelow-ar;
 	sub kehehVabove-ar by keheh-ar vabove-ar;
 	sub kehehTwodotsverticalbelow-ar by keheh-ar twodotsverticalbelow-ar;
-	sub gafRing-ar by gaf-ar ring-ar.below;
-	sub gafThreedots-ar by gaf-ar threedotsupabove-ar;
-	sub gafTwodotsbelow-ar by gaf-ar twodotshorizontalbelow-ar;
-	sub ngoeh-ar by gaf-ar twodotshorizontalabove-ar;
-	sub gueh-ar by gaf-ar twodotsverticalbelow-ar;
+	sub gafRing-ar by keheh-ar gafsarkashabove-ar ring-ar.below;
+	sub gafThreedots-ar by keheh-ar gafsarkashabove-ar threedotsupabove-ar;
+	sub gafTwodotsbelow-ar by keheh-ar gafsarkashabove-ar twodotshorizontalbelow-ar;
+	sub ngoeh-ar by keheh-ar gafsarkashabove-ar twodotshorizontalabove-ar;
+	sub gueh-ar by keheh-ar gafsarkashabove-ar twodotsverticalbelow-ar;
 	#sub gafInvertedstroke-ar by keheh-ar gafsarkashcenter-ar;
 	#sub graf-ar by keheh-ar grafsarkashabove-ar;
 
