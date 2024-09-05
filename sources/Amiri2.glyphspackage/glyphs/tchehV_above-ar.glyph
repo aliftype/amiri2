@@ -12,7 +12,8 @@ pos = (392,-346);
 ref = "threedotsdownbelow-ar";
 },
 {
-pos = (342,337);
+anchor = VAbove;
+pos = (342,-25);
 ref = "vabove-ar";
 }
 );
