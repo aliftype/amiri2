@@ -12,7 +12,8 @@ pos = (205,303);
 ref = "miniKeheh-ar";
 },
 {
-pos = (464,811);
+anchor = DotHmaza;
+pos = (254,635);
 ref = "dotabove-ar";
 }
 );
@@ -29,7 +30,8 @@ pos = (205,303);
 ref = "miniKeheh-ar";
 },
 {
-pos = (464,811);
+anchor = DotHmaza;
+pos = (254,635);
 ref = "dotabove-ar";
 }
 );

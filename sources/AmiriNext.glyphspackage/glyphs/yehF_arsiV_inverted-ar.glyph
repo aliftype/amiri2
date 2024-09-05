@@ -22,7 +22,8 @@ shapes = (
 ref = "alefMaksura-ar";
 },
 {
-pos = (391,337);
+anchor = VAbove;
+pos = (237,-60);
 ref = "vinvertedabove-ar";
 }
 );
