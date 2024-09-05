@@ -372,7 +372,6 @@ code = "feature ccmp {
 	sub meemDotbelow-ar by meem-ar dotbelow-ar;
 	sub meemThreedotsabove-ar by meem-ar threedotsupabove-ar;
 
-
 	# Noon family
 	sub noon-ar by noonghunna-ar dotabove-ar;
 	sub noonDotbelow-ar by noonghunna-ar dotabove-ar dotbelow-ar;
@@ -382,6 +381,28 @@ code = "feature ccmp {
 	sub noonTahabove-ar by noonghunna-ar dotabove-ar tahabove-ar.alt;
 	sub noonVabove-ar by noonghunna-ar dotabove-ar vabove-ar;
 	sub noonVinvertedabove-ar by noonghunna-ar vinvertedabove-ar;
+
+	# Heh family
+	sub tehMarbuta-ar by ae-ar twodotshorizontalabove-ar;
+	sub hehHamzaabove-ar by ae-ar hamzaabove-ar;
+	sub hehgoalHamzaabove-ar by hehgoal-ar hamzaabove-ar;
+	sub tehMarbutagoal-ar by hehgoal-ar twodotshorizontalabove-ar;
+	sub hehVinvertedabove-ar by hehDoachashmee-ar vinvertedabove-ar;
+
+	# Waw family
+	sub wawHamzaabove-ar by waw-ar hamzaabove-ar;
+	sub wawring-ar by waw-ar ring-ar.below;
+	sub wawTwodots-ar by waw-ar twodotshorizontalabove-ar;
+	sub wawDotabove-ar by waw-ar dotabove-ar;
+	sub kirghizoe-ar by waw-ar stroke-ar;
+	sub oe-ar by waw-ar vabove-ar;
+	sub u-ar by waw-ar dammainverted-ar.urd;
+	sub yu-ar by waw-ar alefabove-ar;
+	sub kirghizyu-ar by waw-ar vinvertedabove-ar;
+	sub ve-ar by waw-ar threedotsupabove-ar;
+	sub wawTwoabove-ar by waw-ar twoabove-ar;
+	sub wawThreeAbove-ar by waw-ar threeabove-ar;
+	#sub wawDotcenter-ar by waw-ar dotcenter-ar;
 
 	# Yeh family
 	sub yeh-ar by alefMaksura-ar twodotshorizontalbelow-ar;
