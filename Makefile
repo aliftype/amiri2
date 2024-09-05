@@ -18,7 +18,7 @@ VERSION=${TAG:v%=%}
 
 MAKEFLAGS := -r -s
 
-export SOURCE_DATE_EPOCH ?= 0
+export SOURCE_DATE_EPOCH ?= $(shell stat -c "%Y" ${SOURCEDIR}/${NAME}.glyphspackage)
 
 .SECONDARY:
 .PHONY: all clean ttf web pack
