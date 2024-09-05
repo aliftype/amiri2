@@ -1,5 +1,5 @@
 {
-.appVersion = "3303";
+.appVersion = "3316";
 .formatVersion = 3;
 axes = (
 {
@@ -2187,8 +2187,17 @@ key = licenseURL;
 value = "https://www.gnu.org/licenses/agpl-3.0.html";
 },
 {
+key = manufacturers;
+values = (
+{
+language = dflt;
+value = "Alif Type";
+}
+);
+},
+{
 key = manufacturerURL;
-value = "http://www.amirifont.org";
+value = "http://aliftype.com";
 },
 {
 key = sampleTexts;
