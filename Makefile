@@ -1,66 +1,68 @@
-.PHONY: all clean ttf web pack
-
 NAME=Amiri2
-TAG=$(shell git describe --tags --abbrev=0)
-VERSION=$(TAG:v%=%)
 
-SRC=sources
+FONTDIR=fonts
 BUILDDIR=build
-SCRIPTSDIR=scripts
-FONTSDIR=fonts
-DOC=documentation
-FONTS=$(NAME)-Regular $(NAME)-Bold
-DIST=$(NAME)-$(VERSION)
+SOURCEDIR=sources
+SCRIPTDIR=scripts
+DOCDIR=documentation
+FONTS=${NAME}-Regular ${NAME}-Bold
+DIST=${NAME}-${VERSION}
 
-PY ?= python
+PY ?= python3
 
-TTF=$(FONTS:%=${FONTSDIR}/%.ttf)
-HTML=$(DOC)/Documentation-Arabic.html
+TTF=${FONTS:%=${FONTDIR}/%.ttf}
+HTML=${DOCDIR}/Documentation-Arabic.html
+
+TAG=$(shell git describe --tags --abbrev=0)
+VERSION=${TAG:v%=%}
+
+MAKEFLAGS := -r -s
 
 export SOURCE_DATE_EPOCH ?= 0
 
 .SECONDARY:
+.PHONY: all clean ttf web pack
 
 all: ttf
 
-ttf: $(TTF)
-doc: $(HTML)
+ttf: ${TTF}
+doc: ${HTML}
 
-$(BUILDDIR)/%.glyphspackage: $(SRC)/%.glyphspackage
-	@echo "   PREPARE  $(@F)"
-	@mkdir -p $(BUILDDIR)
-	@$(PY) $(SCRIPTSDIR)/setversion.py $< $@ $(VERSION)
+${BUILDDIR}/%.glyphspackage: ${SOURCEDIR}/%.glyphspackage
+	$(info   PRE    ${@F})
+	mkdir -p ${BUILDDIR}
+	${PY} ${SCRIPTDIR}/setversion.py $< $@ ${VERSION}
 
-$(BUILDDIR)/%.designspace: $(BUILDDIR)/%.glyphspackage
-	@echo "   UFO	$@"
-	@$(PY) -m glyphsLib glyphs2ufo --minimal --generate-GDEF --no-preserve-glyphsapp-metadata --output-dir=$(BUILDDIR) $<
+${BUILDDIR}/%.designspace: ${BUILDDIR}/%.glyphspackage
+	$(info   GEN    ${@F})
+	${PY} -m glyphsLib glyphs2ufo --minimal --generate-GDEF --no-preserve-glyphsapp-metadata --output-dir=${BUILDDIR} $<
 
-$(BUILDDIR)/%.ufo: $(BUILDDIR)/$(NAME).designspace
-	@echo "   UFO	$@"
+${BUILDDIR}/%.ufo: ${BUILDDIR}/${NAME}.designspace
+	$(info   GEN    ${@F})
 
-${FONTSDIR}/%.ttf: $(BUILDDIR)/%.ufo
-	@echo "   GEN	$@"
-	@$(PY) -m fontmake $< --output ttf --output-path=$@ --verbose=WARNING
+${FONTDIR}/%.ttf: ${BUILDDIR}/%.ufo
+	$(info   GEN    ${@F})
+	${PY} -m fontmake $< --output ttf --output-path=$@ --verbose=WARNING
 
-$(DOC)/Documentation-Arabic.html: $(DOC)/Documentation-Arabic.md
-	@echo "   GEN	$@"
-	@pandoc $< -o $@ -f markdown-smart -t html -s -c Documentation-Arabic.css
+${DOCDIR}/Documentation-Arabic.html: ${DOCDIR}/Documentation-Arabic.md
+	$(info   GEN    ${@F})
+	pandoc $< -o $@ -f markdown-smart -t html -s -c Documentation-Arabic.css
 
 clean:
-	rm -rfv $(TTF) $(HTML)
+	rm -rfv ${TTF} ${HTML}
 
 distclean: clean
-	rm -rf $(DIST){,.zip}
+	rm -rf ${DIST}{,.zip}
 
 dist: ttf pack doc
-	@echo "   DIST	$(DIST)"
-	@rm -rf $(DIST){,.zip}
-	@install -Dm644 -t $(DIST) LICENSE
-	@install -Dm644 -t $(DIST) $(TTF)
-	@install -Dm644 -t $(DIST) README.md
-	@install -Dm644 -t $(DIST) README-Arabic.md
-	@install -Dm644 -t $(DIST) NEWS.md
-	@install -Dm644 -t $(DIST) NEWS-Arabic.md
-	@install -Dm644 -t $(DIST) $(HTML)
-	@echo "   ZIP  $(DIST)"
-	@zip -rq $(DIST).zip $(DIST)
+	echo "   DIST	${DIST}"
+	rm -rf ${DIST}{,.zip}
+	install -Dm644 -t ${DIST} LICENSE
+	install -Dm644 -t ${DIST} ${TTF}
+	install -Dm644 -t ${DIST} README.md
+	install -Dm644 -t ${DIST} README-Arabic.md
+	install -Dm644 -t ${DIST} NEWS.md
+	install -Dm644 -t ${DIST} NEWS-Arabic.md
+	install -Dm644 -t ${DIST} ${HTML}
+	echo "   ZIP  ${DIST}"
+	zip -rq ${DIST}.zip ${DIST}
