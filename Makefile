@@ -26,10 +26,16 @@ BUILDDIR = build
 DOCDIR = documentation
 
 FONTS = ${FONTDIR}/${NAME}-Regular.ttf ${FONTDIR}/${NAME}-Bold.ttf
+FONT = ${FONTDIR}/${NAME}-Regular.ttf
+JSON = #${TESTDIR}/shaping.json
+HTML = #${TESTDIR}/shaping.html
+SVG = FontSample.svg
 
 GLYPHSFILE = ${SOURCEDIR}/${NAME}.glyphspackage
 
-HTML=${DOCDIR}/Documentation-Arabic.html
+define SAMPLE
+صِفْ خَلْقَ خَوْدٍ كَمِثْلِ ٱلشَّمْسِ إِذْ بَزَغَتْ يَحْظَىٰ ٱلضَّجِيعُ بِهَا نَجْلَاءَ مِعْطَارِ.
+endef
 
 export SOURCE_DATE_EPOCH ?= $(shell stat -c "%Y" ${GLYPHSFILE})
 
@@ -40,11 +46,13 @@ DIST = ${NAME}-${VERSION}
 
 .SECONDARY:
 .ONESHELL:
-.PHONY: all clean dist ttf test doc
+.PHONY: all clean dist ttf test doc ${HTML}
 
-all: ttf
+all: ttf doc
 ttf: ${FONTS}
-doc: ${HTML}
+test: ${HTML}
+expectation: ${JSON}
+doc: ${SVG}
 
 ${BUILDDIR}/${NAME}.designspace: ${GLYPHSFILE}
 	$(info   GEN    ${@F})
@@ -63,21 +71,28 @@ ${FONTDIR}/%.ttf: ${BUILDDIR}/%.ufo
 			      --filter "alifTools.filters::ClearPlaceholdersFilter()" \
 			      --filter "alifTools.filters::FontVersionFilter(fontVersion=${VERSION})"
 
-${DOCDIR}/Documentation-Arabic.html: ${DOCDIR}/Documentation-Arabic.md
+${TESTDIR}/%.json: ${TESTDIR}/%.yaml ${FONT}
 	$(info   GEN    ${@F})
-	pandoc $< -o $@ -f markdown-smart -t html -s -c Documentation-Arabic.css
+	${PYTHON} -m alifTools.shaping.update $< $@ ${FONT}
 
-dist: ${FONTS}
+${TESTDIR}/shaping.html: ${FONT} ${TESTDIR}/shaping-config.yml
+	$(info   SHAPE  $(<F))
+	${PYTHON} -m alifTools.shaping.check $< ${TESTDIR}/shaping-config.yml $@
+
+${SVG}: ${FONT}
+	$(info   SVG    ${@F})
+	${PYTHON} -m alifTools.sample $< \
+				      -t "${SAMPLE}" \
+				      --foreground=1F2328 \
+				      --dark-foreground=D1D7E0 \
+				      -o $@
+
+dist: ${FONTS} ${SVG}
 	$(info   DIST   ${DIST}.zip)
 	install -Dm644 -t ${DIST} ${FONTS}
 	install -Dm644 -t ${DIST} README.md
 	install -Dm644 -t ${DIST} LICENSE
-	install -Dm644 -t ${DIST} README-Arabic.md
-	install -Dm644 -t ${DIST} NEWS.md
-	install -Dm644 -t ${DIST} NEWS-Arabic.md
-	install -Dm644 -t ${DIST} ${HTML}
-	echo "   ZIP  ${DIST}"
 	zip -rq ${DIST}.zip ${DIST}
 
 clean:
-	rm -rf ${BUILDDIR} ${FONTS} ${DIST} ${DIST}.zip
+	rm -rf ${BUILDDIR} ${FONTS} ${SVG} ${DIST} ${DIST}.zip
