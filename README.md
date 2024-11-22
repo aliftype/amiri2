@@ -3,6 +3,8 @@
 Amiri Next
 ==========
 
+![Sample](FontSample.svg)
+
 This is the next version of [Amiri] typeface, rebuilt to address many of its
 shortcomings.
 
