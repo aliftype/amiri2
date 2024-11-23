@@ -22,7 +22,11 @@ width = 687;
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
-ref = "qaf-ar";
+ref = "qafDotless-ar";
+},
+{
+pos = (474,469);
+ref = "twodotshorizontalabove-ar";
 },
 {
 pos = (342,-395);
