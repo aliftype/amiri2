@@ -37,27 +37,31 @@ width = 442;
 {
 anchors = (
 {
+name = TashkilTashkilAbove;
+pos = (206,1060);
+},
+{
 name = _MarkAbove;
-pos = (205,801);
+pos = (205,845);
 },
 {
 name = _TashkilAbove;
-pos = (205,801);
+pos = (205,845);
 },
 {
 name = _TashkilAboveDot;
-pos = (205,801);
+pos = (205,845);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
 alignment = -1;
-pos = (190,0);
 ref = "rightarrowheadabove-ar";
 },
 {
 alignment = -1;
+pos = (190,0);
 ref = "rightarrowheadabove-ar";
 }
 );

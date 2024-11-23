@@ -1,5 +1,5 @@
 {
-.appVersion = "3316";
+.appVersion = "3324";
 .formatVersion = 3;
 axes = (
 {
@@ -46,8 +46,9 @@ name = "Don't use Production Names";
 value = 1;
 },
 {
+disabled = 1;
 name = "Enforce Compatibility Check";
-value = 0;
+value = 1;
 },
 {
 name = "Write DisplayStrings";
@@ -2108,10 +2109,12 @@ pos = -634;
 );
 name = Bold;
 userData = {
+GSCornerRadius = 7;
 GSOffsetHorizontal = 15;
 GSOffsetKeepCompatible = 1;
 GSOffsetVertical = 0;
 };
+visible = 1;
 }
 );
 instances = (

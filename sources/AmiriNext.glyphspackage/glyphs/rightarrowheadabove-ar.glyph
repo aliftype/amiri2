@@ -46,20 +46,24 @@ width = 252;
 {
 anchors = (
 {
+name = TashkilTashkilAbove;
+pos = (156,1060);
+},
+{
 name = _MarkAbove;
-pos = (156,801);
+pos = (156,845);
 },
 {
 name = _TashkilAbove;
-pos = (156,801);
+pos = (156,845);
 },
 {
 name = _TashkilAboveDot;
-pos = (156,801);
+pos = (156,845);
 },
 {
 name = _TashkilTashkilAbove;
-pos = (156,801);
+pos = (156,845);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -67,15 +71,15 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(95,1056,l),
-(250,982,l),
-(262,961,l),
 (110,872,l),
-(53,839,l),
-(38,864,l),
-(169,942,l),
+(262,961,l),
+(250,982,l),
+(95,1056,l),
+(35,1021,l),
 (47,1000,l),
-(35,1021,l)
+(169,942,l),
+(38,864,l),
+(53,839,l)
 );
 }
 );
