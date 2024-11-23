@@ -37,6 +37,10 @@ width = 277;
 {
 anchors = (
 {
+name = TashkilTashkilBelow;
+pos = (137,-458);
+},
+{
 name = _MarkBelow;
 pos = (137,-278);
 },
@@ -46,6 +50,10 @@ pos = (137,-278);
 },
 {
 name = _TashkilBelowDot;
+pos = (137,-278);
+},
+{
+name = _TashkilTashkilBelow;
 pos = (137,-278);
 }
 );

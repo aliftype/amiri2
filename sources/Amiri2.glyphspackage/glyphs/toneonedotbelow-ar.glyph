@@ -37,16 +37,24 @@ width = 189;
 {
 anchors = (
 {
+name = TashkilTashkilBelow;
+pos = (157,-450);
+},
+{
 name = _MarkBelow;
-pos = (137,-278);
+pos = (137,-328);
 },
 {
 name = _TashkilBelow;
-pos = (137,-278);
+pos = (137,-328);
 },
 {
 name = _TashkilBelowDot;
-pos = (137,-278);
+pos = (137,-328);
+},
+{
+name = _TashkilTashkilBelow;
+pos = (137,-328);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

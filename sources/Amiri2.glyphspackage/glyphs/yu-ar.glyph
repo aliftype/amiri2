@@ -21,8 +21,8 @@ shapes = (
 ref = "waw-ar";
 },
 {
-pos = (51,-484);
-ref = "alefabove-ar";
+pos = (201,-74);
+ref = "alefabove-ar.alt";
 }
 );
 width = 400;

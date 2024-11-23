@@ -39,7 +39,7 @@ shapes = (
 {
 alignment = -1;
 pos = (-128,109);
-ref = "two-ar";
+ref = "two-ar.medium";
 scale = (0.5,0.5);
 }
 );

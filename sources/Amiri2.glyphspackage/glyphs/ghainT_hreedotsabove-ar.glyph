@@ -18,11 +18,11 @@ width = 540;
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
-ref = "ghain-ar";
+ref = "ain-ar";
 },
 {
-pos = (180,533);
-ref = "threedotsupabove-ar";
+pos = (67,533);
+ref = "dotabove_threedotsupabove-ar";
 }
 );
 width = 540;

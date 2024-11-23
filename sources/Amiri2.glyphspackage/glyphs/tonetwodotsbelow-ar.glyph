@@ -37,6 +37,10 @@ width = 309;
 {
 anchors = (
 {
+name = TashkilTashkilBelow;
+pos = (236,-418);
+},
+{
 name = _MarkBelow;
 pos = (186,-278);
 },
@@ -47,13 +51,17 @@ pos = (186,-278);
 {
 name = _TashkilBelowDot;
 pos = (186,-278);
+},
+{
+name = _TashkilTashkilBelow;
+pos = (186,-278);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
 alignment = -1;
-pos = (0,-1284);
+pos = (0,-1293);
 ref = "tonetwodotsabove-ar";
 }
 );
