@@ -2064,6 +2064,9 @@ pos = -634;
 }
 );
 name = Regular;
+userData = {
+GSCornerRadius = 15;
+};
 visible = 1;
 },
 {
@@ -2109,7 +2112,7 @@ pos = -634;
 );
 name = Bold;
 userData = {
-GSCornerRadius = 3;
+GSCornerRadius = 11;
 GSOffsetHorizontal = 15;
 GSOffsetKeepCompatible = 1;
 GSOffsetVertical = 0;
