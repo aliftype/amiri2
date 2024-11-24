@@ -104,7 +104,7 @@ pos = (145,955);
 },
 {
 name = _MarkAbove;
-pos = (268,801);
+pos = (271,801);
 },
 {
 name = _TashkilAbove;
@@ -112,6 +112,10 @@ pos = (271,801);
 },
 {
 name = _TashkilAboveDot;
+pos = (271,801);
+},
+{
+name = _TashkilTashkilAbove;
 pos = (271,801);
 }
 );
