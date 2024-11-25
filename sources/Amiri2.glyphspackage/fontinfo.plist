@@ -2112,7 +2112,7 @@ pos = -634;
 );
 name = Bold;
 userData = {
-GSCornerRadius = 4;
+GSCornerRadius = 3;
 GSOffsetHorizontal = 5;
 GSOffsetKeepCompatible = 1;
 GSOffsetVertical = 10;
