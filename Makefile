@@ -22,11 +22,9 @@ PYTHON := venv/bin/python3
 SOURCEDIR = sources
 FONTDIR = fonts
 TESTDIR = tests
-BUILDDIR = build
 DOCDIR = documentation
 
-FONTS = ${FONTDIR}/${NAME}-Regular.ttf ${FONTDIR}/${NAME}-Bold.ttf
-FONT = ${FONTDIR}/${NAME}-Regular.ttf
+FONT = ${FONTDIR}/${NAME}.ttf
 JSON = #${TESTDIR}/shaping.json
 HTML = #${TESTDIR}/shaping.html
 SVG = FontSample.svg
@@ -45,23 +43,16 @@ DIST = ${NAME}-${VERSION}
 .PHONY: all clean dist ttf test doc ${HTML}
 
 all: ttf doc
-ttf: ${FONTS}
+ttf: ${FONT}
 test: ${HTML}
 expectation: ${JSON}
 doc: ${SVG}
 
-${BUILDDIR}/${NAME}.designspace: ${GLYPHSFILE}
-	$(info   GEN    ${@F})
-	${PYTHON} -m glyphsLib glyphs2ufo --minimal --generate-GDEF --no-preserve-glyphsapp-metadata --output-dir=${BUILDDIR} $<
-
-${BUILDDIR}/%.ufo: ${BUILDDIR}/${NAME}.designspace
-	$(info   GEN    ${@F})
-
-${FONTDIR}/%.ttf: ${BUILDDIR}/%.ufo
+${FONTDIR}/%.ttf: ${GLYPHSFILE}
 	$(info   GEN    ${@F})
 	${PYTHON} -m fontmake $< \
 			      --output-path=$@ \
-			      -o ttf \
+			      -o variable \
 			      --verbose=WARNING \
 			      --filter ... \
 			      --filter "alifTools.filters::ClearPlaceholdersFilter()" \
@@ -82,12 +73,12 @@ ${SVG}: ${FONT}
 				      --dark-foreground=D1D7E0 \
 				      -o $@
 
-dist: ${FONTS} ${SVG}
+dist: ${FONT} ${SVG}
 	$(info   DIST   ${DIST}.zip)
-	install -Dm644 -t ${DIST} ${FONTS}
+	install -Dm644 -t ${DIST} ${FONT}
 	install -Dm644 -t ${DIST} README.md
 	install -Dm644 -t ${DIST} LICENSE
 	zip -rq ${DIST}.zip ${DIST}
 
 clean:
-	rm -rf ${BUILDDIR} ${FONTS} ${SVG} ${DIST} ${DIST}.zip
+	rm -rf ${FONT} ${SVG} ${DIST} ${DIST}.zip
