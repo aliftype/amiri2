@@ -22,7 +22,6 @@ PYTHON := venv/bin/python3
 SOURCEDIR = sources
 FONTDIR = fonts
 TESTDIR = tests
-DOCDIR = documentation
 
 FONT = ${FONTDIR}/${NAME}.ttf
 JSON = #${TESTDIR}/shaping.json
@@ -48,13 +47,16 @@ test: ${HTML}
 expectation: ${JSON}
 doc: ${SVG}
 
-${FONTDIR}/%.ttf: ${GLYPHSFILE}
-	$(info   GEN    ${@F})
+${FONT}: ${GLYPHSFILE}
+	$(info   BUILD  ${@F})
 	${PYTHON} -m fontmake $< \
 			      --output-path=$@ \
 			      -o variable \
 			      --verbose=WARNING \
+			      --master-dir="{tmp}" \
+			      --flatten-components \
 			      --filter ... \
+			      --filter DecomposeTransformedComponentsFilter \
 			      --filter "alifTools.filters::ClearPlaceholdersFilter()" \
 			      --filter "alifTools.filters::FontVersionFilter(fontVersion=${VERSION})"
 
