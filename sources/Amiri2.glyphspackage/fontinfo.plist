@@ -2132,6 +2132,28 @@ name = Regular;
 },
 {
 axesValues = (
+500
+);
+instanceInterpolations = {
+"037FF2D3-C03F-44B0-90AB-89AFD43EFA27" = 0.33333;
+"7FE84AD5-D318-40C5-A81A-3CDC73FF77D2" = 0.66667;
+};
+name = Medium;
+weightClass = 500;
+},
+{
+axesValues = (
+600
+);
+instanceInterpolations = {
+"037FF2D3-C03F-44B0-90AB-89AFD43EFA27" = 0.66667;
+"7FE84AD5-D318-40C5-A81A-3CDC73FF77D2" = 0.33333;
+};
+name = SemiBold;
+weightClass = 600;
+},
+{
+axesValues = (
 700
 );
 instanceInterpolations = {
