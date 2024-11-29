@@ -721,8 +721,8 @@ feature mark {
     # small waw
     pos [wawSmall-ar.low] [maddalong-ar] <24 0 122 0>;
     # alef
-    pos [alef-ar.fina alef-ar.fina.Wide alef-ar.fina.KafMemAlf alef-ar.fina.MemAlfFina] [maddalong-ar] <122 0 122 0>;
-    pos [alef-ar.fina alef-ar.fina.Wide alef-ar.fina.KafMemAlf alef-ar.fina.MemAlfFina] [madda-ar] <171 0 171 0>;
+    pos [alef-ar.fina alef-ar.fina.wide alef-ar.fina.KafMemAlf alef-ar.fina.MemAlfFina] [maddalong-ar] <122 0 122 0>;
+    pos [alef-ar.fina alef-ar.fina.wide alef-ar.fina.KafMemAlf alef-ar.fina.MemAlfFina] [madda-ar] <171 0 171 0>;
     pos [alef-ar.isol] [maddalong-ar] <73 0 146 0>;
 } mark;
 ";
@@ -918,7 +918,7 @@ feature rlig {
 } rlig;
 
 lookup BaaInitWide {
-    sub beh-ar.init by beh-ar.init.Wide;
+    sub beh-ar.init by beh-ar.init.wide;
 } BaaInitWide;
 
 feature rlig {
@@ -994,8 +994,8 @@ lookup BaaBaa {
 } BaaBaa;
 
 lookup HighBaa {
-    sub beh-ar.init by beh-ar.init.High;
-    sub beh-ar.medi by beh-ar.medi.High;
+    sub beh-ar.init by beh-ar.init.high;
+    sub beh-ar.medi by beh-ar.medi.high;
 } HighBaa;
 
 feature rlig {
@@ -1046,9 +1046,9 @@ lookup KafLamHeh {
 } KafLamHeh;
 
 lookup BaaSenAltInit {
-    sub beh-ar.init by beh-ar.init.BaaSenAltInit;
+    sub beh-ar.init by beh-ar.init.seen.alt;
     sub reh-ar.fina by reh-ar.fina.PostTooth;
-    sub seen-ar.medi by seen-ar.medi.BaaSenAltInit;
+    sub seen-ar.medi by seen-ar.medi.beh.alt;
     sub heh-ar.medi by heh-ar.medi.PostTooth;
     sub alefMaksura-ar.fina by alefMaksura-ar.fina.PostTooth;
     sub meem-ar.fina by meem-ar.fina.PostTooth;
@@ -1261,9 +1261,9 @@ lookup KafLamAlf {
 } KafLamAlf;
 
 lookup BaaSenInit {
-    sub beh-ar.init by beh-ar.init.BaaSenInit;
-    sub seen-ar.fina by seen-ar.fina.BaaSen;
-    sub seen-ar.medi by seen-ar.medi.BaaSenInit;
+    sub beh-ar.init by beh-ar.init.seen;
+    sub seen-ar.fina by seen-ar.fina.beh;
+    sub seen-ar.medi by seen-ar.medi.beh;
 } BaaSenInit;
 
 lookup KafRaaFina {
@@ -1610,7 +1610,7 @@ feature rlig {
 
 # replace final alef followed by madda by a wider one
 feature rlig {
-    sub @Tashkil.above [alef-ar.fina]' [madda-ar maddalong-ar] by [alef-ar.fina.Wide];
+    sub @Tashkil.above [alef-ar.fina]' [madda-ar maddalong-ar] by [alef-ar.fina.wide];
 } rlig;
 
 # Wider alef wasl and alef with hamza above after faa
@@ -1626,7 +1626,7 @@ feature rlig {
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [ain-ar.init hah-ar.init hah-ar.medi]' [alef-ar.fina dal-ar.fina heh-ar.fina lam-ar.fina lam-ar.medi lam-ar.medi.LamMemFina lam-ar.medi.LamWawFina lam-ar.medi.LamHeh lam-ar.medi.LamYaaFina kafDotless-ar.fina lam-ar.medi.LamQafFina beh-ar.medi.BaaRaaFina lam-ar.medi.LamAlfFina lam-ar.medi.LamMemMedi lam-ar.medi.LamLamMedi beh-ar.medi.BaaNonFina beh-ar.medi.High kaf-ar.medi kaf-ar.medi.KafMemAlf kaf-ar.medi.KafMemMedi kaf-ar.medi.KafMemFina kaf-ar.medi.KafLam kaf-ar.medi.KafHeh kaf-ar.medi.KafBaaMedi kaf-ar.medi.KafRaaFina kaf-ar.medi.KafYaaFina kaf-ar.medi.PreHeh] by [ain-ar.init.Finjani hah-ar.init.Finjani hah-ar.medi.Finjani];
+    sub [ain-ar.init hah-ar.init hah-ar.medi]' [alef-ar.fina dal-ar.fina heh-ar.fina lam-ar.fina lam-ar.medi lam-ar.medi.LamMemFina lam-ar.medi.LamWawFina lam-ar.medi.LamHeh lam-ar.medi.LamYaaFina kafDotless-ar.fina lam-ar.medi.LamQafFina beh-ar.medi.BaaRaaFina lam-ar.medi.LamAlfFina lam-ar.medi.LamMemMedi lam-ar.medi.LamLamMedi beh-ar.medi.BaaNonFina beh-ar.medi.high kaf-ar.medi kaf-ar.medi.KafMemAlf kaf-ar.medi.KafMemMedi kaf-ar.medi.KafMemFina kaf-ar.medi.KafLam kaf-ar.medi.KafHeh kaf-ar.medi.KafBaaMedi kaf-ar.medi.KafRaaFina kaf-ar.medi.KafYaaFina kaf-ar.medi.PreHeh] by [ain-ar.init.Finjani hah-ar.init.Finjani hah-ar.medi.Finjani];
 } rlig;
 
 lookup BaaYaaFina {
@@ -1719,7 +1719,7 @@ feature rlig {
 # If the Alef has no Hamza below, or there is no marks above the Baa, revert to
 # the original, non-wide form (notice there is no IgnoreMarks flag).
 feature rlig {
-    sub [beh-ar.init.Wide]' [alef-ar.fina] by [beh-ar.init];
+    sub [beh-ar.init.wide]' [alef-ar.fina] by [beh-ar.init];
 } rlig;
 
 feature rlig {
@@ -1778,8 +1778,8 @@ lookup MemAlfFina {
     sub meem-ar.medi by meem-ar.medi.MemAlfFina;
     sub sad-ar.medi by sad-ar.medi.PreYaa;
     sub seen-ar.medi by seen-ar.medi.PreYaa;
-    sub beh-ar.init.BaaSenInit by beh-ar.init.BaaSenAltInit;
-    sub seen-ar.medi.BaaSenInit by seen-ar.medi.BaaSenAltInit;
+    sub beh-ar.init.seen by beh-ar.init.seen.alt;
+    sub seen-ar.medi.beh by seen-ar.medi.beh.alt;
 } MemAlfFina;
 
 lookup MemAlfFinaPostTooth {
@@ -1809,7 +1809,7 @@ feature ss02 {
     ignore sub @NoMemAlfFina meem-ar.medi' alef-ar.fina';
     sub beh-ar.medi' lookup BaaMemAlfFina meem-ar.medi' lookup BaaMemAlfFina alef-ar.fina' lookup MemAlfFina;
     sub [sad-ar.medi seen-ar.medi]' lookup MemAlfFina meem-ar.medi' lookup MemAlfFinaPostTooth alef-ar.fina' lookup MemAlfFina;
-    sub beh-ar.init.BaaSenInit' lookup MemAlfFina seen-ar.medi.BaaSenInit' lookup MemAlfFina meem-ar.medi' lookup MemAlfFinaPostTooth alef-ar.fina' lookup MemAlfFina;
+    sub beh-ar.init.seen' lookup MemAlfFina seen-ar.medi.beh' lookup MemAlfFina meem-ar.medi' lookup MemAlfFinaPostTooth alef-ar.fina' lookup MemAlfFina;
     sub meem-ar.medi' lookup MemAlfFina alef-ar.fina' lookup MemAlfFina;
 } ss02;
 
