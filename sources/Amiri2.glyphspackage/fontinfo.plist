@@ -1488,7 +1488,7 @@ feature rlig {
     sub kaf-ar.medi' lookup KafMemFina @Tashkil.below' meem-ar.fina' lookup KafMemFinaExtended @Tashkil.below';
 } rlig;
 
-# No IgnoreMarks here, to narrow to carry vowels
+# No IgnoreMarks here, too narrow to carry vowels
 feature rlig {
     sub [beh-ar.init]' lookup BaaMemHaaInit [meem-ar.medi]' lookup BaaMemHaaInit [hah-ar.medi]' lookup BaaMemHaaInit;
 } rlig;
@@ -1570,13 +1570,11 @@ lookup ToothYaaBariFina {
     sub beh-ar.medi by beh-ar.medi.YaaBari;
     sub beh-ar.init.BaaBaaIsol by beh-ar.init.BaaBaaYaaBari;
     sub beh-ar.medi.BaaBaaInit by beh-ar.medi.YaaBari;
-   #sub hah-ar.init.DotBelow by hah-ar.init.BaaYaaBari;
     sub yehbarree-ar.fina by yehbarree-ar.fina.PostToothFina;
 } ToothYaaBariFina;
 
 feature rlig {
     lookupflag IgnoreMarks;
-   #sub [hah-ar.init.DotBelow]' lookup ToothYaaBariFina [beh-ar.medi]' lookup ToothYaaBariFina [yehbarree-ar.fina]' lookup ToothYaaBariFina;
     sub [beh-ar.medi]' lookup ToothYaaBariFina [yehbarree-ar.fina]' lookup ToothYaaBariFina;
     sub [beh-ar.init.BaaBaaIsol]' lookup ToothYaaBariFina [beh-ar.medi.BaaBaaInit]' lookup ToothYaaBariFina [yehbarree-ar.fina]' lookup ToothYaaBariFina;
 } rlig;
@@ -1723,11 +1721,6 @@ lookup HehYaaFina {
 feature rlig {
     lookupflag IgnoreMarks;
     sub [heh-ar.medi.PostTooth heh-ar.medi.BaaHehMedi]' lookup HehYaaFina [yeh-ar.fina]' lookup BaaYaaFina;
-} rlig;
-
-feature rlig {
-    lookupflag IgnoreMarks;
-    #sub @RaaWaw [alefHamzabelow-ar alefWavyhamzabelow-ar]' by alef-ar.isol.LowHamza;
 } rlig;
 
 # insert tatweel between ح and ك in فحك[ملير]
