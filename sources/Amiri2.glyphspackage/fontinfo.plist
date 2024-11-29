@@ -587,7 +587,7 @@ feature init {
 	sub fehAfrican-ar by feh-ar.init dotbelow-ar;
 	sub qaf-ar.isol by feh-ar.init;
 	sub qafAfrican-ar by feh-ar.init dotabove-ar;
-	#sub qafThreedotsaboveAfrican-ar by feh-ar.init dotabove_threedotsupabove-ar;
+	sub qafThreedotsaboveAfrican-ar by feh-ar.init dotabove_threedotsupabove-ar;
 	sub kaf-ar by kaf-ar.init;
 	sub kafswash-ar by kafswash-ar.init;
 	sub keheh-ar.isol by kaf-ar.init;
@@ -617,7 +617,7 @@ feature medi {
 	sub fehAfrican-ar by feh-ar.medi dotbelow-ar;
 	sub qaf-ar.isol by feh-ar.medi;
 	sub qafAfrican-ar by feh-ar.medi dotabove-ar;
-	#sub qafThreedotsaboveAfrican-ar by feh-ar.medi dotabove_threedotsupabove-ar;
+	sub qafThreedotsaboveAfrican-ar by feh-ar.medi dotabove_threedotsupabove-ar;
 	sub kaf-ar by kaf-ar.medi;
 	sub kafswash-ar by kafswash-ar.medi;
 	sub keheh-ar.isol by kaf-ar.medi;
@@ -649,7 +649,7 @@ feature fina {
 	sub fehAfrican-ar by feh-ar.fina;
 	sub qaf-ar.isol by qaf-ar.fina;
 	sub qafAfrican-ar by qaf-ar.fina;
-	#sub qafThreedotsaboveAfrican-ar by qaf-ar.fina threedotsupabove-ar;
+	sub qafThreedotsaboveAfrican-ar by qaf-ar.fina threedotsupabove-ar;
 	sub kaf-ar by kafDotless-ar.fina miniKeheh-ar;
 	sub kafswash-ar by kafswash-ar.fina;
 	sub keheh-ar.isol by keheh-ar.fina;
