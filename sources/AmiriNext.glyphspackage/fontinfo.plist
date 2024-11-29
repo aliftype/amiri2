@@ -7,6 +7,148 @@ name = Weight;
 tag = wght;
 }
 );
+classes = (
+{
+code = "zero-ar
+one-ar
+two-ar
+three-ar
+four-ar
+five-ar
+six-ar
+seven-ar
+eight-ar
+nine-ar
+fourFarsi-ar
+fourFarsi-ar.urd
+fiveFarsi-ar
+sixFarsi-ar
+sixFarsi-ar.urd
+sevenFarsi-ar
+sevenFarsi-ar.urd
+";
+name = Digits;
+},
+{
+code = "zero-ar.small
+one-ar.small
+two-ar.small
+three-ar.small
+four-ar.small
+five-ar.small
+six-ar.small
+seven-ar.small
+eight-ar.small
+nine-ar.small
+fourFarsi-ar.small
+fourFarsi-ar.urd.small
+fiveFarsi-ar.small
+sixFarsi-ar.small
+sixFarsi-ar.urd.small
+sevenFarsi-ar.small
+sevenFarsi-ar.urd.small";
+name = Digits.small;
+},
+{
+code = "zero-ar.medium
+one-ar.medium
+two-ar.medium
+three-ar.medium
+four-ar.medium
+five-ar.medium
+six-ar.medium
+seven-ar.medium
+eight-ar.medium
+nine-ar.medium
+fourFarsi-ar.medium
+fourFarsi-ar.urd.medium
+fiveFarsi-ar.medium
+sixFarsi-ar.medium
+sixFarsi-ar.urd.medium
+sevenFarsi-ar.medium
+sevenFarsi-ar.urd.medium
+";
+name = Digits.medium;
+},
+{
+code = "fathasmall-ar
+dammasmall-ar
+kasrasmall-ar
+fathatan-ar
+dammatan-ar
+fatha-ar
+damma-ar
+shadda-ar
+sukun-ar
+dammainverted-ar
+noonghunnaabove-ar
+fathaHorizont-ar
+vabove-ar
+vinvertedabove-ar
+dammareversed-ar
+fathatwodots-ar
+sukunround-ar
+sukunoval-ar
+hahabove-ar
+meemStopabove-ar
+maddalong-ar
+noonabove-ar
+rhombusStopabove-ar
+dotStopabove-ar
+openfathatan-ar
+opendammatan-ar
+openfathatan-ar.small
+fathatan-ar.small
+fatha-ar.small
+opendammatan-ar.small
+damma-ar.small
+fatha-ar.small2
+sukun-ar.small2
+dammatan-ar.small";
+name = Tashkil.above;
+},
+{
+code = "kasratan-ar
+kasra-ar
+dotvowelbelow-ar
+rhombusStopbelow-ar
+meembelow-ar
+openkasratan-ar
+kasra-ar.small2";
+name = Tashkil.below;
+},
+{
+code = "reh-ar.fina
+reh-ar.isol
+waw-ar.fina
+waw-ar.isol
+reh-ar.fina.BaaRaaIsol
+waw-ar.fina.LamWawFina
+reh-ar.fina.BaaRaaFina
+reh-ar.fina.KafRaaFina
+reh-ar.fina.KafRaaIsol
+reh-ar.fina.HaaRaaIsol
+reh-ar.fina.LamRaaIsol
+reh-ar.fina.PostTooth
+";
+name = RehWaw;
+},
+{
+code = "kashida-ar.1
+kashida-ar.2
+kashida-ar.3
+kashida-ar.4
+kashida-ar.5
+kashida-ar.6
+kashida-ar.7";
+name = CurvedKashida;
+},
+{
+code = "kashida-ar
+@CurvedKashida";
+name = Kashida;
+}
+);
 customParameters = (
 {
 name = hheaLineGap;
@@ -76,18 +218,6 @@ languagesystem latn TRK;
 name = Languagesystems;
 },
 {
-code = "@Digits = [zero-ar one-ar two-ar three-ar four-ar five-ar six-ar seven-ar eight-ar nine-ar fourFarsi-ar fiveFarsi-ar sixFarsi-ar sevenFarsi-ar fourFarsi-ar.urd sixFarsi-ar.urd sevenFarsi-ar.urd];
-@Digits.small = [zero-ar.small one-ar.small two-ar.small three-ar.small four-ar.small five-ar.small six-ar.small seven-ar.small eight-ar.small nine-ar.small fourFarsi-ar.small fiveFarsi-ar.small sixFarsi-ar.small sevenFarsi-ar.small fourFarsi-ar.urd.small sixFarsi-ar.urd.small sevenFarsi-ar.urd.small];
-@Digits.medium = [zero-ar.medium one-ar.medium two-ar.medium three-ar.medium four-ar.medium five-ar.medium six-ar.medium seven-ar.medium eight-ar.medium nine-ar.medium fourFarsi-ar.medium fiveFarsi-ar.medium sixFarsi-ar.medium sevenFarsi-ar.medium fourFarsi-ar.urd.medium sixFarsi-ar.urd.medium sevenFarsi-ar.urd.medium];
-@Tashkil.above = [fathasmall-ar dammasmall-ar kasrasmall-ar fathatan-ar dammatan-ar fatha-ar damma-ar shadda-ar sukun-ar dammainverted-ar noonghunnaabove-ar fathaHorizont-ar vabove-ar vinvertedabove-ar dammareversed-ar fathatwodots-ar sukunround-ar sukunoval-ar hahabove-ar meemStopabove-ar maddalong-ar noonabove-ar rhombusStopabove-ar dotStopabove-ar openfathatan-ar opendammatan-ar openfathatan-ar.small fathatan-ar.small fatha-ar.small opendammatan-ar.small damma-ar.small fatha-ar.small2 sukun-ar.small2 dammatan-ar.small];
-@Tashkil.below = [kasratan-ar kasra-ar dotvowelbelow-ar rhombusStopbelow-ar meembelow-ar openkasratan-ar kasra-ar.small2];
-@RaaWaw = [reh-ar.fina reh-ar.isol waw-ar.fina waw-ar.isol reh-ar.fina.BaaRaaIsol waw-ar.fina.LamWawFina reh-ar.fina.BaaRaaFina reh-ar.fina.KafRaaFina reh-ar.fina.KafRaaIsol reh-ar.fina.HaaRaaIsol reh-ar.fina.LamRaaIsol reh-ar.fina.PostTooth];
-@aCurvedKashida = [kashida-ar.1 kashida-ar.2 kashida-ar.3 kashida-ar.4 kashida-ar.5 kashida-ar.6 kashida-ar.7];
-@aKashida = [kashida-ar @aCurvedKashida];
-";
-name = classes;
-},
-{
 code = "@comma = [comma-ar semicolon-ar];
 @comma.alt = [commareversed reversedsemicolon];
 feature locl {
@@ -105,15 +235,6 @@ feature locl {
     language MLY exclude_dflt;
     sub @comma by @comma.alt;
 } locl;
-
-feature ss08 {
-    featureNames {
-        name 3 1 0x0409 \"Inverted Arabic comma\";
-        name 3 1 0x0C01 \"فاصلة عربية مقلوبة\";
-    };
-
-    sub @comma by @comma.alt;
-} ss08;
 ";
 name = local;
 },
@@ -576,15 +697,15 @@ lookup break_kashida {
     sub kashida-ar.1 by kashida-ar;
 } break_kashida;
 
-@kashida = [kashida-ar @aCurvedKashida];
+@kashida = [kashida-ar @CurvedKashida];
 feature rlig {
     lookupflag IgnoreMarks;
-    sub @kashida @aCurvedKashida' lookup break_kashida;
+    sub @kashida @CurvedKashida' lookup break_kashida;
 } rlig;
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub @aCurvedKashida' lookup break_kashida @kashida;
+    sub @CurvedKashida' lookup break_kashida @kashida;
 } rlig;
 
 # We have a ligature for 3 kashidas followed by alef.
@@ -592,23 +713,6 @@ feature rlig {
     lookupflag IgnoreMarks;
     sub kashida-ar.3 alef-ar.fina by alef-ar.fina.tatweel;
 } rlig;
-
-feature ss07 {
-    featureNames {
-        name 3 1 0x0409 \"Disable curvilinear Kashida\";
-        name 3 1 0x0C01 \"تعطيل الكشيدة المقوسة\";
-    };
-
-    lookupflag IgnoreMarks;
-    sub kashida-ar.7 by kashida-ar kashida-ar kashida-ar kashida-ar kashida-ar kashida-ar kashida-ar;
-    sub kashida-ar.6 by kashida-ar kashida-ar kashida-ar kashida-ar kashida-ar kashida-ar;
-    sub kashida-ar.5 by kashida-ar kashida-ar kashida-ar kashida-ar kashida-ar;
-    sub kashida-ar.4 by kashida-ar kashida-ar kashida-ar kashida-ar;
-    sub kashida-ar.3 by kashida-ar kashida-ar kashida-ar;
-    sub kashida-ar.2 by kashida-ar kashida-ar;
-    sub kashida-ar.1 by kashida-ar;
-    sub alef-ar.fina.tatweel by kashida-ar kashida-ar kashida-ar alef-ar.fina;
-} ss07;
 ";
 name = kashida;
 },
@@ -654,8 +758,8 @@ feature ccmp {
 @before.fina = [beh-ar.fina hah-ar.fina seen-ar.fina sad-ar.fina tah-ar.fina ain-ar.fina kafDotless-ar.fina lam-ar.fina meem-ar.fina noonghunna-ar.fina heh-ar.fina alefMaksura-ar.fina];
 @after.isol = [alef-ar.isol heh-ar.isol dal-ar.isol reh-ar.isol waw-ar.isol];
 @after.fina = [alef-ar.fina heh-ar.fina dal-ar.fina reh-ar.fina waw-ar.fina];
-@before = [@aKashida alefabove-ar.medi yehabove-ar.medi highwaw-ar.medi @before.isol @before.fina];
-@after = [@aKashida alefabove-ar.medi yehabove-ar.medi highwaw-ar.medi alef-ar.fina.tatweel @after.isol @before.isol @before.init];
+@before = [@Kashida alefabove-ar.medi yehabove-ar.medi highwaw-ar.medi @before.isol @before.fina];
+@after = [@Kashida alefabove-ar.medi yehabove-ar.medi highwaw-ar.medi alef-ar.fina.tatweel @after.isol @before.isol @before.init];
 lookup Before {
     sub @before.isol by @before.init;
     sub @before.fina by @before.medi;
@@ -884,16 +988,6 @@ feature rlig {
 feature rlig {
     sub lam-ar.medi.Lellah' heh-ar.fina.Lellah by lam-ar.medi.Lellah2;
 } rlig;
-
-# This stylistic set removes them.
-feature ss06 {
-    featureNames {
-        name 3 1 0x0409 \"No automatic vowel insertion above name of God\";
-        name 3 1 0x0C01 \"لفظ الجلالة بدون شدة وألف صغيرة\";
-    };
-
-    sub lam-ar.medi.Lellah2' by lam-ar.medi.Lellah;
-} ss06;
 ";
 name = lellah;
 },
@@ -1761,86 +1855,24 @@ feature rlig {
 name = contextuals;
 },
 {
-code = "# Replace baa glyphs with dot below following a raa or waw by an alternate ones
-# with low dots.
-feature ss01 {
-    featureNames {
-        name 3 1 0x0409 \"Low Baa dot following a Raa or Waw\";
-        name 3 1 0x0C01 \"خفض نقطة الباء المسبوقة براء أو واو\";
-    };
-
-    lookupflag IgnoreMarks;
-    #sub @RaaWaw @aBaaDotBelow' by @aBaaLowDotBelow;
-} ss01;
-
-#
-lookup MemAlfFina {
+code = "# ss02
+lookup ss02_MemAlfFina {
     sub alef-ar.fina by alef-ar.fina.meem;
     sub meem-ar.medi by meem-ar.medi.alef;
     sub sad-ar.medi by sad-ar.medi.PreYaa;
     sub seen-ar.medi by seen-ar.medi.PreYaa;
     sub beh-ar.init.seen by beh-ar.init.seen.alt;
     sub seen-ar.medi.beh by seen-ar.medi.beh.alt;
-} MemAlfFina;
+} ss02_MemAlfFina;
 
-lookup MemAlfFinaPostTooth {
+lookup ss02_MemAlfFinaPostTooth {
     sub meem-ar.medi by meem-ar.medi.AlfPostTooth;
-} MemAlfFinaPostTooth;
+} ss02_MemAlfFinaPostTooth;
 
-lookup BaaMemAlfFina {
+lookup ss02_BaaMemAlfFina {
     sub beh-ar.medi by beh-ar.medi.BaaMemAlfFina;
     sub meem-ar.medi by meem-ar.medi.BaaMemAlfFina;
-} BaaMemAlfFina;
-
-@NoMemAlfFina = [
-  meem-ar.medi meem-ar.medi.LamBaaMemInit meem-ar.medi.LamMemInit
-  meem-ar.medi.LamHaaMemInit meem-ar.medi.BaaMemInit meem-ar.medi.LamMemMedi
-  meem-ar.medi.SenBaaMemInit meem-ar.medi.BaaBaaMemInit
-  meem-ar.medi.LamMemInitTatweel meem-ar.medi.KafMemMedi meem-ar.medi.SenMemInit
-  heh-ar.medi.BaaHehMedi heh-ar.medi.PostTooth
-];
-
-feature ss02 {
-    featureNames {
-        name 3 1 0x0409 \"Alternate medial Meem and final Alef combination\";
-        name 3 1 0x0C01 \"شكل بديل للميم المتوسطة مع الألف المنتهية\";
-    };
-
-    lookupflag IgnoreMarks;
-    ignore sub @NoMemAlfFina meem-ar.medi' alef-ar.fina';
-    sub beh-ar.medi' lookup BaaMemAlfFina meem-ar.medi' lookup BaaMemAlfFina alef-ar.fina' lookup MemAlfFina;
-    sub [sad-ar.medi seen-ar.medi]' lookup MemAlfFina meem-ar.medi' lookup MemAlfFinaPostTooth alef-ar.fina' lookup MemAlfFina;
-    sub beh-ar.init.seen' lookup MemAlfFina seen-ar.medi.beh' lookup MemAlfFina meem-ar.medi' lookup MemAlfFinaPostTooth alef-ar.fina' lookup MemAlfFina;
-    sub meem-ar.medi' lookup MemAlfFina alef-ar.fina' lookup MemAlfFina;
-} ss02;
-
-feature ss03 {
-    featureNames {
-        name 3 1 0x0409 \"Localised @ and & symbols\";
-        name 3 1 0x0C01 \"شكل عربي لعلامتي @ و &\";
-    };
-
-    #sub at by at.ara;
-    #sub ampersand by ampersand.ara;
-} ss03;
-
-lookup SSShaddaKasra {
-    sub kasratan-ar by kasratan-ar.small;
-    sub kasra-ar by kasra-ar.small;
-} SSShaddaKasra;
-
-feature ss05 {
-    featureNames {
-        name 3 1 0x0409 \"Kasra is placed below Shadda instead of base glyph\";
-        name 3 1 0x0C01 \"وضع الكسرة تحت الشدة بدلا من تحت الحرف\";
-    };
-
-    sub shadda-ar [kasratan-ar kasra-ar]' lookup SSShaddaKasra;
-} ss05;
-
-# ss06 is used in lellah.fea
-# ss07 is used in kashida.fea
-# ss08 is used in local.fea
+} ss02_BaaMemAlfFina;
 ";
 name = stylisticsets;
 },
@@ -1876,7 +1908,7 @@ code = "lookup crown {
 @Kaf_3 = [kaf-ar.init kaf-ar.init.KafLam kaf-ar.init.PreHeh keheh-ar.isol];
 @Kaf_4 = [kaf-ar.init.KafYaaIsol];
 @Kaf_5 = [kaf-ar.init.KafMemInit kaf-ar.init.KafRaaIsol];
-@Raa_1 = [@RaaWaw dal-ar.fina dal-ar.isol dal-ar.fina.BaaDal dal-ar.fina.KafDal dal-ar.fina.LamDal];
+@Raa_1 = [@RehWaw dal-ar.fina dal-ar.isol dal-ar.fina.BaaDal dal-ar.fina.KafDal dal-ar.fina.LamDal];
 @Raa_2 = [reh-ar.fina.MemRaaIsol];
 @side2_3 = [seen-ar.init.SenHaaInit sad-ar.init.SadHaaInit lam-ar.init.LamHaaHaaInit];
 @side2_4 = [sad-ar.init.AboveHaa seen-ar.init.AboveHaa heh-ar.init.AboveHaa hah-ar.init.AboveHaa meem-ar.init.AboveHaa kaf-ar.init.AboveHaa ain-ar.init.AboveHaa];
@@ -1886,19 +1918,19 @@ code = "lookup crown {
 lookup kern_1 {
 	lookupflag 0;
     # we don't want to kern those if there is tashkil as it touches the kaf
-    pos @RaaWaw @Kaf_1 <-293 0 -293 0>;
-    pos @RaaWaw @Kaf_4 <-146 0 -146 0>;
+    pos @RehWaw @Kaf_1 <-293 0 -293 0>;
+    pos @RehWaw @Kaf_4 <-146 0 -146 0>;
     pos @Dal_1 @Kaf_1 <-293 0 -293 0>;
     pos @Dal_1 @Kaf_4 <-195 0 -195 0>;
 } kern_1;
 
 lookup kern_2 {
     lookupflag IgnoreMarks;
-    pos @RaaWaw @Kaf_5 <-293 0 -293 0>;
-    pos @RaaWaw [@Kaf_2 @Kaf_3] <-146 0 -146 0>;
-    pos @RaaWaw @side2_3 <-49 0 -49 0>;
-    #pos @RaaWaw @aYaa.init <39 0 39 0>;
-    pos @RaaWaw semicolon-ar <59 0 59 0>;
+    pos @RehWaw @Kaf_5 <-293 0 -293 0>;
+    pos @RehWaw [@Kaf_2 @Kaf_3] <-146 0 -146 0>;
+    pos @RehWaw @side2_3 <-49 0 -49 0>;
+    #pos @RehWaw @aYaa.init <39 0 39 0>;
+    pos @RehWaw semicolon-ar <59 0 59 0>;
     # Arabic semicolon
     pos @Dal_1 @Kaf_5 <-293 0 -293 0>;
     pos @Dal_1 [@Kaf_2 @Kaf_3] <-195 0 -195 0>;
@@ -1914,7 +1946,7 @@ lookup kern_2 {
 lookup kern_3 {
     lookupflag IgnoreMarks;
     # +ve kern so that the tail of raa/waw does not touch the dot of baa
-    #pos [@RaaWaw @AlefHamzaBelow] @aBaaDotBelow <83 0 83 0>;
+    #pos [@RehWaw @AlefHamzaBelow] @aBaaDotBelow <83 0 83 0>;
 } kern_3;
 
 lookup kern_4 {
@@ -2002,18 +2034,168 @@ code = "# Automatic Code";
 tag = mkmk;
 },
 {
-code = "# With ss05 on, kasra is below shadda, so move the shadda up a bit to
-# compensate for the kasra.
-pos shadda-ar [kasra-ar.small] <0 103 0 0>;
-pos shadda-ar [kasratan-ar.small] <0 171 0 0>;
+code = "# Replace baa glyphs with dot below following a raa or waw by an alternate ones
+# with low dots.
+lookupflag IgnoreMarks;
+    #sub @RaaWaw @aBaaDotBelow' by @aBaaLowDotBelow;
 ";
+labels = (
+{
+language = ENG;
+value = "Low Baa dot following a Raa or Waw";
+},
+{
+language = ARA;
+value = "خفض نقطة الباء المسبوقة براء أو واو";
+}
+);
+tag = ss01;
+},
+{
+code = "@NoMemAlfFina = [
+  meem-ar.medi meem-ar.medi.LamBaaMemInit meem-ar.medi.LamMemInit
+  meem-ar.medi.LamHaaMemInit meem-ar.medi.BaaMemInit meem-ar.medi.LamMemMedi
+  meem-ar.medi.SenBaaMemInit meem-ar.medi.BaaBaaMemInit
+  meem-ar.medi.LamMemInitTatweel meem-ar.medi.KafMemMedi meem-ar.medi.SenMemInit
+  heh-ar.medi.BaaHehMedi heh-ar.medi.PostTooth
+];
+
+lookupflag IgnoreMarks;
+    ignore
+	sub	 @NoMemAlfFina
+		 meem-ar.medi'
+		 alef-ar.fina'
+	;
+    sub	 beh-ar.medi' lookup ss02_BaaMemAlfFina
+		 meem-ar.medi' lookup ss02_BaaMemAlfFina
+		 alef-ar.fina' lookup ss02_MemAlfFina
+	;
+    sub [sad-ar.medi seen-ar.medi]' lookup ss02_MemAlfFina
+		 meem-ar.medi' lookup ss02_MemAlfFinaPostTooth
+		 alef-ar.fina' lookup ss02_MemAlfFina
+	;
+    sub	 beh-ar.init.seen' lookup ss02_MemAlfFina
+		 seen-ar.medi.beh' lookup ss02_MemAlfFina
+		 meem-ar.medi' lookup ss02_MemAlfFinaPostTooth
+		 alef-ar.fina' lookup ss02_MemAlfFina
+	;
+    sub	 meem-ar.medi' lookup ss02_MemAlfFina
+		 alef-ar.fina' lookup ss02_MemAlfFina
+	;
+";
+labels = (
+{
+language = ENG;
+value = "Alternate medial Meem and final Alef combination";
+},
+{
+language = ARA;
+value = "شكل بديل للميم المتوسطة مع الألف المنتهية";
+}
+);
+tag = ss02;
+},
+{
+code = "#sub at by at.ara;
+#sub ampersand by ampersand.ara;
+";
+labels = (
+{
+language = ENG;
+value = "Localised @ and & symbols";
+},
+{
+language = ARA;
+value = "شكل عربي لعلامتي @ و &";
+}
+);
+tag = ss03;
+},
+{
+code = "";
 labels = (
 {
 language = dflt;
 value = "";
 }
 );
+tag = ss04;
+},
+{
+code = "sub	 shadda-ar
+	[kasratan-ar kasra-ar]'
+by	[kasratan-ar.small kasra-ar.small]
+;
+
+# kasra is now below shadda, so move the shadda up a bit to
+# compensate for the kasra.
+pos shadda-ar [kasra-ar.small] <0 103 0 0>;
+pos shadda-ar [kasratan-ar.small] <0 171 0 0>;
+";
+labels = (
+{
+language = ENG;
+value = "Kasra is placed below Shadda instead of base glyph";
+},
+{
+language = ARA;
+value = "وضع الكسرة تحت الشدة بدلا من تحت الحرف";
+}
+);
 tag = ss05;
+},
+{
+code = "sub lam-ar.medi.Lellah2' by lam-ar.medi.Lellah;
+";
+labels = (
+{
+language = ENG;
+value = "No automatic vowel insertion above name of God";
+},
+{
+language = ARA;
+value = "لفظ الجلالة بدون شدة وألف صغيرة";
+}
+);
+tag = ss06;
+},
+{
+code = "lookupflag IgnoreMarks;
+    sub kashida-ar.7 by kashida-ar kashida-ar kashida-ar kashida-ar kashida-ar kashida-ar kashida-ar;
+    sub kashida-ar.6 by kashida-ar kashida-ar kashida-ar kashida-ar kashida-ar kashida-ar;
+    sub kashida-ar.5 by kashida-ar kashida-ar kashida-ar kashida-ar kashida-ar;
+    sub kashida-ar.4 by kashida-ar kashida-ar kashida-ar kashida-ar;
+    sub kashida-ar.3 by kashida-ar kashida-ar kashida-ar;
+    sub kashida-ar.2 by kashida-ar kashida-ar;
+    sub kashida-ar.1 by kashida-ar;
+    sub alef-ar.fina.tatweel by kashida-ar kashida-ar kashida-ar alef-ar.fina;
+";
+labels = (
+{
+language = ENG;
+value = "Disable curvilinear Kashida";
+},
+{
+language = ARA;
+value = "تعطيل الكشيدة المقوسة";
+}
+);
+tag = ss07;
+},
+{
+code = "sub @comma by @comma.alt;
+";
+labels = (
+{
+language = ENG;
+value = "Inverted Arabic comma";
+},
+{
+language = ARA;
+value = "فاصلة عربية مقلوبة";
+}
+);
+tag = ss08;
 }
 );
 fontMaster = (
