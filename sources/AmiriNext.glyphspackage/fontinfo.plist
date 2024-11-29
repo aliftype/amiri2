@@ -521,11 +521,11 @@ code = "feature ccmp {
 
 	# Heh family
 	sub heh-ar by heh-ar.isol;
-	sub tehMarbuta-ar by ae-ar twodotshorizontalabove-ar;
-	sub hehHamzaabove-ar by ae-ar hamzaabove-ar;
-	sub hehgoalHamzaabove-ar by hehgoal-ar hamzaabove-ar;
-	sub tehMarbutagoal-ar by hehgoal-ar twodotshorizontalabove-ar;
-	sub hehVinvertedabove-ar by hehDoachashmee-ar vinvertedabove-ar;
+	sub tehMarbuta-ar by heh-ar.isol twodotshorizontalabove-ar;
+	sub hehHamzaabove-ar by heh-ar.isol hamzaabove-ar;
+	sub hehgoalHamzaabove-ar by hehgoal-ar.isol hamzaabove-ar;
+	sub tehMarbutagoal-ar by hehgoal-ar.isol twodotshorizontalabove-ar;
+	sub hehVinvertedabove-ar by hehDoachashmee-ar.isol vinvertedabove-ar;
 
 	# Waw family
 	sub waw-ar by waw-ar.isol;
@@ -602,8 +602,8 @@ feature init {
 	sub noonThreedotsabove-ar by beh-ar.init threedotsdownbelow-ar;
 	sub noonAfrican-ar by beh-ar.init dotabove-ar;
 	sub heh-ar.isol by heh-ar.init;
-	sub hehDoachashmee-ar by heh-ar.init;
-	sub hehgoal-ar by hehgoal-ar.init;
+	sub hehDoachashmee-ar.isol by heh-ar.init;
+	sub hehgoal-ar.isol by hehgoal-ar.init;
 	sub alefMaksura-ar.isol by beh-ar.init;
 	sub yehFarsi-ar by beh-ar.init twodotshorizontalbelow-ar;
 	sub yehbarree-ar.isol by beh-ar.init twodotshorizontalbelow-ar;
@@ -632,8 +632,8 @@ feature medi {
 	sub noonThreedotsabove-ar by beh-ar.medi threedotsdownbelow-ar;
 	sub noonAfrican-ar by beh-ar.medi dotabove-ar;
 	sub heh-ar.isol by heh-ar.medi;
-	sub hehDoachashmee-ar by hehDoachashmee-ar.medi;
-	sub hehgoal-ar by hehgoal-ar.medi;
+	sub hehDoachashmee-ar.isol by hehDoachashmee-ar.medi;
+	sub hehgoal-ar.isol by hehgoal-ar.medi;
 	sub alefMaksura-ar.isol by beh-ar.medi;
 	sub yehFarsi-ar by beh-ar.medi twodotshorizontalbelow-ar;
 	sub yehbarree-ar.isol by beh-ar.medi twodotshorizontalbelow-ar;
@@ -664,8 +664,8 @@ feature fina {
 	sub noonAfrican-ar by noonghunna-ar.fina;
 	sub noonThreedotsabove-ar by noonghunna-ar.fina threedotsupabove-ar;
 	sub heh-ar.isol by heh-ar.fina;
-	sub hehDoachashmee-ar by hehDoachashmee-ar.fina;
-	sub hehgoal-ar by hehgoal-ar.fina;
+	sub hehDoachashmee-ar.isol by hehDoachashmee-ar.fina;
+	sub hehgoal-ar.isol by hehgoal-ar.fina;
 	sub ae-ar by heh-ar.fina;
 	sub waw-ar.isol by waw-ar.fina;
 	#sub waw-ar.alt by waw-ar.fina.alt;
@@ -678,6 +678,7 @@ feature fina {
 
 # isol
 feature rlig {
+	sub ae-ar by heh-ar.isol;
 	sub fehAfrican-ar by feh-ar.isol;
 	sub qafAfrican-ar by qaf-ar.isol;
 	sub qafThreedotsaboveAfrican-ar by qaf-ar.isol threedotsupabove-ar;
