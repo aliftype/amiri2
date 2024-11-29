@@ -8,6 +8,10 @@ name = DotAbove;
 pos = (213,463);
 },
 {
+name = DotBelow;
+pos = (255,-96);
+},
+{
 name = TashkilAbove;
 pos = (195,801);
 },
@@ -80,6 +84,10 @@ anchors = (
 {
 name = DotAbove;
 pos = (213,463);
+},
+{
+name = DotBelow;
+pos = (255,-96);
 },
 {
 name = TashkilAbove;
