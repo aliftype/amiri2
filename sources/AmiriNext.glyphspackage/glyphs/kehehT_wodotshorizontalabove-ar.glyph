@@ -1,14 +1,16 @@
 {
+category = Placeholder;
+direction = RTL;
 glyphname = "kehehTwodotshorizontalabove-ar";
 layers = (
 {
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
+alignment = 1;
 ref = "keheh-ar";
 },
 {
-alignment = 1;
 pos = (681,628);
 ref = "twodotshorizontalabove-ar";
 }
@@ -19,10 +21,10 @@ width = 1202;
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
+alignment = 1;
 ref = "keheh-ar";
 },
 {
-alignment = 1;
 pos = (681,628);
 ref = "twodotshorizontalabove-ar";
 }
@@ -30,6 +32,5 @@ ref = "twodotshorizontalabove-ar";
 width = 1202;
 }
 );
-subCategory = Placeholder;
 unicode = 1595;
 }

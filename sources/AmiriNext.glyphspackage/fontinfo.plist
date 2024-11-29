@@ -1,5 +1,5 @@
 {
-.appVersion = "3324";
+.appVersion = "3327";
 .formatVersion = 3;
 axes = (
 {
@@ -81,7 +81,7 @@ code = "@Digits = [zero-ar one-ar two-ar three-ar four-ar five-ar six-ar seven-a
 @Digits.medium = [zero-ar.medium one-ar.medium two-ar.medium three-ar.medium four-ar.medium five-ar.medium six-ar.medium seven-ar.medium eight-ar.medium nine-ar.medium fourFarsi-ar.medium fiveFarsi-ar.medium sixFarsi-ar.medium sevenFarsi-ar.medium fourFarsi-ar.urd.medium sixFarsi-ar.urd.medium sevenFarsi-ar.urd.medium];
 @Tashkil.above = [fathasmall-ar dammasmall-ar kasrasmall-ar fathatan-ar dammatan-ar fatha-ar damma-ar shadda-ar sukun-ar dammainverted-ar noonghunnaabove-ar fathaHorizont-ar vabove-ar vinvertedabove-ar dammareversed-ar fathatwodots-ar sukunround-ar sukunoval-ar hahabove-ar meemStopabove-ar maddalong-ar noonabove-ar rhombusStopabove-ar dotStopabove-ar openfathatan-ar opendammatan-ar openfathatan-ar.small fathatan-ar.small fatha-ar.small opendammatan-ar.small damma-ar.small fatha-ar.small2 sukun-ar.small2 dammatan-ar.small];
 @Tashkil.below = [kasratan-ar kasra-ar dotvowelbelow-ar rhombusStopbelow-ar meembelow-ar openkasratan-ar kasra-ar.small2];
-@RaaWaw = [reh-ar.fina reh-ar waw-ar.fina waw-ar reh-ar.fina.BaaRaaIsol waw-ar.fina.LamWawFina reh-ar.fina.BaaRaaFina reh-ar.fina.KafRaaFina reh-ar.fina.KafRaaIsol reh-ar.fina.HaaRaaIsol reh-ar.fina.LamRaaIsol reh-ar.fina.PostTooth];
+@RaaWaw = [reh-ar.fina reh-ar.isol waw-ar.fina waw-ar.isol reh-ar.fina.BaaRaaIsol waw-ar.fina.LamWawFina reh-ar.fina.BaaRaaFina reh-ar.fina.KafRaaFina reh-ar.fina.KafRaaIsol reh-ar.fina.HaaRaaIsol reh-ar.fina.LamRaaIsol reh-ar.fina.PostTooth];
 @aCurvedKashida = [kashida-ar.1 kashida-ar.2 kashida-ar.3 kashida-ar.4 kashida-ar.5 kashida-ar.6 kashida-ar.7];
 @aKashida = [kashida-ar @aCurvedKashida];
 ";
@@ -182,159 +182,170 @@ name = digits;
 },
 {
 code = "feature ccmp {
-  	sub highhamzaAlef-ar by highhamza-ar alef-ar;
-  	sub highhamzaWaw-ar by highhamza-ar waw-ar;
-  	sub highhamzaYeh-ar by highhamza-ar yehFarsi-ar;
-  	sub uHamzaabove-ar by highhamza-ar u-ar;
+  	sub highhamzaAlef-ar by highhamza-ar.isol alef-ar.isol;
+  	sub highhamzaWaw-ar by highhamza-ar.isol waw-ar.isol;
+  	sub highhamzaYeh-ar by highhamza-ar.isol yehFarsi-ar;
+  	sub uHamzaabove-ar by highhamza-ar.isol u-ar;
 
 	# Alef family
-	sub alefHamzaabove-ar by alef-ar hamzaabove-ar;
-	sub alefHamzabelow-ar by alef-ar hamzabelow-ar;
-	sub alefMadda-ar by alef-ar madda-ar;
-	sub alefWavyhamzaabove-ar by alef-ar wavyhamzaabove-ar;
-	sub alefWavyhamzabelow-ar by alef-ar wavyhamzabelow-ar;
-	sub alefWasla-ar by alef-ar wasla-ar;
-	sub alefTwoabove-ar by alef-ar twoabove-ar;
-	sub alefThreeabove-ar by alef-ar threeabove-ar;
+	sub alef-ar	by alef-ar.isol;
+	sub alefHamzaabove-ar by alef-ar.isol hamzaabove-ar;
+	sub alefHamzabelow-ar by alef-ar.isol hamzabelow-ar;
+	sub alefMadda-ar by alef-ar.isol madda-ar;
+	sub alefWavyhamzaabove-ar by alef-ar.isol wavyhamzaabove-ar;
+	sub alefWavyhamzabelow-ar by alef-ar.isol wavyhamzabelow-ar;
+	sub alefWasla-ar by alef-ar.isol wasla-ar;
+	sub alefTwoabove-ar by alef-ar.isol twoabove-ar;
+	sub alefThreeabove-ar by alef-ar.isol threeabove-ar;
 
 	# Beh family
-	sub beh-ar by behDotless-ar dotbelow-ar;
-	sub teh-ar by behDotless-ar twodotshorizontalabove-ar;
-	sub tehVabove-ar by behDotless-ar twodotshorizontalabove-ar vabove-ar;
-	sub theh-ar by behDotless-ar threedotsupabove-ar;
-	sub peh-ar by behDotless-ar threedotsdownbelow-ar;
-	sub pehVabove-ar by behDotless-ar vabove-ar threedotsdownbelow-ar;
-	sub beeh-ar by behDotless-ar twodotsverticalbelow-ar;
-	sub beheh-ar by behDotless-ar fourdotsbelow-ar;
-	sub tehThreedotsdown-ar by behDotless-ar threedotsdownabove-ar;
-	sub tteh-ar by behDotless-ar tahabove-ar.alt;
-	sub ttehVabove-ar by behDotless-ar tahabove-ar.alt vabove-ar;
-	sub tteheh-ar by behDotless-ar twodotsverticalabove-ar;
-	sub teheh-ar by behDotless-ar fourdotsabove-ar;
-	sub behThreedotshorizontalbelow-ar by behDotless-ar threedotshorizontalbelow-ar;
-	sub behThreedotsupabove-ar by behDotless-ar threedotsupabove-ar dotbelow-ar;
-	sub behThreedotsupbelow-ar by behDotless-ar threedotsupbelow-ar;
-	sub tehThreedotsupbelow-ar by behDotless-ar twodotshorizontalabove-ar threedotsupbelow-ar;
-	sub behTwodotsbelowDotabove-ar by behDotless-ar dotabove-ar twodotshorizontalbelow-ar;
-	sub behVinvertedbelow-ar by behDotless-ar vinvertedbelow-ar;
-	sub behVabove-ar by behDotless-ar vabove-ar;
-	sub behVbelow-ar by behDotless-ar vbelow-ar;
-	sub behhamzaabove-ar by behDotless-ar hamzaabove-ar dotbelow-ar;
-	sub behMeemabove-ar by behDotless-ar dotbelow-ar meemStopabove-ar.alt;
-	sub pehMeemabove-ar by behDotless-ar threedotsdownbelow-ar meemStopabove-ar.alt;
-	sub tehTehabove-ar by behDotless-ar tehabove-ar;
-	sub tehRing-ar by behDotless-ar twodotshorizontalabove-ar ring-ar.below;
+	sub behDotless-ar by behDotless-ar.isol;
+	sub beh-ar by behDotless-ar.isol dotbelow-ar;
+	sub teh-ar by behDotless-ar.isol twodotshorizontalabove-ar;
+	sub tehVabove-ar by behDotless-ar.isol twodotshorizontalabove-ar vabove-ar;
+	sub theh-ar by behDotless-ar.isol threedotsupabove-ar;
+	sub peh-ar by behDotless-ar.isol threedotsdownbelow-ar;
+	sub pehVabove-ar by behDotless-ar.isol vabove-ar threedotsdownbelow-ar;
+	sub beeh-ar by behDotless-ar.isol twodotsverticalbelow-ar;
+	sub beheh-ar by behDotless-ar.isol fourdotsbelow-ar;
+	sub tehThreedotsdown-ar by behDotless-ar.isol threedotsdownabove-ar;
+	sub tteh-ar by behDotless-ar.isol tahabove-ar.alt;
+	sub ttehVabove-ar by behDotless-ar.isol tahabove-ar.alt vabove-ar;
+	sub tteheh-ar by behDotless-ar.isol twodotsverticalabove-ar;
+	sub teheh-ar by behDotless-ar.isol fourdotsabove-ar;
+	sub behThreedotshorizontalbelow-ar by behDotless-ar.isol threedotshorizontalbelow-ar;
+	sub behThreedotsupabove-ar by behDotless-ar.isol threedotsupabove-ar dotbelow-ar;
+	sub behThreedotsupbelow-ar by behDotless-ar.isol threedotsupbelow-ar;
+	sub tehThreedotsupbelow-ar by behDotless-ar.isol twodotshorizontalabove-ar threedotsupbelow-ar;
+	sub behTwodotsbelowDotabove-ar by behDotless-ar.isol dotabove-ar twodotshorizontalbelow-ar;
+	sub behVinvertedbelow-ar by behDotless-ar.isol vinvertedbelow-ar;
+	sub behVabove-ar by behDotless-ar.isol vabove-ar;
+	sub behVbelow-ar by behDotless-ar.isol vbelow-ar;
+	sub behhamzaabove-ar by behDotless-ar.isol hamzaabove-ar dotbelow-ar;
+	sub behMeemabove-ar by behDotless-ar.isol dotbelow-ar meemStopabove-ar.alt;
+	sub pehMeemabove-ar by behDotless-ar.isol threedotsdownbelow-ar meemStopabove-ar.alt;
+	sub tehTehabove-ar by behDotless-ar.isol tehabove-ar;
+	sub tehRing-ar by behDotless-ar.isol twodotshorizontalabove-ar ring-ar.below;
   
 	# Jeem family
-	sub jeem-ar by hah-ar dotbelow-ar;
-	sub khah-ar by hah-ar dotabove-ar;
-	sub tcheh-ar by hah-ar threedotsdownbelow-ar;
-	sub hahThreedotsabove-ar by hah-ar threedotsupabove-ar;
-	sub hahHamzaabove-ar by hah-ar hamzaabove-ar;
-	sub hahTwodotsverticalabove-ar by hah-ar twodotsverticalabove-ar;
-	sub hahTwodotshorizontalabove-ar by hah-ar twodotshorizontalabove-ar;
-	sub hahTahabove-ar by hah-ar tahabove-ar.alt;
-	sub tcheheh-ar by hah-ar fourdotsbelow-ar;
-	sub nyeh-ar by hah-ar twodotshorizontalbelow-ar;
-	sub dyeh-ar by hah-ar twodotsverticalbelow-ar;
-	sub hahThreedotsupbelow-ar by hah-ar threedotsupbelow-ar;
-	sub hahTahbelow-ar by hah-ar tahbelow-ar;
-	sub hahTahTwodotshorizontalabove-ar by hah-ar twodotshorizontalbelow-ar tahabove-ar.alt;
-	sub hahFourbelow-ar by hah-ar fourbelow-ar;
-	sub jeemTwodotsabove-ar by hah-ar dotbelow-ar twodotshorizontalabove-ar;
-	sub jeemThreedotsabove-ar by hah-ar dotbelow-ar threedotsupabove-ar;
-	sub tchehDotabove-ar by hah-ar threedotsdownbelow-ar dotabove-ar;
-	sub tchehVabove-ar by hah-ar threedotsdownbelow-ar vabove-ar;
-	sub jeemThreedotsbelow-ar by hah-ar dotbelow_threedotsdownbelow-ar;
-	sub hahVinvertedbelow-ar by hah-ar vinvertedbelow-ar;
+	sub hah-ar by hah-ar.isol;
+	sub jeem-ar by hah-ar.isol dotbelow-ar;
+	sub khah-ar by hah-ar.isol dotabove-ar;
+	sub tcheh-ar by hah-ar.isol threedotsdownbelow-ar;
+	sub hahThreedotsabove-ar by hah-ar.isol threedotsupabove-ar;
+	sub hahHamzaabove-ar by hah-ar.isol hamzaabove-ar;
+	sub hahTwodotsverticalabove-ar by hah-ar.isol twodotsverticalabove-ar;
+	sub hahTwodotshorizontalabove-ar by hah-ar.isol twodotshorizontalabove-ar;
+	sub hahTahabove-ar by hah-ar.isol tahabove-ar.alt;
+	sub tcheheh-ar by hah-ar.isol fourdotsbelow-ar;
+	sub nyeh-ar by hah-ar.isol twodotshorizontalbelow-ar;
+	sub dyeh-ar by hah-ar.isol twodotsverticalbelow-ar;
+	sub hahThreedotsupbelow-ar by hah-ar.isol threedotsupbelow-ar;
+	sub hahTahbelow-ar by hah-ar.isol tahbelow-ar;
+	sub hahTahTwodotshorizontalabove-ar by hah-ar.isol twodotshorizontalbelow-ar tahabove-ar.alt;
+	sub hahFourbelow-ar by hah-ar.isol fourbelow-ar;
+	sub jeemTwodotsabove-ar by hah-ar.isol dotbelow-ar twodotshorizontalabove-ar;
+	sub jeemThreedotsabove-ar by hah-ar.isol dotbelow-ar threedotsupabove-ar;
+	sub tchehDotabove-ar by hah-ar.isol threedotsdownbelow-ar dotabove-ar;
+	sub tchehVabove-ar by hah-ar.isol threedotsdownbelow-ar vabove-ar;
+	sub jeemThreedotsbelow-ar by hah-ar.isol dotbelow_threedotsdownbelow-ar;
+	sub hahVinvertedbelow-ar by hah-ar.isol vinvertedbelow-ar;
 
 	# Dal family
-	sub thal-ar by dal-ar dotabove-ar;
-	sub ddal-ar by dal-ar tahabove-ar.alt;
-	sub dahal-ar by dal-ar twodotshorizontalabove-ar;
-	sub ddahal-ar by dal-ar twodotshorizontalbelow-ar;
-	sub dul-ar by dal-ar threedotsupabove-ar;
-	sub dalRing-ar by dal-ar ring-ar.below;
-	sub dalDotbelow-ar by dal-ar dotbelow-ar;
-	sub dalDotbelowTah-ar by dal-ar tahabove-ar.alt dotbelow-ar;
-	sub dalThreedotsdown-ar by dal-ar threedotsdownabove-ar;
-	sub dalFourdots-ar by dal-ar fourdotsabove-ar;
-	sub dalVinvertedabove-ar by dal-ar vinvertedabove-ar;
-	sub dalTwodotsverticalbelowTah-ar by dal-ar tahabove-ar.alt twodotsverticalbelow-ar;
-	sub dalVinvertedbelow-ar by dal-ar vinvertedbelow-ar;
-	sub dalThreedotsbelow-ar by dal-ar threedotsdownbelow-ar;
+	sub dal-ar by dal-ar.isol;
+	sub thal-ar by dal-ar.isol dotabove-ar;
+	sub ddal-ar by dal-ar.isol tahabove-ar.alt;
+	sub dahal-ar by dal-ar.isol twodotshorizontalabove-ar;
+	sub ddahal-ar by dal-ar.isol twodotshorizontalbelow-ar;
+	sub dul-ar by dal-ar.isol threedotsupabove-ar;
+	sub dalRing-ar by dal-ar.isol ring-ar.below;
+	sub dalDotbelow-ar by dal-ar.isol dotbelow-ar;
+	sub dalDotbelowTah-ar by dal-ar.isol tahabove-ar.alt dotbelow-ar;
+	sub dalThreedotsdown-ar by dal-ar.isol threedotsdownabove-ar;
+	sub dalFourdots-ar by dal-ar.isol fourdotsabove-ar;
+	sub dalVinvertedabove-ar by dal-ar.isol vinvertedabove-ar;
+	sub dalTwodotsverticalbelowTah-ar by dal-ar.isol tahabove-ar.alt twodotsverticalbelow-ar;
+	sub dalVinvertedbelow-ar by dal-ar.isol vinvertedbelow-ar;
+	sub dalThreedotsbelow-ar by dal-ar.isol threedotsdownbelow-ar;
 
 	# Reh family
-	sub zain-ar by reh-ar dotabove-ar;
-	sub jeh-ar by reh-ar threedotsupabove-ar;
-	sub rreh-ar by reh-ar tahabove-ar.alt;
-	sub rehv-ar by reh-ar vabove-ar;
-	sub rehRing-ar by reh-ar ring-ar.below;
-	sub rehDotbelow-ar by reh-ar dotbelow-ar;
-	sub rehVbelow-ar by reh-ar vbelow-ar;
-	sub rehDotbelowdotabove-ar by reh-ar dotabove-ar.alt dotbelow-ar;
-	sub rehTwodots-ar by reh-ar twodotshorizontalabove-ar;
-	sub rehFourdots-ar by reh-ar fourdotsabove-ar;
-	sub rehVinvertedabove-ar by reh-ar vinvertedabove-ar;
-	sub rehStroke-ar by reh-ar stroke-ar;
-	sub rehTwodotsverticalabove-ar by reh-ar twodotsverticalabove-ar;
-	sub rehHamzaabove-ar by reh-ar hamzaabove-ar;
-	sub rehTwodotshorizontalaboveTahabove-ar by reh-ar twodotshorizontalabove-ar tahabove-ar.alt;
-	sub zainVinvertedabove-ar by reh-ar dotabove-ar vinvertedabove-ar;
-	sub rehNoonabove-ar by reh-ar noonabove-ar;
+	sub reh-ar by reh-ar.isol;
+	sub zain-ar by reh-ar.isol dotabove-ar;
+	sub jeh-ar by reh-ar.isol threedotsupabove-ar;
+	sub rreh-ar by reh-ar.isol tahabove-ar.alt;
+	sub rehv-ar by reh-ar.isol vabove-ar;
+	sub rehRing-ar by reh-ar.isol ring-ar.below;
+	sub rehDotbelow-ar by reh-ar.isol dotbelow-ar;
+	sub rehVbelow-ar by reh-ar.isol vbelow-ar;
+	sub rehDotbelowdotabove-ar by reh-ar.isol dotabove-ar.alt dotbelow-ar;
+	sub rehTwodots-ar by reh-ar.isol twodotshorizontalabove-ar;
+	sub rehFourdots-ar by reh-ar.isol fourdotsabove-ar;
+	sub rehVinvertedabove-ar by reh-ar.isol vinvertedabove-ar;
+	sub rehStroke-ar by reh-ar.isol stroke-ar;
+	sub rehTwodotsverticalabove-ar by reh-ar.isol twodotsverticalabove-ar;
+	sub rehHamzaabove-ar by reh-ar.isol hamzaabove-ar;
+	sub rehTwodotshorizontalaboveTahabove-ar by reh-ar.isol twodotshorizontalabove-ar tahabove-ar.alt;
+	sub zainVinvertedabove-ar by reh-ar.isol dotabove-ar vinvertedabove-ar;
+	sub rehNoonabove-ar by reh-ar.isol noonabove-ar;
 
 	# Seen family
-	sub sheen-ar by seen-ar threedotsupabove-ar;
-	sub seenDotbelowDotabove-ar by seen-ar dotabove-ar dotbelow-ar;
-	sub sheenDotbelow-ar by seen-ar threedotsupabove-ar dotbelow-ar;
-	sub sheenThreedotsbelow-ar by seen-ar threedotsupabove-ar threedotsdownbelow-ar;
-	sub seenFourdotsabove-ar by seen-ar fourdotsabove-ar;
-	sub seenTwodotsverticalabove-ar by seen-ar twodotsverticalabove-ar;
-	sub seenTahTwodotshorizontalabove-ar by seen-ar twodotshorizontalabove-ar tahabove-ar.alt;
-	sub seenFourabove-ar by seen-ar fourabove-ar;
-	sub seenVinvertedabove-ar by seen-ar vinvertedabove-ar;
-	sub seenThreedotsbelow-ar by seen-ar threedotsdownbelow-ar;
+	sub seen-ar by seen-ar.isol;
+	sub sheen-ar by seen-ar.isol threedotsupabove-ar;
+	sub seenDotbelowDotabove-ar by seen-ar.isol dotabove-ar dotbelow-ar;
+	sub sheenDotbelow-ar by seen-ar.isol threedotsupabove-ar dotbelow-ar;
+	sub sheenThreedotsbelow-ar by seen-ar.isol threedotsupabove-ar threedotsdownbelow-ar;
+	sub seenFourdotsabove-ar by seen-ar.isol fourdotsabove-ar;
+	sub seenTwodotsverticalabove-ar by seen-ar.isol twodotsverticalabove-ar;
+	sub seenTahTwodotshorizontalabove-ar by seen-ar.isol twodotshorizontalabove-ar tahabove-ar.alt;
+	sub seenFourabove-ar by seen-ar.isol fourabove-ar;
+	sub seenVinvertedabove-ar by seen-ar.isol vinvertedabove-ar;
+	sub seenThreedotsbelow-ar by seen-ar.isol threedotsdownbelow-ar;
 
 	# Sad family
-	sub dad-ar by sad-ar dotabove-ar;
-	sub dadDotbelow-ar by sad-ar dotabove-ar dotbelow-ar;
-	sub sadThreedots-ar by sad-ar threedotsupabove-ar;
-	sub sadTwodotsbelow-ar by sad-ar twodotshorizontalbelow-ar;
-	sub sadThreedotsbelow-ar by sad-ar threedotsdownbelow-ar;
+	sub sad-ar by sad-ar.isol;
+	sub dad-ar by sad-ar.isol dotabove-ar;
+	sub dadDotbelow-ar by sad-ar.isol dotabove-ar dotbelow-ar;
+	sub sadThreedots-ar by sad-ar.isol threedotsupabove-ar;
+	sub sadTwodotsbelow-ar by sad-ar.isol twodotshorizontalbelow-ar;
+	sub sadThreedotsbelow-ar by sad-ar.isol threedotsdownbelow-ar;
 
 	# Tah family
-	sub zah-ar by tah-ar dotabove-ar;
-	sub tahThreedots-ar by tah-ar threedotsupabove-ar;
-	sub tahTwodotsabove-ar by tah-ar twodotshorizontalabove-ar;
-	sub tahDotbelow-ar by tah-ar dotbelow-ar;
-	sub tahThreedotsbelow-ar by tah-ar threedotsdownbelow-ar;
+	sub tah-ar by tah-ar.isol;
+	sub zah-ar by tah-ar.isol dotabove-ar;
+	sub tahThreedots-ar by tah-ar.isol threedotsupabove-ar;
+	sub tahTwodotsabove-ar by tah-ar.isol twodotshorizontalabove-ar;
+	sub tahDotbelow-ar by tah-ar.isol dotbelow-ar;
+	sub tahThreedotsbelow-ar by tah-ar.isol threedotsdownbelow-ar;
 
 	# Ain family
-	sub ghain-ar by ain-ar dotabove-ar;
-	sub ghainDotbelow-ar by ain-ar dotabove-ar dotbelow-ar;
-	sub ainThreedotsbelow-ar by ain-ar threedotsdownbelow-ar;
-	sub ainThreedots-ar by ain-ar threedotsupabove-ar;
-	sub ainTwodotshorizontalabove-ar by ain-ar twodotshorizontalabove-ar;
-	sub ainThreedotsdownabove-ar by ain-ar threedotsdownabove-ar;
-	sub ainTwodotsverticalabove-ar by ain-ar twodotsverticalabove-ar;
-	sub ghainThreedotsabove-ar by ain-ar dotabove_threedotsupabove-ar;
+	sub ain-ar by ain-ar.isol;
+	sub ghain-ar by ain-ar.isol dotabove-ar;
+	sub ghainDotbelow-ar by ain-ar.isol dotabove-ar dotbelow-ar;
+	sub ainThreedotsbelow-ar by ain-ar.isol threedotsdownbelow-ar;
+	sub ainThreedots-ar by ain-ar.isol threedotsupabove-ar;
+	sub ainTwodotshorizontalabove-ar by ain-ar.isol twodotshorizontalabove-ar;
+	sub ainThreedotsdownabove-ar by ain-ar.isol threedotsdownabove-ar;
+	sub ainTwodotsverticalabove-ar by ain-ar.isol twodotsverticalabove-ar;
+	sub ghainThreedotsabove-ar by ain-ar.isol dotabove_threedotsupabove-ar;
 
-	# Qaf/Fe family
-	sub feh-ar by fehDotless-ar dotabove-ar;
-	sub veh-ar by fehDotless-ar threedotsupabove-ar;
-	sub fehDotmovedbelow-ar by fehDotless-ar dotbelow-ar;
-	sub fehDotbelow-ar by fehDotless-ar dotabove-ar dotbelow-ar;
-	sub fehThreedotsbelow-ar by fehDotless-ar threedotsdownbelow-ar;
-	sub peheh-ar by fehDotless-ar fourdotsabove-ar;
-	sub fehTwodotsbelow-ar by fehDotless-ar twodotshorizontalbelow-ar;
-	sub fehThreedotsupbelow-ar by fehDotless-ar threedotsupbelow-ar;
-	sub fehDotbelowThreedotsabove-ar by fehDotless-ar threedotsupabove-ar dotbelow-ar;
+	# Qaf/Feh family
+	sub fehDotless-ar by fehDotless-ar.isol;
+	sub feh-ar by fehDotless-ar.isol dotabove-ar;
+	sub veh-ar by fehDotless-ar.isol threedotsupabove-ar;
+	sub fehDotmovedbelow-ar by fehDotless-ar.isol dotbelow-ar;
+	sub fehDotbelow-ar by fehDotless-ar.isol dotabove-ar dotbelow-ar;
+	sub fehThreedotsbelow-ar by fehDotless-ar.isol threedotsdownbelow-ar;
+	sub peheh-ar by fehDotless-ar.isol fourdotsabove-ar;
+	sub fehTwodotsbelow-ar by fehDotless-ar.isol twodotshorizontalbelow-ar;
+	sub fehThreedotsupbelow-ar by fehDotless-ar.isol threedotsupbelow-ar;
+	sub fehDotbelowThreedotsabove-ar by fehDotless-ar.isol threedotsupabove-ar dotbelow-ar;
 
-	sub qaf-ar by qafDotless-ar twodotshorizontalabove-ar;
-	sub qafDotabove-ar by qafDotless-ar dotabove-ar;
-	sub qafThreedotsabove-ar by qafDotless-ar threedotsupabove-ar;
-	sub qafDotbelow-ar by qafDotless-ar twodotshorizontalabove-ar dotbelow-ar;
-	sub qafDotbelowNoDotAbove-ar by qafDotless-ar dotbelow-ar;
+	sub qafDotless-ar by qafDotless-ar.isol;
+	sub qaf-ar by qafDotless-ar.isol twodotshorizontalabove-ar;
+	sub qafDotabove-ar by qafDotless-ar.isol dotabove-ar;
+	sub qafThreedotsabove-ar by qafDotless-ar.isol threedotsupabove-ar;
+	sub qafDotbelow-ar by qafDotless-ar.isol twodotshorizontalabove-ar dotbelow-ar;
+	sub qafDotbelowNoDotAbove-ar by qafDotless-ar.isol dotbelow-ar;
 
 	# Kaf family
 	sub kafThreedotsbelow-ar by kaf-ar threedotsdownbelow-ar;
@@ -342,48 +353,52 @@ code = "feature ccmp {
 	sub kafDotabove-ar by kaf-ar dotabove-ar;
 	sub kafTwodotshorizontalabove-ar by kaf-ar twodotshorizontalabove-ar;
 	sub kafDotbelow-ar by kaf-ar dotbelow-ar;
-	sub kafRing-ar by keheh-ar ring-ar.below;
-	sub gaf-ar by keheh-ar gafsarkashabove-ar;
-	sub kehehDotabove-ar by keheh-ar dotabove-ar;
-	sub kehehTwodotshorizontalabove-ar by keheh-ar twodotshorizontalabove-ar;
-	sub kehehThreedotsabove-ar by keheh-ar threedotsupabove-ar;
-	sub kehehThreedotsupbelow-ar by keheh-ar threedotsupbelow-ar;
-	sub kehehThreedotsbelow-ar by keheh-ar threedotsdownbelow-ar;
-	sub kehehVabove-ar by keheh-ar vabove-ar;
-	sub kehehTwodotsverticalbelow-ar by keheh-ar twodotsverticalbelow-ar;
-	sub gafRing-ar by keheh-ar gafsarkashabove-ar ring-ar.below;
-	sub gafThreedots-ar by keheh-ar gafsarkashabove-ar threedotsupabove-ar;
-	sub gafTwodotsbelow-ar by keheh-ar gafsarkashabove-ar twodotshorizontalbelow-ar;
-	sub ngoeh-ar by keheh-ar gafsarkashabove-ar twodotshorizontalabove-ar;
-	sub gueh-ar by keheh-ar gafsarkashabove-ar twodotsverticalbelow-ar;
-	#sub gafInvertedstroke-ar by keheh-ar gafsarkashcenter-ar;
-	#sub graf-ar by keheh-ar grafsarkashabove-ar;
+	sub kafRing-ar by keheh-ar.isol ring-ar.below;
+	sub gaf-ar by keheh-ar.isol gafsarkashabove-ar;
+	sub kehehDotabove-ar by keheh-ar.isol dotabove-ar;
+	sub kehehTwodotshorizontalabove-ar by keheh-ar.isol twodotshorizontalabove-ar;
+	sub kehehThreedotsabove-ar by keheh-ar.isol threedotsupabove-ar;
+	sub kehehThreedotsupbelow-ar by keheh-ar.isol threedotsupbelow-ar;
+	sub kehehThreedotsbelow-ar by keheh-ar.isol threedotsdownbelow-ar;
+	sub kehehVabove-ar by keheh-ar.isol vabove-ar;
+	sub kehehTwodotsverticalbelow-ar by keheh-ar.isol twodotsverticalbelow-ar;
+	sub gafRing-ar by keheh-ar.isol gafsarkashabove-ar ring-ar.below;
+	sub gafThreedots-ar by keheh-ar.isol gafsarkashabove-ar threedotsupabove-ar;
+	sub gafTwodotsbelow-ar by keheh-ar.isol gafsarkashabove-ar twodotshorizontalbelow-ar;
+	sub ngoeh-ar by keheh-ar.isol gafsarkashabove-ar twodotshorizontalabove-ar;
+	sub gueh-ar by keheh-ar.isol gafsarkashabove-ar twodotsverticalbelow-ar;
+	#sub gafInvertedstroke-ar by keheh-ar.isol gafsarkashcenter-ar;
+	#sub graf-ar by keheh-ar.isol grafsarkashabove-ar;
 
 	# Lam family
-	sub lamDotabove-ar by lam-ar dotabove-ar;
-	sub lamThreedotsabove-ar by lam-ar threedotsupabove-ar;
-	sub lamThreedotsbelow-ar by lam-ar threedotsdownbelow-ar;
-	sub lamVabove-ar by lam-ar vabove-ar;
-	sub lamBar-ar by lam-ar stroke-ar;
-	sub lamDoublebar-ar by lam-ar doublestroke-ar;
-	sub lamTahabove-ar by lam-ar tahabove-ar.alt;
+	sub lam-ar by lam-ar.isol;
+	sub lamDotabove-ar by lam-ar.isol dotabove-ar;
+	sub lamThreedotsabove-ar by lam-ar.isol threedotsupabove-ar;
+	sub lamThreedotsbelow-ar by lam-ar.isol threedotsdownbelow-ar;
+	sub lamVabove-ar by lam-ar.isol vabove-ar;
+	sub lamBar-ar by lam-ar.isol stroke-ar;
+	sub lamDoublebar-ar by lam-ar.isol doublestroke-ar;
+	sub lamTahabove-ar by lam-ar.isol tahabove-ar.alt;
 
 	# Meem family
-	sub meemDotabove-ar by meem-ar dotabove-ar;
-	sub meemDotbelow-ar by meem-ar dotbelow-ar;
-	sub meemThreedotsabove-ar by meem-ar threedotsupabove-ar;
+	sub meem-ar by meem-ar.isol;
+	sub meemDotabove-ar by meem-ar.isol dotabove-ar;
+	sub meemDotbelow-ar by meem-ar.isol dotbelow-ar;
+	sub meemThreedotsabove-ar by meem-ar.isol threedotsupabove-ar;
 
 	# Noon family
-	sub noon-ar by noonghunna-ar dotabove-ar;
-	sub noonDotbelow-ar by noonghunna-ar dotabove-ar dotbelow-ar;
-	sub rnoon-ar by noonghunna-ar tahabove-ar.alt;
-	sub noonRing-ar by noonghunna-ar dotabove-ar ring-ar.below;
-	sub noonTwodotsbelow-ar by noonghunna-ar dotabove-ar twodotshorizontalbelow-ar;
-	sub noonTahabove-ar by noonghunna-ar dotabove-ar tahabove-ar.alt;
-	sub noonVabove-ar by noonghunna-ar dotabove-ar vabove-ar;
-	sub noonVinvertedabove-ar by noonghunna-ar vinvertedabove-ar;
+	sub noonghunna-ar by noonghunna-ar.isol;
+	sub noon-ar by noonghunna-ar.isol dotabove-ar;
+	sub noonDotbelow-ar by noonghunna-ar.isol dotabove-ar dotbelow-ar;
+	sub rnoon-ar by noonghunna-ar.isol tahabove-ar.alt;
+	sub noonRing-ar by noonghunna-ar.isol dotabove-ar ring-ar.below;
+	sub noonTwodotsbelow-ar by noonghunna-ar.isol dotabove-ar twodotshorizontalbelow-ar;
+	sub noonTahabove-ar by noonghunna-ar.isol dotabove-ar tahabove-ar.alt;
+	sub noonVabove-ar by noonghunna-ar.isol dotabove-ar vabove-ar;
+	sub noonVinvertedabove-ar by noonghunna-ar.isol vinvertedabove-ar;
 
 	# Heh family
+	sub heh-ar by heh-ar.isol;
 	sub tehMarbuta-ar by ae-ar twodotshorizontalabove-ar;
 	sub hehHamzaabove-ar by ae-ar hamzaabove-ar;
 	sub hehgoalHamzaabove-ar by hehgoal-ar hamzaabove-ar;
@@ -391,141 +406,145 @@ code = "feature ccmp {
 	sub hehVinvertedabove-ar by hehDoachashmee-ar vinvertedabove-ar;
 
 	# Waw family
-	sub wawHamzaabove-ar by waw-ar hamzaabove-ar;
-	sub wawring-ar by waw-ar ring-ar.below;
-	sub wawTwodots-ar by waw-ar twodotshorizontalabove-ar;
-	sub wawDotabove-ar by waw-ar dotabove-ar;
-	sub kirghizoe-ar by waw-ar stroke-ar;
-	sub oe-ar by waw-ar vabove-ar;
-	sub u-ar by waw-ar dammainverted-ar.urd;
-	sub yu-ar by waw-ar alefabove-ar;
-	sub kirghizyu-ar by waw-ar vinvertedabove-ar;
-	sub ve-ar by waw-ar threedotsupabove-ar;
-	sub wawTwoabove-ar by waw-ar twoabove-ar;
-	sub wawThreeAbove-ar by waw-ar threeabove-ar;
-	#sub wawDotcenter-ar by waw-ar dotcenter-ar;
+	sub waw-ar by waw-ar.isol;
+	sub wawHamzaabove-ar by waw-ar.isol hamzaabove-ar;
+	sub wawring-ar by waw-ar.isol ring-ar.below;
+	sub wawTwodots-ar by waw-ar.isol twodotshorizontalabove-ar;
+	sub wawDotabove-ar by waw-ar.isol dotabove-ar;
+	sub kirghizoe-ar by waw-ar.isol stroke-ar;
+	sub oe-ar by waw-ar.isol vabove-ar;
+	sub u-ar by waw-ar.isol dammainverted-ar.urd;
+	sub yu-ar by waw-ar.isol alefabove-ar;
+	sub kirghizyu-ar by waw-ar.isol vinvertedabove-ar;
+	sub ve-ar by waw-ar.isol threedotsupabove-ar;
+	sub wawTwoabove-ar by waw-ar.isol twoabove-ar;
+	sub wawThreeAbove-ar by waw-ar.isol threeabove-ar;
+	#sub wawDotcenter-ar by waw-ar.isol dotcenter-ar;
 
 	# Yeh family
-	sub yeh-ar by alefMaksura-ar twodotshorizontalbelow-ar;
-	sub yehHamzaabove-ar by alefMaksura-ar hamzaabove-ar;
-	sub yehKashmiri-ar by alefMaksura-ar ring-ar.below;
+	sub alefMaksura-ar by alefMaksura-ar.isol;
+	sub yeh-ar by alefMaksura-ar.isol twodotshorizontalbelow-ar;
+	sub yehHamzaabove-ar by alefMaksura-ar.isol hamzaabove-ar;
+	sub yehKashmiri-ar by alefMaksura-ar.isol ring-ar.below;
 	sub yehVabove-ar by yehFarsi-ar vabove-ar;
 	sub yehFarsiVinverted-ar by yehFarsi-ar vinvertedabove-ar;
 	sub yehFarsiTwodotsabove-ar by yehFarsi-ar twodotshorizontalabove-ar;
 	sub yehFarsiThreedotsabove-ar by yehFarsi-ar threedotsupabove-ar;
 	sub yehFarsiTwoabove-ar by yehFarsi-ar twoabove-ar;
 	sub yehFarsiThreeabove-ar by yehFarsi-ar threeabove-ar;
-	sub yehFarsiFourbelow-ar by alefMaksura-ar fourbelow-ar;
-	sub e-ar by alefMaksura-ar twodotsverticalbelow-ar;
-	sub yehThreedotsbelow-ar by alefMaksura-ar threedotsdownbelow-ar;
-	sub yehTwodotsbelowHamzaabove-ar by alefMaksura-ar twodotshorizontalbelow-ar hamzaabove-ar;
-	sub yehTwodotsbelowDotabove-ar by alefMaksura-ar twodotshorizontalbelow-ar dotabove-ar;
-	sub yehTail-ar by alefMaksura-ar yeh.tail;
-	sub behDotless-ar by alefMaksura-ar twodotshorizontalbelow-ar noonabove-ar;
+	sub yehFarsiFourbelow-ar by alefMaksura-ar.isol fourbelow-ar;
+	sub e-ar by alefMaksura-ar.isol twodotsverticalbelow-ar;
+	sub yehThreedotsbelow-ar by alefMaksura-ar.isol threedotsdownbelow-ar;
+	sub yehTwodotsbelowHamzaabove-ar by alefMaksura-ar.isol twodotshorizontalbelow-ar hamzaabove-ar;
+	sub yehTwodotsbelowDotabove-ar by alefMaksura-ar.isol twodotshorizontalbelow-ar dotabove-ar;
+	sub yehTail-ar by alefMaksura-ar.isol yeh.tail;
+	sub yehTwodotsbelowNoonabove-ar by alefMaksura-ar.isol twodotshorizontalbelow-ar noonabove-ar;
 	#sub yehthin-ar.init by behDotless-ar.init.thin twodotshorizontalbelow-ar.small;
+
+	sub yehbarree-ar by yehbarree-ar.isol;
 } ccmp;
 
 feature ccmp {
 	lookupflag UseMarkFilteringSet [crown-ar];
-	sub	[alef-ar lam-ar]
+	sub	[alef-ar.isol lam-ar.isol]
 		 crown-ar'
 	by	 crown-ar.alt;
 
-	sub	[dal-ar]
+	sub	[dal-ar.isol]
 		 crown-ar'
 	by	 crown-ar.alt2;
 } ccmp;
 
 feature init {
-sub behDotless-ar by behDotless-ar.init;
-sub hah-ar by hah-ar.init;
-sub seen-ar by seen-ar.init;
-sub sad-ar by sad-ar.init;
-sub tah-ar by tah-ar.init;
-sub ain-ar by ain-ar.init;
-sub fehDotless-ar by fehDotless-ar.init;
+sub behDotless-ar.isol by behDotless-ar.init;
+sub hah-ar.isol by hah-ar.init;
+sub seen-ar.isol by seen-ar.init;
+sub sad-ar.isol by sad-ar.init;
+sub tah-ar.isol by tah-ar.init;
+sub ain-ar.isol by ain-ar.init;
+sub fehDotless-ar.isol by fehDotless-ar.init;
 sub fehAfrican-ar by fehDotless-ar.init dotbelow-ar;
-sub qafDotless-ar by fehDotless-ar.init;
+sub qafDotless-ar.isol by fehDotless-ar.init;
 sub qafAfrican-ar by fehDotless-ar.init dotabove-ar;
 #sub qafThreedotsaboveAfrican-ar by fehDotless-ar.init dotabove_threedotsupabove-ar;
 sub kaf-ar by kaf-ar.init;
 sub kafswash-ar by kafswash-ar.init;
-sub keheh-ar by kaf-ar.init;
-sub lam-ar by lam-ar.init;
-sub meem-ar by meem-ar.init;
-sub noonghunna-ar by behDotless-ar.init;
+sub keheh-ar.isol by kaf-ar.init;
+sub lam-ar.isol by lam-ar.init;
+sub meem-ar.isol by meem-ar.init;
+sub noonghunna-ar.isol by behDotless-ar.init;
 sub noonThreedotsabove-ar by behDotless-ar.init threedotsdownbelow-ar;
 sub noonAfrican-ar by behDotless-ar.init dotabove-ar;
-sub heh-ar by heh-ar.init;
+sub heh-ar.isol by heh-ar.init;
 sub hehDoachashmee-ar by heh-ar.init;
 sub hehgoal-ar by hehgoal-ar.init;
-sub alefMaksura-ar by behDotless-ar.init;
+sub alefMaksura-ar.isol by behDotless-ar.init;
 sub yehFarsi-ar by behDotless-ar.init twodotshorizontalbelow-ar;
 sub yehbarree-ar by behDotless-ar.init twodotshorizontalbelow-ar;
 #sub kashida-ar by kashida-ar.init;
 } init;
 
 feature medi {
-sub behDotless-ar by behDotless-ar.medi;
+sub behDotless-ar.isol by behDotless-ar.medi;
 #sub behDotless-ar.init.thin by behDotless-ar.medi.thin;
-sub hah-ar by hah-ar.medi;
-sub seen-ar by seen-ar.medi;
-sub sad-ar by sad-ar.medi;
-sub tah-ar by tah-ar.medi;
-sub ain-ar by ain-ar.medi;
-sub fehDotless-ar by fehDotless-ar.medi;
+sub hah-ar.isol by hah-ar.medi;
+sub seen-ar.isol by seen-ar.medi;
+sub sad-ar.isol by sad-ar.medi;
+sub tah-ar.isol by tah-ar.medi;
+sub ain-ar.isol by ain-ar.medi;
+sub fehDotless-ar.isol by fehDotless-ar.medi;
 sub fehAfrican-ar by fehDotless-ar.medi dotbelow-ar;
-sub qafDotless-ar by fehDotless-ar.medi;
+sub qafDotless-ar.isol by fehDotless-ar.medi;
 sub qafAfrican-ar by fehDotless-ar.medi dotabove-ar;
 #sub qafThreedotsaboveAfrican-ar by fehDotless-ar.medi dotabove_threedotsupabove-ar;
 sub kaf-ar by kaf-ar.medi;
 sub kafswash-ar by kafswash-ar.medi;
-sub keheh-ar by kaf-ar.medi;
-sub lam-ar by lam-ar.medi;
-sub meem-ar by meem-ar.medi;
-sub noonghunna-ar by behDotless-ar.medi;
+sub keheh-ar.isol by kaf-ar.medi;
+sub lam-ar.isol by lam-ar.medi;
+sub meem-ar.isol by meem-ar.medi;
+sub noonghunna-ar.isol by behDotless-ar.medi;
 sub noonThreedotsabove-ar by behDotless-ar.medi threedotsdownbelow-ar;
 sub noonAfrican-ar by behDotless-ar.medi dotabove-ar;
-sub heh-ar by heh-ar.medi;
+sub heh-ar.isol by heh-ar.medi;
 sub hehDoachashmee-ar by hehDoachashmee-ar.medi;
 sub hehgoal-ar by hehgoal-ar.medi;
-sub alefMaksura-ar by behDotless-ar.medi;
+sub alefMaksura-ar.isol by behDotless-ar.medi;
 sub yehFarsi-ar by behDotless-ar.medi twodotshorizontalbelow-ar;
 sub yehbarree-ar by behDotless-ar.medi twodotshorizontalbelow-ar;
 } medi;
 
 feature fina {
-sub alef-ar by alef-ar.fina;
-sub behDotless-ar by behDotless-ar.fina;
-sub hah-ar by hah-ar.fina;
-sub dal-ar by dal-ar.fina;
-sub reh-ar by reh-ar.fina;
+sub alef-ar.isol by alef-ar.fina;
+sub behDotless-ar.isol by behDotless-ar.fina;
+sub hah-ar.isol by hah-ar.fina;
+sub dal-ar.isol by dal-ar.fina;
+sub reh-ar.isol by reh-ar.fina;
 #sub rehLoop-ar by rehLoop-ar.fina;
-sub seen-ar by seen-ar.fina;
-sub sad-ar by sad-ar.fina;
-sub tah-ar by tah-ar.fina;
-sub ain-ar by ain-ar.fina;
-sub fehDotless-ar by fehDotless-ar.fina;
+sub seen-ar.isol by seen-ar.fina;
+sub sad-ar.isol by sad-ar.fina;
+sub tah-ar.isol by tah-ar.fina;
+sub ain-ar.isol by ain-ar.fina;
+sub fehDotless-ar.isol by fehDotless-ar.fina;
 sub fehAfrican-ar by fehDotless-ar.fina;
-sub qafDotless-ar by qafDotless-ar.fina;
+sub qafDotless-ar.isol by qafDotless-ar.fina;
 sub qafAfrican-ar by qafDotless-ar.fina;
 #sub qafThreedotsaboveAfrican-ar by qafDotless-ar.fina threedotsupabove-ar;
 sub kaf-ar by kafDotless-ar.fina miniKeheh-ar;
 sub kafswash-ar by kafswash-ar.fina;
-sub keheh-ar by keheh-ar.fina;
-sub lam-ar by lam-ar.fina;
-sub meem-ar by meem-ar.fina;
-sub noonghunna-ar by noonghunna-ar.fina;
+sub keheh-ar.isol by keheh-ar.fina;
+sub lam-ar.isol by lam-ar.fina;
+sub meem-ar.isol by meem-ar.fina;
+sub noonghunna-ar.isol by noonghunna-ar.fina;
 sub noonAfrican-ar by noonghunna-ar.fina;
 sub noonThreedotsabove-ar by noonghunna-ar.fina threedotsupabove-ar;
-sub heh-ar by heh-ar.fina;
+sub heh-ar.isol by heh-ar.fina;
 sub hehDoachashmee-ar by hehDoachashmee-ar.fina;
 sub hehgoal-ar by hehgoal-ar.fina;
 sub ae-ar by heh-ar.fina;
-sub waw-ar by waw-ar.fina;
+sub waw-ar.isol by waw-ar.fina;
 #sub waw-ar.alt by waw-ar.fina.alt;
 #sub wawStraight-ar by wawStraight-ar.fina;
-sub alefMaksura-ar by alefMaksura-ar.fina;
+sub alefMaksura-ar.isol by alefMaksura-ar.fina;
 sub yehFarsi-ar by alefMaksura-ar.fina;
 sub yehbarree-ar by yehbarree-ar.fina;
 #sub yehRohingya-ar by yehRohingya-ar.fina;
@@ -629,11 +648,11 @@ feature ccmp {
 # around it, so we simply override this by replacing glyphs around the hamza
 # with the forms that they would normally take if it was not there, and replace
 # the hamza wit its medial glyph that has a connecting stroke.
-@before.isol = [behDotless-ar hah-ar seen-ar sad-ar tah-ar ain-ar kafDotless-ar lam-ar meem-ar noonghunna-ar heh-ar alefMaksura-ar];
+@before.isol = [behDotless-ar.isol hah-ar.isol seen-ar.isol sad-ar.isol tah-ar.isol ain-ar.isol kafDotless-ar lam-ar.isol meem-ar.isol noonghunna-ar.isol heh-ar.isol alefMaksura-ar.isol];
 @before.init = [behDotless-ar.init hah-ar.init seen-ar.init sad-ar.init tah-ar.init ain-ar.init kaf-ar.init lam-ar.init meem-ar.init behDotless-ar.init heh-ar.init behDotless-ar.init];
 @before.medi = [behDotless-ar.medi hah-ar.medi seen-ar.medi sad-ar.medi tah-ar.medi ain-ar.medi kaf-ar.medi lam-ar.medi meem-ar.medi behDotless-ar.medi heh-ar.medi behDotless-ar.medi];
 @before.fina = [behDotless-ar.fina hah-ar.fina seen-ar.fina sad-ar.fina tah-ar.fina ain-ar.fina kafDotless-ar.fina lam-ar.fina meem-ar.fina noonghunna-ar.fina heh-ar.fina alefMaksura-ar.fina];
-@after.isol = [alef-ar heh-ar dal-ar reh-ar waw-ar];
+@after.isol = [alef-ar.isol heh-ar.isol dal-ar.isol reh-ar.isol waw-ar.isol];
 @after.fina = [alef-ar.fina heh-ar.fina dal-ar.fina reh-ar.fina waw-ar.fina];
 @before = [@aKashida alefabove-ar.medi yehabove-ar.medi highwaw-ar.medi @before.isol @before.fina];
 @after = [@aKashida alefabove-ar.medi yehabove-ar.medi highwaw-ar.medi alef-ar.fina.Tatweel @after.isol @before.isol @before.init];
@@ -649,38 +668,38 @@ lookup After {
 } After;
 
 lookup MedialHamza {
-    sub hamza-ar by hamza-ar.medi;
+    sub hamza-ar.isol by hamza-ar.medi;
 } MedialHamza;
 
 lookup FloatingHamza {
-    sub hamza-ar by hamza-ar.float;
+    sub hamza-ar.isol by hamza-ar.float;
     sub hamza-ar.medi by hamza-ar.float;
 } FloatingHamza;
 
 lookup LamAlefIsol {
-    sub lam-ar by lam-ar.init.LamAlfIsol;
-    sub alef-ar by alef-ar.fina.LamAlfIsol;
+    sub lam-ar.isol by lam-ar.init.LamAlfIsol;
+    sub alef-ar.isol by alef-ar.fina.LamAlfIsol;
 } LamAlefIsol;
 
 lookup LamAlefFina {
     sub lam-ar.fina by lam-ar.medi.LamAlfFina;
-    sub alef-ar by alef-ar.fina.LamAlfFina;
+    sub alef-ar.isol by alef-ar.fina.LamAlfFina;
 } LamAlefFina;
 
 feature rlig {
     lookupflag IgnoreMarks;
     # hamza between lam and alef needs special treatment as it should not have
     # a connecting stroke to avoid breaking lam-alef.
-    sub lam-ar' lookup LamAlefIsol hamza-ar' lookup FloatingHamza alef-ar' lookup LamAlefIsol;
-    sub lam-ar.fina' lookup LamAlefFina hamza-ar' lookup FloatingHamza alef-ar' lookup LamAlefFina;
+    sub lam-ar.isol' lookup LamAlefIsol hamza-ar.isol' lookup FloatingHamza alef-ar.isol' lookup LamAlefIsol;
+    sub lam-ar.fina' lookup LamAlefFina hamza-ar.isol' lookup FloatingHamza alef-ar.isol' lookup LamAlefFina;
     # Medial hamza.
-    sub @before' lookup Before hamza-ar' lookup MedialHamza @after' lookup After;
+    sub @before' lookup Before hamza-ar.isol' lookup MedialHamza @after' lookup After;
 } rlig;
 
 # This is the Unicode-sanctioned way of lam-alef with medial hamza.
 feature ccmp {
     lookupflag IgnoreMarks;
-    sub lam-ar hamza-ar.medi' lookup FloatingHamza alef-ar;
+    sub lam-ar.isol hamza-ar.medi' lookup FloatingHamza alef-ar.isol;
 } ccmp;
 
 # kern medial hamza between final lam-alef to avoid glyph overlap
@@ -693,7 +712,7 @@ feature kern {
 # alternate glyph for that
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [heh-ar heh-ar.fina] [wawSmall-ar]' by [wawSmall-ar.low];
+    sub [heh-ar.isol heh-ar.fina] [wawSmall-ar]' by [wawSmall-ar.low];
 } rlig;
 
 # some glyphs need more room to accommodate madda mark, so we change the advance
@@ -704,7 +723,7 @@ feature mark {
     # alef
     pos [alef-ar.fina alef-ar.fina.Wide alef-ar.fina.KafMemAlf alef-ar.fina.MemAlfFina] [maddalong-ar] <122 0 122 0>;
     pos [alef-ar.fina alef-ar.fina.Wide alef-ar.fina.KafMemAlf alef-ar.fina.MemAlfFina] [madda-ar] <171 0 171 0>;
-    pos [alef-ar] [maddalong-ar] <73 0 146 0>;
+    pos [alef-ar.isol] [maddalong-ar] <73 0 146 0>;
 } mark;
 ";
 name = quran;
@@ -823,7 +842,7 @@ lookup LamMediLellah {
 } LamMediLellah;
 
 # [اآٱ]
-@Ai = [alef-ar alefMadda-ar alefWasla-ar];
+@Ai = [alef-ar.isol alefMadda-ar alefWasla-ar];
 # [ا]
 @Af = [alef-ar.fina];# alefWasla-ar.fina];
 @Hf = [heh-ar.fina hehgoal-ar.fina];
@@ -835,17 +854,17 @@ lookup LamLamInitX {
 } LamLamInitX;
 
 # [بت]
-@Ignore = [ain-ar.fina ain-ar alef-ar alef-ar.fina behDotless-ar.fina behDotless-ar dal-ar.fina dal-ar fehDotless-ar.fina fehDotless-ar hah-ar.fina hah-ar heh-ar.fina heh-ar kafDotless-ar.fina kafDotless-ar lam-ar.fina lam-ar meem-ar.fina meem-ar noonghunna-ar.fina noonghunna-ar qafDotless-ar.fina qafDotless-ar reh-ar.fina reh-ar sad-ar.fina sad-ar seen-ar.fina seen-ar tah-ar.fina tah-ar waw-ar.fina waw-ar alefMaksura-ar.fina alefMaksura-ar];
+@Ignore = [ain-ar.fina ain-ar.isol alef-ar.isol alef-ar.fina behDotless-ar.fina behDotless-ar.isol dal-ar.fina dal-ar.isol fehDotless-ar.fina fehDotless-ar.isol hah-ar.fina hah-ar.isol heh-ar.fina heh-ar.isol kafDotless-ar.fina kafDotless-ar lam-ar.fina lam-ar.isol meem-ar.fina meem-ar.isol noonghunna-ar.fina noonghunna-ar.isol qafDotless-ar.fina qafDotless-ar.isol reh-ar.fina reh-ar.isol sad-ar.fina sad-ar.isol seen-ar.fina seen-ar.isol tah-ar.fina tah-ar.isol waw-ar.fina waw-ar.isol alefMaksura-ar.fina alefMaksura-ar.isol];
 feature rlig {
     lookupflag IgnoreMarks;
     # Allow الله/ولله/ـالله
-    ignore sub [@Ai @Af waw-ar] lam-ar.init' lam-ar.medi' @Hf;
+    ignore sub [@Ai @Af waw-ar.isol] lam-ar.init' lam-ar.medi' @Hf;
     # Supress any remaining *لله
     sub @Ignore lam-ar.init' lookup LamLamInitX lam-ar.medi' lookup LamLamInitX @Hf;
     # Allow فوالله
     ignore sub fehDotless-ar.init waw-ar.fina @Ai' lam-ar.init' lam-ar.medi' @Hf;
     # Allow والله
-    ignore sub waw-ar @Ai' lam-ar.init' lam-ar.medi' @Hf;
+    ignore sub waw-ar.isol @Ai' lam-ar.init' lam-ar.medi' @Hf;
     # Supress any remaining *الله
     sub @Ignore @Ai' lam-ar.init' lookup LamLamInitX lam-ar.medi' lookup LamLamInitX @Hf;
     # Allow فتالله/فبالله
@@ -883,18 +902,18 @@ feature rlig {
     sub lam-ar.init' lookup LamInitLellah shadda-ar' kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
     sub lam-ar.init' lookup LamInitLellah shadda-ar' kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
     # فلله
-    sub fehDotless-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
-    sub fehDotless-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
-    sub fehDotless-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
-    sub fehDotless-ar' fatha-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
-    sub fehDotless-ar' fatha-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
-    sub fehDotless-ar' fatha-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
-    sub fehDotless-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
-    sub fehDotless-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
-    sub fehDotless-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
-    sub fehDotless-ar' fatha-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
-    sub fehDotless-ar' fatha-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
-    sub fehDotless-ar' fatha-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
+    sub fehDotless-ar.isol' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
+    sub fehDotless-ar.isol' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
+    sub fehDotless-ar.isol' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
+    sub fehDotless-ar.isol' fatha-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
+    sub fehDotless-ar.isol' fatha-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
+    sub fehDotless-ar.isol' fatha-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
+    sub fehDotless-ar.isol' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
+    sub fehDotless-ar.isol' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
+    sub fehDotless-ar.isol' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
+    sub fehDotless-ar.isol' fatha-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
+    sub fehDotless-ar.isol' fatha-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
+    sub fehDotless-ar.isol' fatha-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
 } rlig;
 
 # Now put shadda+dagger alef above the medial lam if there are no marks on it.
@@ -1879,20 +1898,20 @@ features = (
 {
 code = "lookup crown {
 	lookupflag UseMarkFilteringSet [crown-ar.alt];
-	pos [alef-ar]' crown-ar.alt <100 0 100 0>;
+	pos [alef-ar.isol]' crown-ar.alt <100 0 100 0>;
 } crown;
 
-@Dal_1 = [dal-ar.fina dal-ar.fina.BaaDal dal-ar.fina.KafDal dal-ar.fina.LamDal dal-ar];
-@side1_4 = [heh-ar heh-ar.fina heh-ar.fina.KafHeh heh-ar.fina.LamHeh];
+@Dal_1 = [dal-ar.fina dal-ar.fina.BaaDal dal-ar.fina.KafDal dal-ar.fina.LamDal dal-ar.isol];
+@side1_4 = [heh-ar.isol heh-ar.fina heh-ar.fina.KafHeh heh-ar.fina.LamHeh];
 # final alef with no hamza above
 @Alf_1 = [alef-ar.fina.LamAlfFina]; #alefHamzabelow-ar.fina.LamAlfFina];
 @Alf_2 = [alef-ar.fina alef-ar.fina.KafAlf alef-ar.fina.KafMemAlf alef-ar.fina.LamAlfFina alef-ar.fina.LamAlfIsol alef-ar.fina.MemAlfFina];
 @Kaf_1 = [kaf-ar.init.KafHeh kaf-ar.init.KafMemIsol];
 @Kaf_2 = [kaf-ar.init.KafBaaInit kaf-ar.init.KafMemAlf];
-@Kaf_3 = [kaf-ar.init kaf-ar.init.KafLam kaf-ar.init.PreHeh keheh-ar];
+@Kaf_3 = [kaf-ar.init kaf-ar.init.KafLam kaf-ar.init.PreHeh keheh-ar.isol];
 @Kaf_4 = [kaf-ar.init.KafYaaIsol];
 @Kaf_5 = [kaf-ar.init.KafMemInit kaf-ar.init.KafRaaIsol];
-@Raa_1 = [@RaaWaw dal-ar.fina dal-ar dal-ar.fina.BaaDal dal-ar.fina.KafDal dal-ar.fina.LamDal];
+@Raa_1 = [@RaaWaw dal-ar.fina dal-ar.isol dal-ar.fina.BaaDal dal-ar.fina.KafDal dal-ar.fina.LamDal];
 @Raa_2 = [reh-ar.fina.MemRaaIsol];
 @side2_3 = [seen-ar.init.SenHaaInit sad-ar.init.SadHaaInit lam-ar.init.LamHaaHaaInit];
 @side2_4 = [sad-ar.init.AboveHaa seen-ar.init.AboveHaa heh-ar.init.AboveHaa hah-ar.init.AboveHaa meem-ar.init.AboveHaa kaf-ar.init.AboveHaa ain-ar.init.AboveHaa];
@@ -1952,7 +1971,7 @@ lookup kern_6 {
     # raa/waw/dal followed by isolated dagger alef followed by madda needs some
     # space to avoid fatha/madda clash
     pos @Raa_1' <98 0 98 0> fatha-ar alefabove-ar [madda-ar maddalong-ar];
-    pos [hamza-ar]' <98 0 98 0> fatha-ar alefabove-ar;
+    pos [hamza-ar.isol]' <98 0 98 0> fatha-ar alefabove-ar;
 } kern_6;
 
 lookup kern_7 {

@@ -1,4 +1,6 @@
 {
+category = Placeholder;
+direction = RTL;
 glyphname = "kafTwodotshorizontalabove-ar";
 layers = (
 {
@@ -36,6 +38,5 @@ ref = "twodotshorizontalabove-ar";
 width = 657;
 }
 );
-subCategory = Placeholder;
 unicode = 1919;
 }
