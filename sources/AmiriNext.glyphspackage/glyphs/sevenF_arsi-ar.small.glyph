@@ -1,7 +1,17 @@
 {
+category = Mark;
 glyphname = "sevenFarsi-ar.small";
 layers = (
 {
+anchors = (
+{
+name = _digits;
+},
+{
+name = digits;
+pos = (292,0);
+}
+);
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
@@ -12,6 +22,15 @@ ref = "seven-ar.small";
 width = 292;
 },
 {
+anchors = (
+{
+name = _digits;
+},
+{
+name = digits;
+pos = (292,0);
+}
+);
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
@@ -22,4 +41,7 @@ ref = "seven-ar.small";
 width = 292;
 }
 );
+sortName = ar3177.small;
+sortNameKeep = ar3177.small;
+subCategory = Nonspacing;
 }
