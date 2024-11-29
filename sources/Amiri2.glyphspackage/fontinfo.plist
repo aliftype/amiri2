@@ -525,8 +525,8 @@ feature ccmp {
 	sub heh-ar by heh-ar.isol;
 	sub tehMarbuta-ar by heh-ar.isol twodotshorizontalabove-ar;
 	sub hehHamzaabove-ar by heh-ar.isol hamzaabove-ar;
-	sub hehgoalHamzaabove-ar by hehgoal-ar.isol hamzaabove-ar;
-	sub tehMarbutagoal-ar by hehgoal-ar.isol twodotshorizontalabove-ar;
+	sub hehgoalHamzaabove-ar by hehgoal-ar hamzaabove-ar;
+	sub tehMarbutagoal-ar by hehgoal-ar twodotshorizontalabove-ar;
 	sub hehVinvertedabove-ar by hehDoachashmee-ar.isol vinvertedabove-ar;
 
 	# Waw family
@@ -605,7 +605,7 @@ feature init {
 	sub noonAfrican-ar by beh-ar.init dotabove-ar;
 	sub heh-ar.isol by heh-ar.init;
 	sub hehDoachashmee-ar.isol by heh-ar.init;
-	sub hehgoal-ar.isol by hehgoal-ar.init;
+	sub hehgoal-ar by heh-ar.init;
 	sub yeh-ar.isol by beh-ar.init;
 	sub yehFarsi-ar by beh-ar.init twodotshorizontalbelow-ar;
 	sub yehbarree-ar.isol by beh-ar.init twodotshorizontalbelow-ar;
@@ -635,7 +635,7 @@ feature medi {
 	sub noonAfrican-ar by beh-ar.medi dotabove-ar;
 	sub heh-ar.isol by heh-ar.medi;
 	sub hehDoachashmee-ar.isol by hehDoachashmee-ar.medi;
-	sub hehgoal-ar.isol by hehgoal-ar.medi;
+	sub hehgoal-ar by hehgoal-ar.medi;
 	sub yeh-ar.isol by beh-ar.medi;
 	sub yehFarsi-ar by beh-ar.medi twodotshorizontalbelow-ar;
 	sub yehbarree-ar.isol by beh-ar.medi twodotshorizontalbelow-ar;
@@ -667,7 +667,7 @@ feature fina {
 	sub noonThreedotsabove-ar by noon-ar.fina threedotsupabove-ar;
 	sub heh-ar.isol by heh-ar.fina;
 	sub hehDoachashmee-ar.isol by hehDoachashmee-ar.fina;
-	sub hehgoal-ar.isol by hehgoal-ar.fina;
+	sub hehgoal-ar by hehgoal-ar.fina;
 	sub ae-ar by heh-ar.fina;
 	sub waw-ar.isol by waw-ar.fina;
 	#sub waw-ar.alt by waw-ar.fina.alt;
@@ -680,13 +680,14 @@ feature fina {
 
 # isol
 feature rlig {
-	sub ae-ar by heh-ar.isol;
 	sub fehAfrican-ar by feh-ar.isol;
 	sub qafAfrican-ar by qaf-ar.isol;
 	sub qafThreedotsaboveAfrican-ar by qaf-ar.isol threedotsupabove-ar;
 	sub kaf-ar by kaf-ar.isol miniKeheh-ar;
 	sub noonThreedotsabove-ar by noon-ar.isol threedotsupabove-ar;
 	sub noonAfrican-ar by noon-ar.isol;
+	sub ae-ar by heh-ar.isol;
+	sub hehgoal-ar by heh-ar.isol;
 	sub yehFarsi-ar by yeh-ar.isol;
 } rlig;
 ";
