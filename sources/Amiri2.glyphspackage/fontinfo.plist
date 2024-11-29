@@ -188,11 +188,6 @@ name = "Don't use Production Names";
 value = 1;
 },
 {
-disabled = 1;
-name = "Enforce Compatibility Check";
-value = 1;
-},
-{
 name = "Write DisplayStrings";
 value = 0;
 },
@@ -738,7 +733,14 @@ feature rlig {
 name = kashida;
 },
 {
-code = "#
+code = "
+# This is the Unicode-sanctioned way of lam-alef with medial hamza.
+feature ccmp {
+    lookupflag UseMarkFilteringSet [hamzaabove-ar];
+    sub lam-ar.isol kashida-ar' hamzaabove-ar' alef-ar.isol by hamzaabove-ar.float;
+} ccmp;
+
+#
 # Small letters
 #
 # In Quranic orthography, there are two forms of dagger alef; a superscript one
@@ -756,82 +758,6 @@ feature ccmp {
     sub kashida-ar highwaw-ar by highwaw-ar.medi;
     sub kashida-ar hamzaabove-ar by hamza-ar.medi;
 } ccmp;
-
-#
-# Medial hamza
-#
-# Hamza should be shaping transparent, just like combining marks, while still
-# not a combining marks, I call t medial hamza because it \"floats\" between
-# adjacent letters. When a hamza comes between two letters that would normally
-# join, it will be placed between them over a connecting stroke, else it will
-# just set on the baseline.
-#
-# This is not recognized by Unicode, so we have to hack our way in the font to
-# override shaping decisions by OpenType engine.
-#
-# Since the layout engine considers hamza non-joiner, it will break joining
-# around it, so we simply override this by replacing glyphs around the hamza
-# with the forms that they would normally take if it was not there, and replace
-# the hamza wit its medial glyph that has a connecting stroke.
-@before.isol = [beh-ar.isol hah-ar.isol seen-ar.isol sad-ar.isol tah-ar.isol ain-ar.isol kaf-ar.isol lam-ar.isol meem-ar.isol noonghunna-ar.isol heh-ar.isol alefMaksura-ar.isol];
-@before.init = [beh-ar.init hah-ar.init seen-ar.init sad-ar.init tah-ar.init ain-ar.init kaf-ar.init lam-ar.init meem-ar.init beh-ar.init heh-ar.init beh-ar.init];
-@before.medi = [beh-ar.medi hah-ar.medi seen-ar.medi sad-ar.medi tah-ar.medi ain-ar.medi kaf-ar.medi lam-ar.medi meem-ar.medi beh-ar.medi heh-ar.medi beh-ar.medi];
-@before.fina = [beh-ar.fina hah-ar.fina seen-ar.fina sad-ar.fina tah-ar.fina ain-ar.fina kaf-ar.fina lam-ar.fina meem-ar.fina noonghunna-ar.fina heh-ar.fina alefMaksura-ar.fina];
-@after.isol = [alef-ar.isol heh-ar.isol dal-ar.isol reh-ar.isol waw-ar.isol];
-@after.fina = [alef-ar.fina heh-ar.fina dal-ar.fina reh-ar.fina waw-ar.fina];
-@before = [@Kashida alefabove-ar.medi yehabove-ar.medi highwaw-ar.medi @before.isol @before.fina];
-@after = [@Kashida alefabove-ar.medi yehabove-ar.medi highwaw-ar.medi alef-ar.fina.tatweel @after.isol @before.isol @before.init];
-lookup Before {
-    sub @before.isol by @before.init;
-    sub @before.fina by @before.medi;
-} Before;
-
-lookup After {
-    sub @before.isol by @before.fina;
-    sub @after.isol by @after.fina;
-    sub @before.init by @before.medi;
-} After;
-
-lookup MedialHamza {
-    sub hamza-ar.isol by hamza-ar.medi;
-} MedialHamza;
-
-lookup FloatingHamza {
-    sub hamza-ar.isol by hamza-ar.float;
-    sub hamza-ar.medi by hamza-ar.float;
-} FloatingHamza;
-
-lookup LamAlefIsol {
-    sub lam-ar.isol by lam-ar.init.alef;
-    sub alef-ar.isol by alef-ar.fina.lam.2;
-} LamAlefIsol;
-
-lookup LamAlefFina {
-    sub lam-ar.fina by lam-ar.medi.alef;
-    sub alef-ar.isol by alef-ar.fina.lam;
-} LamAlefFina;
-
-feature rlig {
-    lookupflag IgnoreMarks;
-    # hamza between lam and alef needs special treatment as it should not have
-    # a connecting stroke to avoid breaking lam-alef.
-    sub lam-ar.isol' lookup LamAlefIsol hamza-ar.isol' lookup FloatingHamza alef-ar.isol' lookup LamAlefIsol;
-    sub lam-ar.fina' lookup LamAlefFina hamza-ar.isol' lookup FloatingHamza alef-ar.isol' lookup LamAlefFina;
-    # Medial hamza.
-    sub @before' lookup Before hamza-ar.isol' lookup MedialHamza @after' lookup After;
-} rlig;
-
-# This is the Unicode-sanctioned way of lam-alef with medial hamza.
-feature ccmp {
-    lookupflag IgnoreMarks;
-    sub lam-ar.isol hamza-ar.medi' lookup FloatingHamza alef-ar.isol;
-} ccmp;
-
-# kern medial hamza between final lam-alef to avoid glyph overlap
-feature kern {
-    lookupflag IgnoreMarks;
-    pos hamza-ar.float alef-ar.fina.lam <-146 0 0 0>;
-} kern;
 
 # small waw after isolated/final heh is lower than usual, so we use an
 # alternate glyph for that
@@ -1154,7 +1080,6 @@ lookup LamAlfFina {
 feature rlig {
     lookupflag IgnoreMarks;
     sub [lam-ar.medi]' lookup LamAlfFina [alef-ar.fina]' lookup LamAlfFina;
-    sub [lam-ar.medi]' lookup LamAlfFina hamza-ar.float' [alef-ar.fina]' lookup LamAlfFina;
 } rlig;
 
 lookup KafLamHeh {
@@ -1588,7 +1513,6 @@ feature rlig {
     sub [lam-ar.init]' lookup LamMemHaaInit [meem-ar.medi]' lookup LamMemHaaInit [hah-ar.medi]' lookup LamMemHaaInit;
     sub [lam-ar.init]' lookup LamMemInit [meem-ar.medi]' lookup LamMemInit;
     sub [lam-ar.init]' lookup LamAlfIsol [alef-ar.fina]' lookup LamAlfIsol;
-    sub [lam-ar.init]' lookup LamAlfIsol hamza-ar.float' [alef-ar.fina]' lookup LamAlfIsol;
     sub [lam-ar.init]' lookup LamHaaMemInit [hah-ar.medi]' lookup LamHaaMemInit [meem-ar.medi]' lookup LamHaaMemInit;
     sub [beh-ar.init]' lookup BaaBaaMemInit [beh-ar.medi]' lookup BaaBaaMemInit [meem-ar.medi]' lookup BaaBaaMemInit;
     sub [beh-ar.init]' lookup BaaBaaHaaInit [beh-ar.medi]' lookup BaaBaaHaaInit [hah-ar.medi]' lookup BaaBaaHaaInit;
@@ -1601,7 +1525,6 @@ feature rlig {
     sub [beh-ar.init]' lookup BaaNonIsol [noonghunna-ar.fina]' lookup BaaNonIsol;
     sub [kaf-ar.medi]' lookup KafMemFina [meem-ar.fina]' lookup KafMemFina;
     sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi lam-ar.medi.alef]' lookup KafLamAlf [alef-ar.fina alef-ar.fina.lam];
-    sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi lam-ar.medi.alef]' lookup KafLamAlf hamza-ar.float' [alef-ar.fina alef-ar.fina.lam]; # see float hamza in quran.fea
     sub [beh-ar.init]' lookup BaaSenInit [seen-ar.medi]' lookup BaaSenInit;
     sub [beh-ar.init]' lookup BaaSenAltInit [seen-ar.fina]' lookup BaaSenInit;
     sub [kaf-ar.medi]' lookup KafRaaFina [reh-ar.fina]' lookup KafRaaFina;
