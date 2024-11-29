@@ -308,6 +308,10 @@ code = "feature ccmp {
   	sub highhamzaYeh-ar by highhamza-ar.isol yehFarsi-ar;
   	sub uHamzaabove-ar by highhamza-ar.isol u-ar;
 
+	# Hamza
+	sub hamza-ar by hamza-ar.isol;
+	sub highhamza-ar by highhamza-ar.isol;
+
 	# Alef family
 	sub alef-ar	by alef-ar.isol;
 	sub alefHamzaabove-ar by alef-ar.isol hamzaabove-ar;
