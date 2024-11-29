@@ -1057,14 +1057,14 @@ feature rlig {
 
 lookup BaaHeh {
     sub beh-ar.init by beh-ar.init.BaaHehInit;
-    #sub meem-ar.init.dots by meem-ar.init.MemHehInit;
+    sub meem-ar.init by meem-ar.init.MemHehInit;
     sub beh-ar.medi by beh-ar.medi.BaaHehMedi;
     sub heh-ar.medi by heh-ar.medi.BaaHehMedi;
 } BaaHeh;
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [beh-ar.init beh-ar.medi]' lookup BaaHeh [heh-ar.medi]' lookup BaaHeh;
+    sub [beh-ar.init beh-ar.medi meem-ar.init]' lookup BaaHeh [heh-ar.medi]' lookup BaaHeh;
 } rlig;
 
 lookup BaaBaaHeh {
@@ -1135,7 +1135,7 @@ lookup AllYaaIsol {
     sub ain-ar.init by ain-ar.init.AynYaaIsol;
     sub hah-ar.init by hah-ar.init.HaaYaaIsol;
     sub heh-ar.init by heh-ar.init.HehYaaIsol;
-    #sub meem-ar.init.dots by meem-ar.init.MemYaaIsol;
+    sub meem-ar.init by meem-ar.init.MemYaaIsol;
     sub yeh-ar.fina by yeh-ar.fina.KafYaaIsol;
 } AllYaaIsol;
 
@@ -1353,7 +1353,7 @@ lookup KafYaaFina {
 
 lookup LamMemMedi {
     sub lam-ar.medi by lam-ar.medi.LamMemMedi;
-    #sub meem-ar.medi.dots by meem-ar.medi.LamMemMedi;
+    sub meem-ar.medi by meem-ar.medi.LamMemMedi;
 } LamMemMedi;
 
 lookup SenBaaMemInit {
@@ -1502,14 +1502,14 @@ feature rlig {
     sub [kaf-ar.init kaf-ar.medi]' lookup KafHeh [heh-ar.fina dal-ar.fina]' lookup KafHeh;
     sub [lam-ar.medi]' lookup LamMemFina [meem-ar.fina]' lookup LamMemFina;
     sub [seen-ar.init sad-ar.init meem-ar.init]' lookup SenMemInit [meem-ar.medi]' lookup SenMemInit;
-    sub [kaf-ar.init beh-ar.init feh-ar.init lam-ar.init ain-ar.init hah-ar.init heh-ar.init]' lookup AllYaaIsol [yeh-ar.fina]' lookup AllYaaIsol;
+    sub [kaf-ar.init beh-ar.init feh-ar.init lam-ar.init ain-ar.init meem-ar.init hah-ar.init heh-ar.init]' lookup AllYaaIsol [yeh-ar.fina]' lookup AllYaaIsol;
     sub [beh-ar.init]' lookup BaaRaaIsol [reh-ar.fina]' lookup BaaRaaIsol;
     sub [lam-ar.init lam-ar.medi lam-ar.medi.LamLamInit]' lookup LamHehIsol [heh-ar.fina dal-ar.fina]' lookup LamHehIsol;
     sub [lam-ar.medi]' lookup LamWawFina [waw-ar.fina]' lookup LamWawFina;
     sub [feh-ar.medi]' lookup FaaYaaFina [yeh-ar.fina]' lookup FaaYaaFina;
     sub [lam-ar.init]' lookup LamLamHaaInit [lam-ar.medi]' lookup LamLamHaaInit [hah-ar.medi]' lookup LamLamHaaInit;
     sub [lam-ar.init]' lookup LamBaaMemInit [beh-ar.medi]' lookup LamBaaMemInit [meem-ar.medi]' lookup LamBaaMemInit;
-    #sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi]' lookup KafLamMemMedi [meem-ar.medi.dots]' lookup LamMemMedi;
+    sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi]' lookup KafLamMemMedi [meem-ar.medi]' lookup LamMemMedi;
     sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi lam-ar.medi.LamMemFina]' lookup KafLamMemFina [meem-ar.fina meem-ar.fina.LamMemFinaExtended]' lookup LamMemFina;
     sub [beh-ar.init]' lookup BaaDalIsol [dal-ar.fina]' lookup BaaDalIsol;
     sub [beh-ar.init]' lookup BaaBaaYaa [beh-ar.medi]' lookup BaaBaaYaa [yeh-ar.fina]' lookup BaaBaaYaa;
@@ -1539,7 +1539,7 @@ feature rlig {
     sub [kaf-ar.init]' lookup KafRaaIsol [reh-ar.fina]' lookup KafRaaIsol;
     sub [ain-ar.init]' lookup AynHaaInit [hah-ar.medi]' lookup AynHaaInit;
     sub [kaf-ar.medi ain-ar.medi]' lookup KafYaaFina [yeh-ar.fina]' lookup KafYaaFina;
-    #sub [lam-ar.medi]' lookup LamMemMedi [meem-ar.medi.dots]' lookup LamMemMedi;
+    sub [lam-ar.medi]' lookup LamMemMedi [meem-ar.medi]' lookup LamMemMedi;
     sub [seen-ar.init sad-ar.init]' lookup SenBaaMemInit [beh-ar.medi]' lookup SenBaaMemInit [meem-ar.medi]' lookup SenBaaMemInit;
     sub [beh-ar.init]' lookup BaaBaa [beh-ar.medi beh-ar.fina]' lookup BaaBaa;
     sub [hah-ar.init]' lookup HaaRaaIsol [reh-ar.fina]' lookup HaaRaaIsol;
@@ -1600,13 +1600,13 @@ lookup AynYaaBari {
     sub hehDoachashmee-ar.init by hehDoachashmee-ar.init.YaaBari;
     sub ain-ar.init by ain-ar.init.YaaBari;
     sub tah-ar.init by tah-ar.init.YaaBari;
-    #sub meem-ar.init.dots by meem-ar.init.YaaBari;
+    sub meem-ar.init by meem-ar.init.YaaBari;
     sub yehbarree-ar.fina by yehbarree-ar.fina.PostAyn;
 } AynYaaBari;
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [hah-ar.init heh-ar.init ain-ar.init tah-ar.init hehDoachashmee-ar.init]' lookup AynYaaBari yehbarree-ar.fina' lookup AynYaaBari;
+    sub [hah-ar.init heh-ar.init ain-ar.init meem-ar.init tah-ar.init hehDoachashmee-ar.init]' lookup AynYaaBari yehbarree-ar.fina' lookup AynYaaBari;
 } rlig;
 
 # default Faa.init+Mem.medi ligature is too narrow leading to mark clash of

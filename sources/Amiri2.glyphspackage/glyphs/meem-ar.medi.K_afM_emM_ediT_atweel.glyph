@@ -4,6 +4,10 @@ layers = (
 {
 anchors = (
 {
+name = DotBelow;
+pos = (265,-146);
+},
+{
 name = TashkilAbove;
 pos = (103,801);
 },
@@ -78,6 +82,10 @@ width = 343;
 },
 {
 anchors = (
+{
+name = DotBelow;
+pos = (265,-146);
+},
 {
 name = TashkilAbove;
 pos = (103,801);
