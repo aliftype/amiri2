@@ -1722,6 +1722,57 @@ feature rlig {
     sub [heh-ar.medi.PostTooth heh-ar.medi.BaaHehMedi]' lookup HehYaaFina [yeh-ar.fina]' lookup BaaYaaFina;
 } rlig;
 
+lookup MemAlfFina {
+    sub alef-ar.fina by alef-ar.fina.meem;
+    sub meem-ar.medi by meem-ar.medi.alef;
+    sub sad-ar.medi by sad-ar.medi.PreYaa;
+    sub seen-ar.medi by seen-ar.medi.PreYaa;
+    sub beh-ar.init.seen by beh-ar.init.seen.alt;
+    sub seen-ar.medi.beh by seen-ar.medi.beh.alt;
+} MemAlfFina;
+
+lookup MemAlfFinaPostTooth {
+    sub meem-ar.medi by meem-ar.medi.AlfPostTooth;
+} MemAlfFinaPostTooth;
+
+lookup BaaMemAlfFina {
+    sub beh-ar.medi by beh-ar.medi.BaaMemAlfFina;
+    sub meem-ar.medi by meem-ar.medi.BaaMemAlfFina;
+} BaaMemAlfFina;
+
+@NoMemAlfFina = [
+  meem-ar.medi meem-ar.medi.LamBaaMemInit meem-ar.medi.LamMemInit
+  meem-ar.medi.LamHaaMemInit meem-ar.medi.BaaMemInit meem-ar.medi.LamMemMedi
+  meem-ar.medi.SenBaaMemInit meem-ar.medi.BaaBaaMemInit
+  meem-ar.medi.LamMemInitTatweel meem-ar.medi.KafMemMedi meem-ar.medi.SenMemInit
+  heh-ar.medi.BaaHehMedi heh-ar.medi.PostTooth
+];
+
+feature rlig {
+	lookupflag IgnoreMarks;
+    ignore
+	sub	 @NoMemAlfFina
+		 meem-ar.medi'
+		 alef-ar.fina'
+	;
+    sub	 beh-ar.medi' lookup BaaMemAlfFina
+		 meem-ar.medi' lookup BaaMemAlfFina
+		 alef-ar.fina' lookup MemAlfFina
+	;
+    sub [sad-ar.medi seen-ar.medi]' lookup MemAlfFina
+		 meem-ar.medi' lookup MemAlfFinaPostTooth
+		 alef-ar.fina' lookup MemAlfFina
+	;
+    sub	 beh-ar.init.seen' lookup MemAlfFina
+		 seen-ar.medi.beh' lookup MemAlfFina
+		 meem-ar.medi' lookup MemAlfFinaPostTooth
+		 alef-ar.fina' lookup MemAlfFina
+	;
+    sub	 meem-ar.medi' lookup MemAlfFina
+		 alef-ar.fina' lookup MemAlfFina
+	;
+} rlig;
+
 # insert tatweel between ح and ك in فحك[ملير]
 lookup FaaHaaKaf {
     sub hah-ar.medi.FaaHaaInit by hah-ar.medi.FaaHaaInit kashida-ar.1;
@@ -1826,28 +1877,6 @@ feature rlig {
 } rlig;
 ";
 name = contextuals;
-},
-{
-code = "# ss02
-lookup ss02_MemAlfFina {
-    sub alef-ar.fina by alef-ar.fina.meem;
-    sub meem-ar.medi by meem-ar.medi.alef;
-    sub sad-ar.medi by sad-ar.medi.PreYaa;
-    sub seen-ar.medi by seen-ar.medi.PreYaa;
-    sub beh-ar.init.seen by beh-ar.init.seen.alt;
-    sub seen-ar.medi.beh by seen-ar.medi.beh.alt;
-} ss02_MemAlfFina;
-
-lookup ss02_MemAlfFinaPostTooth {
-    sub meem-ar.medi by meem-ar.medi.AlfPostTooth;
-} ss02_MemAlfFinaPostTooth;
-
-lookup ss02_BaaMemAlfFina {
-    sub beh-ar.medi by beh-ar.medi.BaaMemAlfFina;
-    sub meem-ar.medi by meem-ar.medi.BaaMemAlfFina;
-} ss02_BaaMemAlfFina;
-";
-name = stylisticsets;
 },
 {
 code = "lookup YaaBari3Kern {
@@ -2025,45 +2054,12 @@ value = "خفض نقطة الباء المسبوقة براء أو واو";
 tag = ss01;
 },
 {
-code = "@NoMemAlfFina = [
-  meem-ar.medi meem-ar.medi.LamBaaMemInit meem-ar.medi.LamMemInit
-  meem-ar.medi.LamHaaMemInit meem-ar.medi.BaaMemInit meem-ar.medi.LamMemMedi
-  meem-ar.medi.SenBaaMemInit meem-ar.medi.BaaBaaMemInit
-  meem-ar.medi.LamMemInitTatweel meem-ar.medi.KafMemMedi meem-ar.medi.SenMemInit
-  heh-ar.medi.BaaHehMedi heh-ar.medi.PostTooth
-];
-
-lookupflag IgnoreMarks;
-    ignore
-	sub	 @NoMemAlfFina
-		 meem-ar.medi'
-		 alef-ar.fina'
-	;
-    sub	 beh-ar.medi' lookup ss02_BaaMemAlfFina
-		 meem-ar.medi' lookup ss02_BaaMemAlfFina
-		 alef-ar.fina' lookup ss02_MemAlfFina
-	;
-    sub [sad-ar.medi seen-ar.medi]' lookup ss02_MemAlfFina
-		 meem-ar.medi' lookup ss02_MemAlfFinaPostTooth
-		 alef-ar.fina' lookup ss02_MemAlfFina
-	;
-    sub	 beh-ar.init.seen' lookup ss02_MemAlfFina
-		 seen-ar.medi.beh' lookup ss02_MemAlfFina
-		 meem-ar.medi' lookup ss02_MemAlfFinaPostTooth
-		 alef-ar.fina' lookup ss02_MemAlfFina
-	;
-    sub	 meem-ar.medi' lookup ss02_MemAlfFina
-		 alef-ar.fina' lookup ss02_MemAlfFina
-	;
+code = "
 ";
 labels = (
 {
-language = ENG;
-value = "Alternate medial Meem and final Alef combination";
-},
-{
-language = ARA;
-value = "شكل بديل للميم المتوسطة مع الألف المنتهية";
+language = dflt;
+value = "";
 }
 );
 tag = ss02;
