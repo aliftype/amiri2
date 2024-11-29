@@ -4,12 +4,24 @@ layers = (
 {
 anchors = (
 {
+name = DotAbove;
+pos = (133,353);
+},
+{
+name = DotBelow;
+pos = (155,-146);
+},
+{
 name = TashkilAbove;
 pos = (103,801);
 },
 {
 name = TashkilBelow;
 pos = (107,-327);
+},
+{
+name = TwoDotsAbove;
+pos = (73,353);
 },
 {
 name = entry;
@@ -81,12 +93,24 @@ width = 236;
 {
 anchors = (
 {
+name = DotAbove;
+pos = (133,353);
+},
+{
+name = DotBelow;
+pos = (155,-146);
+},
+{
 name = TashkilAbove;
 pos = (103,801);
 },
 {
 name = TashkilBelow;
 pos = (107,-327);
+},
+{
+name = TwoDotsAbove;
+pos = (73,353);
 },
 {
 name = entry;
