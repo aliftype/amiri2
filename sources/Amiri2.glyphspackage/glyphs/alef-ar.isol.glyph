@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*HamzaBelow";
+pos = (161,-293);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [hamzabelow-ar wavyhamzabelow-ar]; @RehWaw *";
+};
+},
+{
 name = DigitAbove;
 pos = (-17,625);
 },
@@ -60,6 +67,13 @@ width = 217;
 },
 {
 anchors = (
+{
+name = "*HamzaBelow";
+pos = (161,-293);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [hamzabelow-ar wavyhamzabelow-ar]; @RehWaw *";
+};
+},
 {
 name = DigitAbove;
 pos = (-17,625);
