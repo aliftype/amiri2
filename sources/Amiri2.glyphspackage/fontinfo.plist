@@ -207,8 +207,7 @@ languagesystem arab URD;
 languagesystem arab SND;
 languagesystem arab KSH;
 languagesystem arab MLY;
-languagesystem latn dflt;
-languagesystem latn TRK;
+languagesystem arab PAS;
 ";
 name = Languagesystems;
 },
@@ -1760,14 +1759,47 @@ feature rlig {
 
 feature rlig {
     script arab;
-    language ARA;
-    lookupflag IgnoreMarks;
+    language dflt;
+
     # Replace teh init following teh/theh medi by a teh init with two vertical
     # dots.
-    #sub teh-ar.init.BaaBaaIsol' [teh-ar.medi.BaaBaaInit theh-ar.medi.BaaBaaInit] by tteheh-ar.init.BaaBaaIsol;
-    #sub teh-ar.init.High' [teh-ar.medi.High theh-ar.medi.High] by tteheh-ar.init.High;
+    lookupflag UseMarkFilteringSet [twodotshorizontalabove-ar threedotsupabove-ar];
+    sub	 beh-ar.init.BaaBaaIsol
+		 twodotshorizontalabove-ar'
+		 beh-ar.medi.BaaBaaInit
+		 [twodotshorizontalabove-ar threedotsupabove-ar]
+	by	 twodotsverticalabove-ar
+	;
+    sub	 beh-ar.init.high
+		 twodotshorizontalabove-ar'
+		 beh-ar.medi.high
+		 [twodotshorizontalabove-ar threedotsupabove-ar]
+	by	 twodotsverticalabove-ar;
+
+	# Exclude SND because it used vertical dots for dfferent letters
+	language ARA;
+	language KSH;
+	language MLY;
+	language URD;
+	language PAS;
+} rlig;
+
+feature rlig {
+    script arab;
+    language dflt;
     # Ditto for يبين and co.
-    #sub [beh-ar.medi.BaaBaaInit yeh-ar.medi.BaaBaaInit] [yeh-ar.medi.BaaNonFina yeh-ar.medi.BaaRaaFina]' by [e-ar.medi.BaaNonFina e-ar.medi.BaaRaaFina];
+    lookupflag UseMarkFilteringSet [dotbelow-ar twodotshorizontalbelow-ar];
+    sub	 [beh-ar.medi.BaaBaaInit]
+		 dotbelow-ar
+		 [beh-ar.medi.BaaNonFina beh-ar.medi.BaaRaaFina]
+		 twodotshorizontalbelow-ar'
+	by	 twodotsverticalbelow-ar;
+
+	# Exclude SND & PAS because they use vertical dots for dfferent letters
+	language ARA;
+	language KSH;
+	language MLY;
+	language URD;
 } rlig;
 
 # Insert kashida between final ع and the kasra below the preceding letter
