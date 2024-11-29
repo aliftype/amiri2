@@ -1,5 +1,6 @@
 {
-glyphname = "alef-ar.fina.Narrow";
+export = 0;
+glyphname = "alef-ar.fina.narrow";
 layers = (
 {
 anchors = (
