@@ -1,5 +1,6 @@
 {
-color = 0;
+category = Placeholder;
+direction = RTL;
 glyphname = "highhamzaYeh-ar";
 layers = (
 {
@@ -7,10 +8,10 @@ layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
 pos = (764,0);
-ref = "highhamza-ar";
+ref = "highhamza-ar.isol";
 },
 {
-ref = "alefMaksura-ar";
+ref = "alefMaksura-ar.isol";
 }
 );
 width = 1145;
@@ -20,15 +21,14 @@ layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
 pos = (764,0);
-ref = "highhamza-ar";
+ref = "highhamza-ar.isol";
 },
 {
-ref = "alefMaksura-ar";
+ref = "alefMaksura-ar.isol";
 }
 );
 width = 1145;
 }
 );
-subCategory = Placeholder;
 unicode = 1656;
 }

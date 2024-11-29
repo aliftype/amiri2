@@ -1,10 +1,13 @@
 {
+category = Placeholder;
+direction = RTL;
 glyphname = "ainThreedotsdownabove-ar";
 layers = (
 {
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
+alignment = 1;
 ref = "ain-ar";
 },
 {
@@ -18,6 +21,7 @@ width = 540;
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
+alignment = 1;
 ref = "ain-ar";
 },
 {
@@ -28,8 +32,5 @@ ref = "threedotsdownabove-ar";
 width = 540;
 }
 );
-sortName = ar0676;
-sortNameKeep = ar1332;
-subCategory = Placeholder;
 unicode = 1886;
 }

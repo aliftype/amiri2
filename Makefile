@@ -57,7 +57,7 @@ ${FONT}: ${GLYPHSFILE}
 			      --flatten-components \
 			      --filter ... \
 			      --filter DecomposeTransformedComponentsFilter \
-			      --filter "alifTools.filters::ClearPlaceholdersFilter()" \
+			      --filter "alifTools.filters::ClearPlaceholdersFilter(outlines=False)" \
 			      --filter "alifTools.filters::FontVersionFilter(fontVersion=${VERSION})"
 
 ${TESTDIR}/%.json: ${TESTDIR}/%.yaml ${FONT}

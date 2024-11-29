@@ -185,5 +185,6 @@ width = 362;
 }
 );
 script = arabic;
+sortName = unj10EF9.alt;
 subCategory = Nonspacing;
 }
