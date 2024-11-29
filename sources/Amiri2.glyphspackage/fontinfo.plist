@@ -1740,21 +1740,8 @@ lookup BaaMemAlfFina {
     sub meem-ar.medi by meem-ar.medi.BaaMemAlfFina;
 } BaaMemAlfFina;
 
-@NoMemAlfFina = [
-  meem-ar.medi meem-ar.medi.LamBaaMemInit meem-ar.medi.LamMemInit
-  meem-ar.medi.LamHaaMemInit meem-ar.medi.BaaMemInit meem-ar.medi.LamMemMedi
-  meem-ar.medi.SenBaaMemInit meem-ar.medi.BaaBaaMemInit
-  meem-ar.medi.LamMemInitTatweel meem-ar.medi.KafMemMedi meem-ar.medi.SenMemInit
-  heh-ar.medi.BaaHehMedi heh-ar.medi.PostTooth
-];
-
 feature rlig {
 	lookupflag IgnoreMarks;
-    ignore
-	sub	 @NoMemAlfFina
-		 meem-ar.medi'
-		 alef-ar.fina'
-	;
     sub	 beh-ar.medi' lookup BaaMemAlfFina
 		 meem-ar.medi' lookup BaaMemAlfFina
 		 alef-ar.fina' lookup MemAlfFina
