@@ -1,5 +1,5 @@
 {
-glyphname = "beh-ar.init.BaaSenAltInit";
+glyphname = "beh-ar.init.seen.alt";
 layers = (
 {
 anchors = (
@@ -69,7 +69,7 @@ shapes = (
 {
 alignment = -1;
 pos = (0,-67);
-ref = "beh-ar.init.BaaSenInit";
+ref = "beh-ar.init.seen";
 }
 );
 width = 219;
@@ -142,7 +142,7 @@ shapes = (
 {
 alignment = -1;
 pos = (0,-67);
-ref = "beh-ar.init.BaaSenInit";
+ref = "beh-ar.init.seen";
 }
 );
 width = 219;
