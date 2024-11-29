@@ -21,7 +21,7 @@ ref = "meem-ar.medi.BaaMemAlfFina";
 {
 alignment = -1;
 pos = (49,0);
-ref = "behDotless-ar.medi.BaaMemAlfFina";
+ref = "beh-ar.medi.BaaMemAlfFina";
 }
 );
 width = 284;
@@ -46,7 +46,7 @@ ref = "meem-ar.medi.BaaMemAlfFina";
 {
 alignment = -1;
 pos = (49,0);
-ref = "behDotless-ar.medi.BaaMemAlfFina";
+ref = "beh-ar.medi.BaaMemAlfFina";
 }
 );
 width = 284;

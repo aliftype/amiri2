@@ -29,7 +29,7 @@ ref = "heh-ar.medi.HehYaaFina";
 {
 alignment = -1;
 pos = (441,0);
-ref = "behDotless-ar.medi.BaaHehMedi";
+ref = "beh-ar.medi.BaaHehMedi";
 }
 );
 width = 754;
@@ -62,7 +62,7 @@ ref = "heh-ar.medi.HehYaaFina";
 {
 alignment = -1;
 pos = (441,0);
-ref = "behDotless-ar.medi.BaaHehMedi";
+ref = "beh-ar.medi.BaaHehMedi";
 }
 );
 width = 754;

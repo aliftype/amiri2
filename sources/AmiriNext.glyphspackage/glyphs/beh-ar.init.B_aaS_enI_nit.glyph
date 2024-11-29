@@ -1,0 +1,241 @@
+{
+glyphname = "beh-ar.init.BaaSenInit";
+layers = (
+{
+anchors = (
+{
+name = DigitAbove;
+pos = (59,684);
+},
+{
+name = DigitBelow;
+pos = (145,-122);
+},
+{
+name = DotAbove;
+pos = (59,684);
+},
+{
+name = DotBelow;
+pos = (145,-122);
+},
+{
+name = DotBelowAlt;
+pos = (145,-366);
+},
+{
+name = HamzaAbove;
+pos = (59,684);
+},
+{
+name = HamzaBelow;
+pos = (145,-122);
+},
+{
+name = RingBelow;
+pos = (88,112);
+},
+{
+name = TaaAbove;
+pos = (59,586);
+},
+{
+name = TashkilAbove;
+pos = (5,801);
+},
+{
+name = TashkilBelow;
+pos = (145,-327);
+},
+{
+name = TwoDotsAbove;
+pos = (4,684);
+},
+{
+name = TwoDotsBelow;
+pos = (96,-122);
+},
+{
+name = TwoDotsBelowAlt;
+pos = (96,-366);
+},
+{
+name = VAbove;
+pos = (59,684);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+closed = 1;
+nodes = (
+(126,64,o),
+(136,72,o),
+(143,88,cs),
+(150,104,o),
+(154,121,o),
+(156,136,c),
+(170,242,o),
+(147,362,o),
+(88,497,cs),
+(86,501,o),
+(84,503,o),
+(81,503,cs),
+(78,503,o),
+(76,502,o),
+(75,498,cs),
+(68,474,o),
+(62,449,o),
+(59,426,cs),
+(56,403,o),
+(56,390,o),
+(58,386,cs),
+(105,293,o),
+(128,214,o),
+(128,151,cs),
+(128,143,o),
+(127,140,o),
+(122,141,cs),
+(66,159,o),
+(27,191,o),
+(6,238,cs),
+(3,244,o),
+(0,248,o),
+(-3,248,cs),
+(-9,248,o),
+(-12,241,o),
+(-13,228,cs),
+(-14,215,o),
+(-14,201,o),
+(-12,186,cs),
+(-10,171,o),
+(-6,159,o),
+(0,152,cs),
+(43,93,o),
+(81,64,o),
+(115,64,cs)
+);
+}
+);
+width = 219;
+},
+{
+anchors = (
+{
+name = DigitAbove;
+pos = (59,684);
+},
+{
+name = DigitBelow;
+pos = (145,-122);
+},
+{
+name = DotAbove;
+pos = (59,684);
+},
+{
+name = DotBelow;
+pos = (145,-122);
+},
+{
+name = DotBelowAlt;
+pos = (145,-366);
+},
+{
+name = HamzaAbove;
+pos = (59,684);
+},
+{
+name = HamzaBelow;
+pos = (145,-122);
+},
+{
+name = RingBelow;
+pos = (88,112);
+},
+{
+name = TaaAbove;
+pos = (59,586);
+},
+{
+name = TashkilAbove;
+pos = (5,801);
+},
+{
+name = TashkilBelow;
+pos = (145,-327);
+},
+{
+name = TwoDotsAbove;
+pos = (4,684);
+},
+{
+name = TwoDotsBelow;
+pos = (96,-122);
+},
+{
+name = TwoDotsBelowAlt;
+pos = (96,-366);
+},
+{
+name = VAbove;
+pos = (59,684);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+closed = 1;
+nodes = (
+(127,49,o),
+(140,59,o),
+(149,79,cs),
+(158,99,o),
+(164,117,o),
+(166,134,cs),
+(179,248,o),
+(157,371,o),
+(98,509,cs),
+(92,524,o),
+(85,535,o),
+(79,534,cs),
+(73,533,o),
+(67,522,o),
+(63,507,cs),
+(52,471,o),
+(45,441,o),
+(42,409,cs),
+(41,398,o),
+(40,387,o),
+(44,379,cs),
+(93,284,o),
+(120,211,o),
+(124,161,cs),
+(124,158,o),
+(122,156,o),
+(118,157,cs),
+(66,177,o),
+(31,207,o),
+(14,245,cs),
+(10,255,o),
+(4,259,o),
+(-3,259,cs),
+(-14,259,o),
+(-20,251,o),
+(-22,235,cs),
+(-24,216,o),
+(-24,199,o),
+(-22,185,cs),
+(-20,169,o),
+(-15,155,o),
+(-7,144,cs),
+(39,82,o),
+(78,50,o),
+(110,49,c)
+);
+}
+);
+width = 219;
+}
+);
+}

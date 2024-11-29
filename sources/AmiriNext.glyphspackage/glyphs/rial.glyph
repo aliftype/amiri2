@@ -10,7 +10,7 @@ ref = "reh-ar";
 },
 {
 pos = (832,0);
-ref = "behDotless-ar.init";
+ref = "beh-ar.init";
 },
 {
 alignment = -1;
@@ -36,7 +36,7 @@ ref = "reh-ar";
 },
 {
 pos = (832,0);
-ref = "behDotless-ar.init";
+ref = "beh-ar.init";
 },
 {
 alignment = -1;
