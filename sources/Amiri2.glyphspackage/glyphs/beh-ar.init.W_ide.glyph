@@ -1,0 +1,213 @@
+{
+glyphname = "beh-ar.init.Wide";
+layers = (
+{
+anchors = (
+{
+name = DigitAbove;
+pos = (115,500);
+},
+{
+name = DigitBelow;
+pos = (203,-171);
+},
+{
+name = DotAbove;
+pos = (115,500);
+},
+{
+name = DotBelow;
+pos = (129,-171);
+},
+{
+name = DotBelowAlt;
+pos = (162,-366);
+},
+{
+name = HamzaAbove;
+pos = (115,500);
+},
+{
+name = HamzaBelow;
+pos = (203,-171);
+},
+{
+name = RingBelow;
+pos = (134,55);
+},
+{
+name = TaaAbove;
+pos = (115,403);
+},
+{
+name = TashkilAbove;
+pos = (146,801);
+},
+{
+name = TashkilBelow;
+pos = (105,-327);
+},
+{
+name = TwoDotsAbove;
+pos = (83,500);
+},
+{
+name = TwoDotsBelow;
+pos = (100,-171);
+},
+{
+name = TwoDotsBelowAlt;
+pos = (108,-366);
+},
+{
+name = VAbove;
+pos = (115,500);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+closed = 1;
+nodes = (
+(99,-6,o),
+(165,14,o),
+(198,58,cs),
+(214,79,o),
+(222,104,o),
+(223,132,cs),
+(225,190,o),
+(218,233,o),
+(202,260,cs),
+(195,272,o),
+(189,272,o),
+(183,260,cs),
+(155,198,ls),
+(151,189,o),
+(152,180,o),
+(158,173,cs),
+(169,159,o),
+(177,140,o),
+(184,117,c),
+(139,100,o),
+(102,91,o),
+(74,88,cs),
+(45,85,o),
+(21,86,o),
+(0,90,cs),
+(-21,94,o),
+(-30,86,o),
+(-27,67,c),
+(-21,23,o),
+(-12,1,o),
+(0,0,cs)
+);
+}
+);
+width = 285;
+},
+{
+anchors = (
+{
+name = DigitAbove;
+pos = (115,500);
+},
+{
+name = DigitBelow;
+pos = (203,-171);
+},
+{
+name = DotAbove;
+pos = (115,500);
+},
+{
+name = DotBelow;
+pos = (129,-171);
+},
+{
+name = DotBelowAlt;
+pos = (162,-366);
+},
+{
+name = HamzaAbove;
+pos = (115,500);
+},
+{
+name = HamzaBelow;
+pos = (203,-171);
+},
+{
+name = RingBelow;
+pos = (134,55);
+},
+{
+name = TaaAbove;
+pos = (115,403);
+},
+{
+name = TashkilAbove;
+pos = (146,801);
+},
+{
+name = TashkilBelow;
+pos = (105,-327);
+},
+{
+name = TwoDotsAbove;
+pos = (83,500);
+},
+{
+name = TwoDotsBelow;
+pos = (100,-171);
+},
+{
+name = TwoDotsBelowAlt;
+pos = (108,-366);
+},
+{
+name = VAbove;
+pos = (115,500);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+closed = 1;
+nodes = (
+(103,-21,o),
+(166,1,o),
+(202,49,cs),
+(220,72,o),
+(229,100,o),
+(230,131,cs),
+(232,192,o),
+(226,238,o),
+(214,268,cs),
+(202,298,o),
+(177,282,o),
+(170,266,cs),
+(141,204,l),
+(135,190,o),
+(142,177,o),
+(150,166,cs),
+(159,154,o),
+(168,141,o),
+(179,124,c),
+(141,110,o),
+(105,103,o),
+(72,101,cs),
+(45,99,o),
+(20,100,o),
+(-2,105,cs),
+(-24,109,o),
+(-38,101,o),
+(-42,80,cs),
+(-44,64,o),
+(-35,-13,o),
+(-1,-15,cs)
+);
+}
+);
+width = 285;
+}
+);
+}

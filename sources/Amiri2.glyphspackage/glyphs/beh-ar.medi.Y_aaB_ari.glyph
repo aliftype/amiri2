@@ -1,0 +1,195 @@
+{
+glyphname = "beh-ar.medi.YaaBari";
+layers = (
+{
+anchors = (
+{
+name = DigitAbove;
+pos = (39,425);
+},
+{
+name = DigitBelow;
+pos = (73,-430);
+},
+{
+name = DotAbove;
+pos = (39,425);
+},
+{
+name = DotBelow;
+pos = (24,-381);
+},
+{
+name = HamzaAbove;
+pos = (39,361);
+},
+{
+name = HamzaBelow;
+pos = (24,-381);
+},
+{
+name = RingBelow;
+pos = (88,59);
+},
+{
+name = TaaAbove;
+pos = (39,327);
+},
+{
+name = TashkilAbove;
+pos = (104,801);
+},
+{
+name = TashkilBelow;
+pos = (104,-493);
+},
+{
+name = TwoDotsAbove;
+pos = (-24,361);
+},
+{
+name = TwoDotsBelow;
+pos = (24,-381);
+},
+{
+name = VAbove;
+pos = (39,361);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+closed = 1;
+nodes = (
+(210,0,o),
+(214,4,o),
+(217,11,cs),
+(228,37,o),
+(234,56,o),
+(234,69,cs),
+(234,82,o),
+(229,88,o),
+(219,89,cs),
+(184,91,o),
+(160,106,o),
+(144,134,cs),
+(139,142,o),
+(135,152,o),
+(132,163,cs),
+(130,169,o),
+(128,171,o),
+(125,172,cs),
+(117,174,o),
+(109,170,o),
+(102,158,cs),
+(96,149,o),
+(94,137,o),
+(95,123,cs),
+(102,54,o),
+(129,13,o),
+(176,2,cs),
+(185,0,o),
+(195,-1,o),
+(205,0,cs)
+);
+}
+);
+width = 205;
+},
+{
+anchors = (
+{
+name = DigitAbove;
+pos = (39,425);
+},
+{
+name = DigitBelow;
+pos = (73,-430);
+},
+{
+name = DotAbove;
+pos = (39,425);
+},
+{
+name = DotBelow;
+pos = (24,-381);
+},
+{
+name = HamzaAbove;
+pos = (39,361);
+},
+{
+name = HamzaBelow;
+pos = (24,-381);
+},
+{
+name = RingBelow;
+pos = (88,59);
+},
+{
+name = TaaAbove;
+pos = (39,327);
+},
+{
+name = TashkilAbove;
+pos = (104,801);
+},
+{
+name = TashkilBelow;
+pos = (104,-493);
+},
+{
+name = TwoDotsAbove;
+pos = (-24,361);
+},
+{
+name = TwoDotsBelow;
+pos = (24,-381);
+},
+{
+name = VAbove;
+pos = (39,361);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+closed = 1;
+nodes = (
+(216,-12,o),
+(224,-6,o),
+(229,6,cs),
+(240,33,o),
+(246,54,o),
+(246,68,cs),
+(246,88,o),
+(238,101,o),
+(220,101,cs),
+(185,103,o),
+(160,117,o),
+(147,140,cs),
+(143,148,o),
+(140,156,o),
+(137,166,cs),
+(134,176,o),
+(128,180,o),
+(121,179,cs),
+(112,177,o),
+(105,172,o),
+(99,164,cs),
+(92,153,o),
+(88,139,o),
+(90,122,cs),
+(97,46,o),
+(125,2,o),
+(173,-10,cs),
+(182,-12,o),
+(194,-13,o),
+(206,-12,cs)
+);
+}
+);
+width = 205;
+}
+);
+}

@@ -65,7 +65,7 @@ shapes = (
 {
 alignment = -1;
 pos = (423,0);
-ref = "behDotless-ar.medi.BaaYaaFina";
+ref = "beh-ar.medi.BaaYaaFina";
 },
 {
 alignment = -1;
@@ -138,7 +138,7 @@ shapes = (
 {
 alignment = -1;
 pos = (423,0);
-ref = "behDotless-ar.medi.BaaYaaFina";
+ref = "beh-ar.medi.BaaYaaFina";
 },
 {
 alignment = -1;
