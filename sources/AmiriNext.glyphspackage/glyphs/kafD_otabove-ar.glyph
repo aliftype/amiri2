@@ -7,7 +7,7 @@ layers = (
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
-ref = "kafDotless-ar";
+ref = "kaf-ar.isol";
 },
 {
 pos = (205,303);
@@ -25,7 +25,7 @@ width = 657;
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
-ref = "kafDotless-ar";
+ref = "kaf-ar.isol";
 },
 {
 pos = (205,303);
