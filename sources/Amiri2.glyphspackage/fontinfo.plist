@@ -922,9 +922,10 @@ lookup BaaInitWide {
 } BaaInitWide;
 
 feature rlig {
-    sub beh-ar.init' lookup BaaInitWide @Tashkil.above' [keheh-ar.medi keheh-ar.fina]';
-    sub beh-ar.init' lookup BaaInitWide @Tashkil.above' @Tashkil.above' [keheh-ar.medi keheh-ar.fina]';
-    sub beh-ar.init' lookup BaaInitWide @Tashkil.above' @Tashkil.above' @Tashkil.above' [keheh-ar.medi keheh-ar.fina]';
+	lookupflag UseMarkFilteringSet [@Tashkil.above gafsarkashabove-ar];
+    sub beh-ar.init' lookup BaaInitWide @Tashkil.above [kaf-ar.medi keheh-ar.fina] gafsarkashabove-ar;
+    sub beh-ar.init' lookup BaaInitWide @Tashkil.above @Tashkil.above [kaf-ar.medi keheh-ar.fina] gafsarkashabove-ar;
+    sub beh-ar.init' lookup BaaInitWide @Tashkil.above @Tashkil.above @Tashkil.above [kaf-ar.medi keheh-ar.fina] gafsarkashabove-ar;
 } rlig;
 
 lookup AboveHaaInit {
