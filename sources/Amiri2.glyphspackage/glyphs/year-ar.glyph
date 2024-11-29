@@ -2,6 +2,36 @@
 glyphname = "year-ar";
 layers = (
 {
+anchors = (
+{
+name = "*digits.2";
+pos = (451,0);
+userData = {
+GPOS_Context = "* & &";
+};
+},
+{
+name = "*digits.3";
+pos = (232,0);
+userData = {
+GPOS_Context = "* & & &";
+};
+},
+{
+name = "*digits.4";
+pos = (12,0);
+userData = {
+GPOS_Context = "* & & & &";
+};
+},
+{
+name = digits;
+pos = (671,0);
+userData = {
+GPOS_Context = "";
+};
+}
+);
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
@@ -151,6 +181,36 @@ nodes = (
 width = 1782;
 },
 {
+anchors = (
+{
+name = "*digits.2";
+pos = (451,0);
+userData = {
+GPOS_Context = "* & &";
+};
+},
+{
+name = "*digits.3";
+pos = (232,0);
+userData = {
+GPOS_Context = "* & & &";
+};
+},
+{
+name = "*digits.4";
+pos = (12,0);
+userData = {
+GPOS_Context = "* & & & &";
+};
+},
+{
+name = digits;
+pos = (671,0);
+userData = {
+GPOS_Context = "";
+};
+}
+);
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {

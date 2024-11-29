@@ -1,7 +1,17 @@
 {
+category = Mark;
 glyphname = "fourFarsi-ar.medium";
 layers = (
 {
+anchors = (
+{
+name = _digits;
+},
+{
+name = digits;
+pos = (439,0);
+}
+);
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
@@ -14,6 +24,15 @@ scale = (0.8,0.8);
 width = 439;
 },
 {
+anchors = (
+{
+name = _digits;
+},
+{
+name = digits;
+pos = (439,0);
+}
+);
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
@@ -26,4 +45,7 @@ scale = (0.8,0.8);
 width = 439;
 }
 );
+sortName = ar3168.2um;
+sortNameKeep = ar3168.2um;
+subCategory = Nonspacing;
 }
