@@ -670,6 +670,17 @@ feature fina {
 	sub yehbarree-ar by yehbarree-ar.fina;
 	#sub yehRohingya-ar by yehRohingya-ar.fina;
 } fina;
+
+# isol
+feature rlig {
+	sub fehAfrican-ar by feh-ar.isol;
+	sub qafAfrican-ar by qaf-ar.isol;
+	sub qafThreedotsaboveAfrican-ar by qaf-ar.isol threedotsupabove-ar;
+	sub kaf-ar by kafDotless-ar miniKeheh-ar;
+	sub noonThreedotsabove-ar by noonghunna-ar.isol threedotsupabove-ar;
+	sub noonAfrican-ar by noonghunna-ar.isol;
+	sub yehFarsi-ar by alefMaksura-ar.isol;
+} rlig;
 ";
 name = basic;
 },
