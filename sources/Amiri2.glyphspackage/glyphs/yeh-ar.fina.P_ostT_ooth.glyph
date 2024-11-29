@@ -1,143 +1,151 @@
 {
-glyphname = "alefMaksura-ar.fina.FaaYaaFina";
+glyphname = "yeh-ar.fina.PostTooth";
 layers = (
 {
 anchors = (
 {
 name = AlefAbove;
-pos = (278,0);
+pos = (293,0);
 },
 {
 name = DigitAbove;
-pos = (229,186);
+pos = (271,269);
 },
 {
 name = DigitBelow;
-pos = (355,-532);
+pos = (368,-484);
 },
 {
 name = DotAbove;
-pos = (229,186);
+pos = (271,269);
 },
 {
 name = DotBelow;
-pos = (355,-532);
+pos = (368,-484);
 },
 {
 name = HamzaAbove;
-pos = (132,186);
+pos = (173,269);
 },
 {
 name = HamzaBelow;
-pos = (355,-532);
+pos = (368,-484);
 },
 {
 name = RingBelow;
-pos = (293,-439);
+pos = (346,-288);
 },
 {
 name = Tail;
-pos = (146,39);
+pos = (155,101);
 },
 {
 name = TashkilAbove;
-pos = (342,801);
+pos = (242,801);
 },
 {
 name = TashkilBelow;
-pos = (342,-391);
+pos = (368,-361);
 },
 {
 name = TwoDotsAbove;
-pos = (176,186);
+pos = (217,269);
 },
 {
 name = TwoDotsBelow;
-pos = (301,-532);
+pos = (313,-484);
 },
 {
 name = VAbove;
-pos = (278,186);
+pos = (222,269);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
 alignment = -1;
-pos = (0,-171);
-ref = "alefMaksura-ar.fina.KafYaaIsol";
+pos = (423,0);
+ref = "beh-ar.medi.BaaYaaFina";
+},
+{
+alignment = -1;
+ref = "yeh-ar.fina.BaaYaaFina";
 }
 );
-width = 476;
+width = 730;
 },
 {
 anchors = (
 {
 name = AlefAbove;
-pos = (278,0);
+pos = (293,0);
 },
 {
 name = DigitAbove;
-pos = (229,186);
+pos = (271,269);
 },
 {
 name = DigitBelow;
-pos = (355,-532);
+pos = (368,-484);
 },
 {
 name = DotAbove;
-pos = (229,186);
+pos = (271,269);
 },
 {
 name = DotBelow;
-pos = (355,-532);
+pos = (368,-484);
 },
 {
 name = HamzaAbove;
-pos = (132,186);
+pos = (173,269);
 },
 {
 name = HamzaBelow;
-pos = (355,-532);
+pos = (368,-484);
 },
 {
 name = RingBelow;
-pos = (293,-439);
+pos = (346,-288);
 },
 {
 name = Tail;
-pos = (146,39);
+pos = (155,101);
 },
 {
 name = TashkilAbove;
-pos = (342,801);
+pos = (242,801);
 },
 {
 name = TashkilBelow;
-pos = (342,-391);
+pos = (368,-361);
 },
 {
 name = TwoDotsAbove;
-pos = (176,186);
+pos = (217,269);
 },
 {
 name = TwoDotsBelow;
-pos = (301,-532);
+pos = (313,-484);
 },
 {
 name = VAbove;
-pos = (278,186);
+pos = (222,269);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
 alignment = -1;
-pos = (0,-171);
-ref = "alefMaksura-ar.fina.KafYaaIsol";
+pos = (423,0);
+ref = "beh-ar.medi.BaaYaaFina";
+},
+{
+alignment = -1;
+ref = "yeh-ar.fina.BaaYaaFina";
 }
 );
-width = 476;
+width = 730;
 }
 );
 }

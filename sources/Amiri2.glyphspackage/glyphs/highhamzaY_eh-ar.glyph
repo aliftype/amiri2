@@ -11,7 +11,7 @@ pos = (764,0);
 ref = "highhamza-ar.isol";
 },
 {
-ref = "alefMaksura-ar.isol";
+ref = "yeh-ar.isol";
 }
 );
 width = 1145;
@@ -24,7 +24,7 @@ pos = (764,0);
 ref = "highhamza-ar.isol";
 },
 {
-ref = "alefMaksura-ar.isol";
+ref = "yeh-ar.isol";
 }
 );
 width = 1145;

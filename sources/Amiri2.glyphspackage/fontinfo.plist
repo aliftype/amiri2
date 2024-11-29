@@ -509,15 +509,15 @@ code = "feature ccmp {
 	sub meemThreedotsabove-ar by meem-ar.isol threedotsupabove-ar;
 
 	# Noon family
-	sub noonghunna-ar by noonghunna-ar.isol;
-	sub noon-ar by noonghunna-ar.isol dotabove-ar;
-	sub noonDotbelow-ar by noonghunna-ar.isol dotabove-ar dotbelow-ar;
-	sub rnoon-ar by noonghunna-ar.isol tahabove-ar.alt;
-	sub noonRing-ar by noonghunna-ar.isol dotabove-ar ring-ar.below;
-	sub noonTwodotsbelow-ar by noonghunna-ar.isol dotabove-ar twodotshorizontalbelow-ar;
-	sub noonTahabove-ar by noonghunna-ar.isol dotabove-ar tahabove-ar.alt;
-	sub noonVabove-ar by noonghunna-ar.isol dotabove-ar vabove-ar;
-	sub noonVinvertedabove-ar by noonghunna-ar.isol vinvertedabove-ar;
+	sub noonghunna-ar by noon-ar.isol;
+	sub noon-ar by noon-ar.isol dotabove-ar;
+	sub noonDotbelow-ar by noon-ar.isol dotabove-ar dotbelow-ar;
+	sub rnoon-ar by noon-ar.isol tahabove-ar.alt;
+	sub noonRing-ar by noon-ar.isol dotabove-ar ring-ar.below;
+	sub noonTwodotsbelow-ar by noon-ar.isol dotabove-ar twodotshorizontalbelow-ar;
+	sub noonTahabove-ar by noon-ar.isol dotabove-ar tahabove-ar.alt;
+	sub noonVabove-ar by noon-ar.isol dotabove-ar vabove-ar;
+	sub noonVinvertedabove-ar by noon-ar.isol vinvertedabove-ar;
 
 	# Heh family
 	sub heh-ar by heh-ar.isol;
@@ -544,23 +544,23 @@ code = "feature ccmp {
 	#sub wawDotcenter-ar by waw-ar.isol dotcenter-ar;
 
 	# Yeh family
-	sub alefMaksura-ar by alefMaksura-ar.isol;
-	sub yeh-ar by alefMaksura-ar.isol twodotshorizontalbelow-ar;
-	sub yehHamzaabove-ar by alefMaksura-ar.isol hamzaabove-ar;
-	sub yehKashmiri-ar by alefMaksura-ar.isol ring-ar.below;
+	sub alefMaksura-ar by yeh-ar.isol;
+	sub yeh-ar by yeh-ar.isol twodotshorizontalbelow-ar;
+	sub yehHamzaabove-ar by yeh-ar.isol hamzaabove-ar;
+	sub yehKashmiri-ar by yeh-ar.isol ring-ar.below;
 	sub yehVabove-ar by yehFarsi-ar vabove-ar;
 	sub yehFarsiVinverted-ar by yehFarsi-ar vinvertedabove-ar;
 	sub yehFarsiTwodotsabove-ar by yehFarsi-ar twodotshorizontalabove-ar;
 	sub yehFarsiThreedotsabove-ar by yehFarsi-ar threedotsupabove-ar;
 	sub yehFarsiTwoabove-ar by yehFarsi-ar twoabove-ar;
 	sub yehFarsiThreeabove-ar by yehFarsi-ar threeabove-ar;
-	sub yehFarsiFourbelow-ar by alefMaksura-ar.isol fourbelow-ar;
-	sub e-ar by alefMaksura-ar.isol twodotsverticalbelow-ar;
-	sub yehThreedotsbelow-ar by alefMaksura-ar.isol threedotsdownbelow-ar;
-	sub yehTwodotsbelowHamzaabove-ar by alefMaksura-ar.isol twodotshorizontalbelow-ar hamzaabove-ar;
-	sub yehTwodotsbelowDotabove-ar by alefMaksura-ar.isol twodotshorizontalbelow-ar dotabove-ar;
-	sub yehTail-ar by alefMaksura-ar.isol yeh.tail;
-	sub yehTwodotsbelowNoonabove-ar by alefMaksura-ar.isol twodotshorizontalbelow-ar noonabove-ar;
+	sub yehFarsiFourbelow-ar by yeh-ar.isol fourbelow-ar;
+	sub e-ar by yeh-ar.isol twodotsverticalbelow-ar;
+	sub yehThreedotsbelow-ar by yeh-ar.isol threedotsdownbelow-ar;
+	sub yehTwodotsbelowHamzaabove-ar by yeh-ar.isol twodotshorizontalbelow-ar hamzaabove-ar;
+	sub yehTwodotsbelowDotabove-ar by yeh-ar.isol twodotshorizontalbelow-ar dotabove-ar;
+	sub yehTail-ar by yeh-ar.isol yeh.tail;
+	sub yehTwodotsbelowNoonabove-ar by yeh-ar.isol twodotshorizontalbelow-ar noonabove-ar;
 	#sub yehthin-ar.init by beh-ar.init.thin twodotshorizontalbelow-ar.small;
 
 	# Bari Ye family
@@ -598,13 +598,13 @@ feature init {
 	sub keheh-ar.isol by kaf-ar.init;
 	sub lam-ar.isol by lam-ar.init;
 	sub meem-ar.isol by meem-ar.init;
-	sub noonghunna-ar.isol by beh-ar.init;
+	sub noon-ar.isol by beh-ar.init;
 	sub noonThreedotsabove-ar by beh-ar.init threedotsdownbelow-ar;
 	sub noonAfrican-ar by beh-ar.init dotabove-ar;
 	sub heh-ar.isol by heh-ar.init;
 	sub hehDoachashmee-ar.isol by heh-ar.init;
 	sub hehgoal-ar.isol by hehgoal-ar.init;
-	sub alefMaksura-ar.isol by beh-ar.init;
+	sub yeh-ar.isol by beh-ar.init;
 	sub yehFarsi-ar by beh-ar.init twodotshorizontalbelow-ar;
 	sub yehbarree-ar.isol by beh-ar.init twodotshorizontalbelow-ar;
 	#sub kashida-ar by kashida-ar.init;
@@ -628,13 +628,13 @@ feature medi {
 	sub keheh-ar.isol by kaf-ar.medi;
 	sub lam-ar.isol by lam-ar.medi;
 	sub meem-ar.isol by meem-ar.medi;
-	sub noonghunna-ar.isol by beh-ar.medi;
+	sub noon-ar.isol by beh-ar.medi;
 	sub noonThreedotsabove-ar by beh-ar.medi threedotsdownbelow-ar;
 	sub noonAfrican-ar by beh-ar.medi dotabove-ar;
 	sub heh-ar.isol by heh-ar.medi;
 	sub hehDoachashmee-ar.isol by hehDoachashmee-ar.medi;
 	sub hehgoal-ar.isol by hehgoal-ar.medi;
-	sub alefMaksura-ar.isol by beh-ar.medi;
+	sub yeh-ar.isol by beh-ar.medi;
 	sub yehFarsi-ar by beh-ar.medi twodotshorizontalbelow-ar;
 	sub yehbarree-ar.isol by beh-ar.medi twodotshorizontalbelow-ar;
 } medi;
@@ -660,9 +660,9 @@ feature fina {
 	sub keheh-ar.isol by keheh-ar.fina;
 	sub lam-ar.isol by lam-ar.fina;
 	sub meem-ar.isol by meem-ar.fina;
-	sub noonghunna-ar.isol by noonghunna-ar.fina;
-	sub noonAfrican-ar by noonghunna-ar.fina;
-	sub noonThreedotsabove-ar by noonghunna-ar.fina threedotsupabove-ar;
+	sub noon-ar.isol by noon-ar.fina;
+	sub noonAfrican-ar by noon-ar.fina;
+	sub noonThreedotsabove-ar by noon-ar.fina threedotsupabove-ar;
 	sub heh-ar.isol by heh-ar.fina;
 	sub hehDoachashmee-ar.isol by hehDoachashmee-ar.fina;
 	sub hehgoal-ar.isol by hehgoal-ar.fina;
@@ -670,8 +670,8 @@ feature fina {
 	sub waw-ar.isol by waw-ar.fina;
 	#sub waw-ar.alt by waw-ar.fina.alt;
 	#sub wawStraight-ar by wawStraight-ar.fina;
-	sub alefMaksura-ar.isol by alefMaksura-ar.fina;
-	sub yehFarsi-ar by alefMaksura-ar.fina;
+	sub yeh-ar.isol by yeh-ar.fina;
+	sub yehFarsi-ar by yeh-ar.fina;
 	sub yehbarree-ar.isol by yehbarree-ar.fina;
 	#sub yehRohingya-ar by yehRohingya-ar.fina;
 } fina;
@@ -683,9 +683,9 @@ feature rlig {
 	sub qafAfrican-ar by qaf-ar.isol;
 	sub qafThreedotsaboveAfrican-ar by qaf-ar.isol threedotsupabove-ar;
 	sub kaf-ar by kaf-ar.isol miniKeheh-ar;
-	sub noonThreedotsabove-ar by noonghunna-ar.isol threedotsupabove-ar;
-	sub noonAfrican-ar by noonghunna-ar.isol;
-	sub yehFarsi-ar by alefMaksura-ar.isol;
+	sub noonThreedotsabove-ar by noon-ar.isol threedotsupabove-ar;
+	sub noonAfrican-ar by noon-ar.isol;
+	sub yehFarsi-ar by yeh-ar.isol;
 } rlig;
 ";
 name = basic;
@@ -870,7 +870,7 @@ lookup LamLamInitX {
 } LamLamInitX;
 
 # [بت]
-@Ignore = [ain-ar.fina ain-ar.isol alef-ar.isol alef-ar.fina beh-ar.fina beh-ar.isol dal-ar.fina dal-ar.isol feh-ar.fina feh-ar.isol hah-ar.fina hah-ar.isol heh-ar.fina heh-ar.isol kaf-ar.fina kaf-ar.isol lam-ar.fina lam-ar.isol meem-ar.fina meem-ar.isol noonghunna-ar.fina noonghunna-ar.isol qaf-ar.fina qaf-ar.isol reh-ar.fina reh-ar.isol sad-ar.fina sad-ar.isol seen-ar.fina seen-ar.isol tah-ar.fina tah-ar.isol waw-ar.fina waw-ar.isol alefMaksura-ar.fina alefMaksura-ar.isol];
+@Ignore = [ain-ar.fina ain-ar.isol alef-ar.isol alef-ar.fina beh-ar.fina beh-ar.isol dal-ar.fina dal-ar.isol feh-ar.fina feh-ar.isol hah-ar.fina hah-ar.isol heh-ar.fina heh-ar.isol kaf-ar.fina kaf-ar.isol lam-ar.fina lam-ar.isol meem-ar.fina meem-ar.isol noon-ar.fina noon-ar.isol qaf-ar.fina qaf-ar.isol reh-ar.fina reh-ar.isol sad-ar.fina sad-ar.isol seen-ar.fina seen-ar.isol tah-ar.fina tah-ar.isol waw-ar.fina waw-ar.isol yeh-ar.fina yeh-ar.isol];
 feature rlig {
     lookupflag IgnoreMarks;
     # Allow الله/ولله/ـالله
@@ -996,12 +996,12 @@ feature rlig {
 
 lookup BaaNonFina {
     sub beh-ar.medi by beh-ar.medi.BaaNonFina;
-    sub noonghunna-ar.fina by noonghunna-ar.fina.BaaNonFina;
+    sub noon-ar.fina by noon-ar.fina.BaaNonFina;
 } BaaNonFina;
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [beh-ar.medi]' lookup BaaNonFina [noonghunna-ar.fina]' lookup BaaNonFina;
+    sub [beh-ar.medi]' lookup BaaNonFina [noon-ar.fina]' lookup BaaNonFina;
 } rlig;
 
 lookup BaaMemFina {
@@ -1092,7 +1092,7 @@ lookup BaaSenAltInit {
     sub reh-ar.fina by reh-ar.fina.PostTooth;
     sub seen-ar.medi by seen-ar.medi.beh.alt;
     sub heh-ar.medi by heh-ar.medi.PostTooth;
-    sub alefMaksura-ar.fina by alefMaksura-ar.fina.PostTooth;
+    sub yeh-ar.fina by yeh-ar.fina.PostTooth;
     sub meem-ar.fina by meem-ar.fina.PostTooth;
 } BaaSenAltInit;
 
@@ -1133,7 +1133,7 @@ lookup AllYaaIsol {
     sub hah-ar.init by hah-ar.init.HaaYaaIsol;
     sub heh-ar.init by heh-ar.init.HehYaaIsol;
     #sub meem-ar.init.dots by meem-ar.init.MemYaaIsol;
-    sub alefMaksura-ar.fina by alefMaksura-ar.fina.KafYaaIsol;
+    sub yeh-ar.fina by yeh-ar.fina.KafYaaIsol;
 } AllYaaIsol;
 
 lookup BaaRaaIsol {
@@ -1156,7 +1156,7 @@ lookup LamWawFina {
 
 lookup FaaYaaFina {
     sub feh-ar.medi by feh-ar.medi.FaaYaaFina;
-    sub alefMaksura-ar.fina by alefMaksura-ar.fina.FaaYaaFina;
+    sub yeh-ar.fina by yeh-ar.fina.FaaYaaFina;
 } FaaYaaFina;
 
 lookup LamLamHaaInit {
@@ -1194,7 +1194,7 @@ lookup BaaMemHaaInit {
 lookup BaaBaaYaa {
     sub beh-ar.init by beh-ar.init.BaaBaaYaa;
     sub beh-ar.medi by beh-ar.medi.BaaBaaYaa;
-    sub alefMaksura-ar.fina by alefMaksura-ar.fina.BaaBaaYaa;
+    sub yeh-ar.fina by yeh-ar.fina.BaaBaaYaa;
 } BaaBaaYaa;
 
 @LamLamFoo = [lam-ar.medi.LamMemMedi lam-ar.medi.LamHeh lam-ar.medi.LamYaaFina];
@@ -1221,7 +1221,7 @@ lookup LamLamMedi2 {
 
 lookup LamYaaFina {
     sub lam-ar.medi by lam-ar.medi.LamYaaFina;
-    sub alefMaksura-ar.fina by alefMaksura-ar.fina.LamYaaFina;
+    sub yeh-ar.fina by yeh-ar.fina.LamYaaFina;
 } LamYaaFina;
 
 lookup LamMemHaaInit {
@@ -1289,7 +1289,7 @@ lookup MemHaaMemInit {
 
 lookup BaaNonIsol {
     sub beh-ar.init by beh-ar.init.BaaNonIsol;
-    sub noonghunna-ar.fina by noonghunna-ar.fina.BaaNonIsol;
+    sub noon-ar.fina by noon-ar.fina.BaaNonIsol;
 } BaaNonIsol;
 
 lookup KafMemFina {
@@ -1345,7 +1345,7 @@ lookup AynHaaInit {
 lookup KafYaaFina {
     sub kaf-ar.medi by kaf-ar.medi.KafYaaFina;
     sub ain-ar.medi by ain-ar.medi.AynYaaFina;
-    sub alefMaksura-ar.fina by alefMaksura-ar.fina.KafYaaFina;
+    sub yeh-ar.fina by yeh-ar.fina.KafYaaFina;
 } KafYaaFina;
 
 lookup LamMemMedi {
@@ -1411,7 +1411,7 @@ lookup SenYaaFina {
     sub sad-ar.medi by sad-ar.medi.PreYaa;
     sub seen-ar.init by seen-ar.init.PreYaa;
     sub seen-ar.medi by seen-ar.medi.PreYaa;
-    sub alefMaksura-ar.fina by alefMaksura-ar.fina.PostTooth;
+    sub yeh-ar.fina by yeh-ar.fina.PostTooth;
 } SenYaaFina;
 
 lookup KafMemInit {
@@ -1494,23 +1494,23 @@ feature rlig {
     lookupflag IgnoreMarks;
     sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi]' lookup KafLamHeh [heh-ar.fina dal-ar.fina]' lookup LamHehIsol;
     sub [kaf-ar.init kaf-ar.medi]' lookup KafMemAlf [meem-ar.medi]' lookup KafMemAlf [lam-ar.medi lam-ar.fina alef-ar.fina]' lookup KafMemAlf;
-    sub [beh-ar.init]' lookup BaaSenAltInit [seen-ar.medi]' lookup BaaSenAltInit [heh-ar.medi reh-ar.fina alefMaksura-ar.fina meem-ar.fina]' lookup BaaSenAltInit;
+    sub [beh-ar.init]' lookup BaaSenAltInit [seen-ar.medi]' lookup BaaSenAltInit [heh-ar.medi reh-ar.fina yeh-ar.fina meem-ar.fina]' lookup BaaSenAltInit;
     sub [lam-ar.init]' lookup LamHaaHaaInit [hah-ar.medi]' lookup LamHaaHaaInit [hah-ar.medi]' lookup LamHaaHaaInit2;
     sub [kaf-ar.init kaf-ar.medi]' lookup KafHeh [heh-ar.fina dal-ar.fina]' lookup KafHeh;
     sub [lam-ar.medi]' lookup LamMemFina [meem-ar.fina]' lookup LamMemFina;
     sub [seen-ar.init sad-ar.init meem-ar.init]' lookup SenMemInit [meem-ar.medi]' lookup SenMemInit;
-    sub [kaf-ar.init beh-ar.init feh-ar.init lam-ar.init ain-ar.init hah-ar.init heh-ar.init]' lookup AllYaaIsol [alefMaksura-ar.fina]' lookup AllYaaIsol;
+    sub [kaf-ar.init beh-ar.init feh-ar.init lam-ar.init ain-ar.init hah-ar.init heh-ar.init]' lookup AllYaaIsol [yeh-ar.fina]' lookup AllYaaIsol;
     sub [beh-ar.init]' lookup BaaRaaIsol [reh-ar.fina]' lookup BaaRaaIsol;
     sub [lam-ar.init lam-ar.medi lam-ar.medi.LamLamInit]' lookup LamHehIsol [heh-ar.fina dal-ar.fina]' lookup LamHehIsol;
     sub [lam-ar.medi]' lookup LamWawFina [waw-ar.fina]' lookup LamWawFina;
-    sub [feh-ar.medi]' lookup FaaYaaFina [alefMaksura-ar.fina]' lookup FaaYaaFina;
+    sub [feh-ar.medi]' lookup FaaYaaFina [yeh-ar.fina]' lookup FaaYaaFina;
     sub [lam-ar.init]' lookup LamLamHaaInit [lam-ar.medi]' lookup LamLamHaaInit [hah-ar.medi]' lookup LamLamHaaInit;
     sub [lam-ar.init]' lookup LamBaaMemInit [beh-ar.medi]' lookup LamBaaMemInit [meem-ar.medi]' lookup LamBaaMemInit;
     #sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi]' lookup KafLamMemMedi [meem-ar.medi.dots]' lookup LamMemMedi;
     sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi lam-ar.medi.LamMemFina]' lookup KafLamMemFina [meem-ar.fina meem-ar.fina.LamMemFinaExtended]' lookup LamMemFina;
     sub [beh-ar.init]' lookup BaaDalIsol [dal-ar.fina]' lookup BaaDalIsol;
-    sub [beh-ar.init]' lookup BaaBaaYaa [beh-ar.medi]' lookup BaaBaaYaa [alefMaksura-ar.fina]' lookup BaaBaaYaa;
-    sub [lam-ar.medi]' lookup LamYaaFina [alefMaksura-ar.fina]' lookup LamYaaFina;
+    sub [beh-ar.init]' lookup BaaBaaYaa [beh-ar.medi]' lookup BaaBaaYaa [yeh-ar.fina]' lookup BaaBaaYaa;
+    sub [lam-ar.medi]' lookup LamYaaFina [yeh-ar.fina]' lookup LamYaaFina;
     sub [lam-ar.init]' lookup LamMemHaaInit [meem-ar.medi]' lookup LamMemHaaInit [hah-ar.medi]' lookup LamMemHaaInit;
     sub [lam-ar.init]' lookup LamMemInit [meem-ar.medi]' lookup LamMemInit;
     sub [lam-ar.init]' lookup LamAlfIsol [alef-ar.fina]' lookup LamAlfIsol;
@@ -1523,7 +1523,7 @@ feature rlig {
     sub [kaf-ar.init lam-ar.init beh-ar.init]' lookup KafMemIsol [meem-ar.fina]' lookup KafMemIsol;
     sub [lam-ar.medi]' lookup LamQafFina [qaf-ar.fina]' lookup LamQafFina;
     sub [meem-ar.init meem-ar.init.MemHaaInit]' lookup MemHaaMemInit [hah-ar.medi hah-ar.medi.SadHaaInit]' lookup MemHaaMemInit [meem-ar.medi]' lookup KafMemInit;
-    sub [beh-ar.init]' lookup BaaNonIsol [noonghunna-ar.fina]' lookup BaaNonIsol;
+    sub [beh-ar.init]' lookup BaaNonIsol [noon-ar.fina]' lookup BaaNonIsol;
     sub [kaf-ar.medi]' lookup KafMemFina [meem-ar.fina]' lookup KafMemFina;
     sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi lam-ar.medi.alef]' lookup KafLamAlf [alef-ar.fina alef-ar.fina.lam];
     sub [beh-ar.init]' lookup BaaSenInit [seen-ar.medi]' lookup BaaSenInit;
@@ -1535,7 +1535,7 @@ feature rlig {
     sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi lam-ar.fina alef-ar.fina kaf-ar.fina]' lookup KafLam;
     sub [kaf-ar.init]' lookup KafRaaIsol [reh-ar.fina]' lookup KafRaaIsol;
     sub [ain-ar.init]' lookup AynHaaInit [hah-ar.medi]' lookup AynHaaInit;
-    sub [kaf-ar.medi ain-ar.medi]' lookup KafYaaFina [alefMaksura-ar.fina]' lookup KafYaaFina;
+    sub [kaf-ar.medi ain-ar.medi]' lookup KafYaaFina [yeh-ar.fina]' lookup KafYaaFina;
     #sub [lam-ar.medi]' lookup LamMemMedi [meem-ar.medi.dots]' lookup LamMemMedi;
     sub [seen-ar.init sad-ar.init]' lookup SenBaaMemInit [beh-ar.medi]' lookup SenBaaMemInit [meem-ar.medi]' lookup SenBaaMemInit;
     sub [beh-ar.init]' lookup BaaBaa [beh-ar.medi beh-ar.fina]' lookup BaaBaa;
@@ -1544,7 +1544,7 @@ feature rlig {
     sub [beh-ar.init beh-ar.init.BaaHaaInit]' lookup BaaHaaMemInit [hah-ar.medi hah-ar.medi.SadHaaInit]' lookup BaaHaaMemInit [meem-ar.medi]' lookup KafMemInit;
     sub [ain-ar.init beh-ar.init hah-ar.init heh-ar.init meem-ar.init sad-ar.init seen-ar.init]' lookup AboveHaaIsol [hah-ar.fina]' lookup AboveHaaIsol;
     sub [feh-ar.init lam-ar.init kaf-ar.init]' lookup AboveHaaIsol [hah-ar.medi hah-ar.fina]' lookup AboveHaaIsol2;
-    sub [seen-ar.init sad-ar.init seen-ar.medi sad-ar.medi]' lookup SenYaaFina [alefMaksura-ar.fina reh-ar.fina]' lookup SenYaaFina;
+    sub [seen-ar.init sad-ar.init seen-ar.medi sad-ar.medi]' lookup SenYaaFina [yeh-ar.fina reh-ar.fina]' lookup SenYaaFina;
 } rlig;
 
 feature rlig {
@@ -1671,12 +1671,12 @@ feature rlig {
 
 lookup BaaYaaFina {
     sub beh-ar.medi by beh-ar.medi.BaaYaaFina;
-    sub alefMaksura-ar.fina by alefMaksura-ar.fina.BaaYaaFina;
+    sub yeh-ar.fina by yeh-ar.fina.BaaYaaFina;
 } BaaYaaFina;
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [beh-ar.medi]' lookup BaaYaaFina [alefMaksura-ar.fina]' lookup BaaYaaFina;
+    sub [beh-ar.medi]' lookup BaaYaaFina [yeh-ar.fina]' lookup BaaYaaFina;
 } rlig;
 
 lookup ToothMem {
@@ -1698,7 +1698,7 @@ lookup KafLamYaa {
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [lam-ar.medi.KafLam]' lookup KafLamYaa [alefMaksura-ar.fina]' lookup LamYaaFina;
+    sub [lam-ar.medi.KafLam]' lookup KafLamYaa [yeh-ar.fina]' lookup LamYaaFina;
 } rlig;
 
 @LamKafInit = [lam-ar.init lam-ar.medi lam-ar.medi.KafLam lam-ar.medi.KafMemLam lam-ar.medi.LamLamInit];
@@ -1719,7 +1719,7 @@ lookup HehYaaFina {
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [heh-ar.medi.PostTooth heh-ar.medi.BaaHehMedi]' lookup HehYaaFina [alefMaksura-ar.fina]' lookup BaaYaaFina;
+    sub [heh-ar.medi.PostTooth heh-ar.medi.BaaHehMedi]' lookup HehYaaFina [yeh-ar.fina]' lookup BaaYaaFina;
 } rlig;
 
 feature rlig {
