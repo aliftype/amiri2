@@ -3,6 +3,36 @@ category = Punctuation;
 glyphname = "samvat-ar";
 layers = (
 {
+anchors = (
+{
+name = "*digits.2";
+pos = (407,0);
+userData = {
+GPOS_Context = "* & &";
+};
+},
+{
+name = "*digits.3";
+pos = (188,0);
+userData = {
+GPOS_Context = "* & & &";
+};
+},
+{
+name = "*digits.4";
+pos = (-32,0);
+userData = {
+GPOS_Context = "* & & & &";
+};
+},
+{
+name = digits;
+pos = (627,0);
+userData = {
+GPOS_Context = "";
+};
+}
+);
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
@@ -133,6 +163,36 @@ nodes = (
 width = 2183;
 },
 {
+anchors = (
+{
+name = "*digits.2";
+pos = (407,0);
+userData = {
+GPOS_Context = "* & &";
+};
+},
+{
+name = "*digits.3";
+pos = (188,0);
+userData = {
+GPOS_Context = "* & & &";
+};
+},
+{
+name = "*digits.4";
+pos = (-32,0);
+userData = {
+GPOS_Context = "* & & & &";
+};
+},
+{
+name = digits;
+pos = (627,0);
+userData = {
+GPOS_Context = "";
+};
+}
+);
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
