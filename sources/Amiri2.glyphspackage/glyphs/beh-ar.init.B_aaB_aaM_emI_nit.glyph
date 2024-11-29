@@ -1,0 +1,205 @@
+{
+glyphname = "beh-ar.init.BaaBaaMemInit";
+layers = (
+{
+anchors = (
+{
+name = DigitAbove;
+pos = (91,625);
+},
+{
+name = DigitBelow;
+pos = (86,-39);
+},
+{
+name = DotAbove;
+pos = (91,625);
+},
+{
+name = DotBelow;
+pos = (86,-39);
+},
+{
+name = DotBelowAlt;
+pos = (86,-366);
+},
+{
+name = HamzaAbove;
+pos = (91,625);
+},
+{
+name = HamzaBelow;
+pos = (86,-39);
+},
+{
+name = RingBelow;
+pos = (49,293);
+},
+{
+name = TaaAbove;
+pos = (91,527);
+},
+{
+name = TashkilAbove;
+pos = (91,801);
+},
+{
+name = TashkilBelow;
+pos = (86,-327);
+},
+{
+name = TwoDotsAbove;
+pos = (37,625);
+},
+{
+name = TwoDotsBelow;
+pos = (32,-39);
+},
+{
+name = TwoDotsBelowAlt;
+pos = (32,-366);
+},
+{
+name = VAbove;
+pos = (91,625);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+closed = 1;
+nodes = (
+(19,244,o),
+(43,258,o),
+(63,290,cs),
+(76,310,o),
+(88,346,o),
+(99,396,cs),
+(101,404,o),
+(99,409,o),
+(92,412,cs),
+(85,415,o),
+(81,412,o),
+(78,403,cs),
+(71,383,o),
+(61,367,o),
+(50,354,cs),
+(39,341,o),
+(27,334,o),
+(13,334,cs),
+(-1,334,o),
+(-10,323,o),
+(-16,300,cs),
+(-22,277,o),
+(-23,263,o),
+(-22,256,cs),
+(-21,249,o),
+(-17,247,o),
+(-10,246,cs)
+);
+}
+);
+width = 162;
+},
+{
+anchors = (
+{
+name = DigitAbove;
+pos = (91,625);
+},
+{
+name = DigitBelow;
+pos = (86,-39);
+},
+{
+name = DotAbove;
+pos = (91,625);
+},
+{
+name = DotBelow;
+pos = (86,-39);
+},
+{
+name = DotBelowAlt;
+pos = (86,-366);
+},
+{
+name = HamzaAbove;
+pos = (91,625);
+},
+{
+name = HamzaBelow;
+pos = (86,-39);
+},
+{
+name = RingBelow;
+pos = (49,293);
+},
+{
+name = TaaAbove;
+pos = (91,527);
+},
+{
+name = TashkilAbove;
+pos = (91,801);
+},
+{
+name = TashkilBelow;
+pos = (86,-327);
+},
+{
+name = TwoDotsAbove;
+pos = (37,625);
+},
+{
+name = TwoDotsBelow;
+pos = (32,-39);
+},
+{
+name = TwoDotsBelowAlt;
+pos = (32,-366);
+},
+{
+name = VAbove;
+pos = (91,625);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+closed = 1;
+nodes = (
+(22,227,o),
+(54,248,o),
+(74,283,cs),
+(90,309,o),
+(103,346,o),
+(113,393,cs),
+(117,410,o),
+(110,420,o),
+(95,426,cs),
+(80,432,o),
+(70,424,o),
+(62,402,cs),
+(57,388,o),
+(50,376,o),
+(41,365,cs),
+(32,354,o),
+(22,349,o),
+(13,349,cs),
+(-8,349,o),
+(-22,334,o),
+(-29,305,cs),
+(-36,276,o),
+(-39,258,o),
+(-35,248,cs),
+(-31,239,o),
+(-24,233,o),
+(-13,231,cs)
+);
+}
+);
+width = 162;
+}
+);
+}
