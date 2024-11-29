@@ -562,7 +562,11 @@ code = "feature ccmp {
 	sub yehTwodotsbelowNoonabove-ar by alefMaksura-ar.isol twodotshorizontalbelow-ar noonabove-ar;
 	#sub yehthin-ar.init by beh-ar.init.thin twodotshorizontalbelow-ar.small;
 
+	# Bari Ye family
 	sub yehbarree-ar by yehbarree-ar.isol;
+	sub yehbarreeHamzaabove-ar by yehbarree-ar.isol hamzaabove-ar;
+	sub yehbarreeThreeabove-ar by yehbarree-ar.isol threeabove-ar;
+	sub yehbarreeTwoabove-ar by yehbarree-ar.isol twoabove-ar;
 } ccmp;
 
 feature ccmp {
@@ -601,7 +605,7 @@ feature init {
 	sub hehgoal-ar by hehgoal-ar.init;
 	sub alefMaksura-ar.isol by beh-ar.init;
 	sub yehFarsi-ar by beh-ar.init twodotshorizontalbelow-ar;
-	sub yehbarree-ar by beh-ar.init twodotshorizontalbelow-ar;
+	sub yehbarree-ar.isol by beh-ar.init twodotshorizontalbelow-ar;
 	#sub kashida-ar by kashida-ar.init;
 } init;
 
@@ -631,7 +635,7 @@ feature medi {
 	sub hehgoal-ar by hehgoal-ar.medi;
 	sub alefMaksura-ar.isol by beh-ar.medi;
 	sub yehFarsi-ar by beh-ar.medi twodotshorizontalbelow-ar;
-	sub yehbarree-ar by beh-ar.medi twodotshorizontalbelow-ar;
+	sub yehbarree-ar.isol by beh-ar.medi twodotshorizontalbelow-ar;
 } medi;
 
 feature fina {
@@ -667,7 +671,7 @@ feature fina {
 	#sub wawStraight-ar by wawStraight-ar.fina;
 	sub alefMaksura-ar.isol by alefMaksura-ar.fina;
 	sub yehFarsi-ar by alefMaksura-ar.fina;
-	sub yehbarree-ar by yehbarree-ar.fina;
+	sub yehbarree-ar.isol by yehbarree-ar.fina;
 	#sub yehRohingya-ar by yehRohingya-ar.fina;
 } fina;
 
