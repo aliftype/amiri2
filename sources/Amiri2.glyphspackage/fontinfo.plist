@@ -1111,6 +1111,7 @@ lookup KafHeh {
     sub kaf-ar.init by kaf-ar.init.KafHeh;
     sub kaf-ar.medi by kaf-ar.medi.KafHeh;
     sub heh-ar.fina by heh-ar.fina.KafHeh;
+	sub hehgoal-ar.fina by hehgoal-ar.fina.KafHeh;
     sub dal-ar.fina by dal-ar.fina.KafDal;
 } KafHeh;
 
@@ -1148,6 +1149,7 @@ lookup LamHehIsol {
     sub lam-ar.medi by lam-ar.medi.LamHeh;
     sub lam-ar.medi.LamLamInit by lam-ar.medi.LamLamHehIsol;
     sub heh-ar.fina by heh-ar.fina.LamHeh;
+	sub hehgoal-ar.fina by hehgoal-ar.fina.LamHeh;
     sub dal-ar.fina by dal-ar.fina.LamDal;
 } LamHehIsol;
 
@@ -1494,16 +1496,16 @@ feature rlig {
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi]' lookup KafLamHeh [heh-ar.fina dal-ar.fina]' lookup LamHehIsol;
+    sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi]' lookup KafLamHeh [heh-ar.fina hehgoal-ar.fina dal-ar.fina]' lookup LamHehIsol;
     sub [kaf-ar.init kaf-ar.medi]' lookup KafMemAlf [meem-ar.medi]' lookup KafMemAlf [lam-ar.medi lam-ar.fina alef-ar.fina]' lookup KafMemAlf;
     sub [beh-ar.init]' lookup BaaSenAltInit [seen-ar.medi]' lookup BaaSenAltInit [heh-ar.medi reh-ar.fina yeh-ar.fina meem-ar.fina]' lookup BaaSenAltInit;
     sub [lam-ar.init]' lookup LamHaaHaaInit [hah-ar.medi]' lookup LamHaaHaaInit [hah-ar.medi]' lookup LamHaaHaaInit2;
-    sub [kaf-ar.init kaf-ar.medi]' lookup KafHeh [heh-ar.fina dal-ar.fina]' lookup KafHeh;
+    sub [kaf-ar.init kaf-ar.medi]' lookup KafHeh [heh-ar.fina hehgoal-ar.fina dal-ar.fina]' lookup KafHeh;
     sub [lam-ar.medi]' lookup LamMemFina [meem-ar.fina]' lookup LamMemFina;
     sub [seen-ar.init sad-ar.init meem-ar.init]' lookup SenMemInit [meem-ar.medi]' lookup SenMemInit;
     sub [kaf-ar.init beh-ar.init feh-ar.init lam-ar.init ain-ar.init meem-ar.init hah-ar.init heh-ar.init]' lookup AllYaaIsol [yeh-ar.fina]' lookup AllYaaIsol;
     sub [beh-ar.init]' lookup BaaRaaIsol [reh-ar.fina]' lookup BaaRaaIsol;
-    sub [lam-ar.init lam-ar.medi lam-ar.medi.LamLamInit]' lookup LamHehIsol [heh-ar.fina dal-ar.fina]' lookup LamHehIsol;
+    sub [lam-ar.init lam-ar.medi lam-ar.medi.LamLamInit]' lookup LamHehIsol [heh-ar.fina hehgoal-ar.fina dal-ar.fina]' lookup LamHehIsol;
     sub [lam-ar.medi]' lookup LamWawFina [waw-ar.fina]' lookup LamWawFina;
     sub [feh-ar.medi]' lookup FaaYaaFina [yeh-ar.fina]' lookup FaaYaaFina;
     sub [lam-ar.init]' lookup LamLamHaaInit [lam-ar.medi]' lookup LamLamHaaInit [hah-ar.medi]' lookup LamLamHaaInit;
