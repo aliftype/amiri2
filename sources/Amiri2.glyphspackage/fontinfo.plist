@@ -1969,40 +1969,7 @@ lookup kern_7 {
     pos @side1_4 space [@Kaf_1 @Kaf_2 @Kaf_3 @Kaf_4 @Kaf_5]' -244;
     # some applications might just remove it
     pos @side1_4 [@Kaf_1 @Kaf_2 @Kaf_3 @Kaf_4 @Kaf_5]' -244;
-} kern_7;
-
-lookup kern_8 {
-    lookupflag IgnoreMarks;
-    #pos period [quotedblleft quoteleft] <-146 0 -146 0>;
-    #pos period.latn [quotedblright quoteright] -73;
-} kern_8;
-
-# proportional digits
-lookup kern_9 {
-	lookupflag 0;
-    pos one-ar.prop two-ar.prop -49;
-    pos one-ar.prop three-ar.prop -49;
-    pos one-ar.prop six-ar.prop -98;
-    pos one-ar.prop nine-ar.prop -49;
-    pos two-ar.prop seven-ar.prop 49;
-    pos two-ar.prop eight-ar.prop -24;
-    pos three-ar.prop seven-ar.prop 49;
-    pos four-ar.prop one-ar.prop -24;
-    pos four-ar.prop eight-ar.prop 24;
-    pos six-ar.prop one-ar.prop -24;
-    pos seven-ar.prop one-ar.prop -24;
-    pos seven-ar.prop eight-ar.prop -24;
-    pos eight-ar.prop one-ar.prop -49;
-    pos eight-ar.prop two-ar.prop -49;
-    pos eight-ar.prop three-ar.prop -49;
-    pos eight-ar.prop six-ar.prop -49;
-    pos eight-ar.prop seven-ar.prop -49;
-    pos nine-ar.prop eight-ar.prop 24;
-    pos nine-ar.prop zero-ar.prop 24;
-    pos zero-ar.prop seven-ar.prop 24;
-    pos zero-ar.prop eight-ar.prop 24;
-} kern_9;
-";
+} kern_7;";
 tag = kern;
 },
 {
@@ -2287,6 +2254,49 @@ name = Bold;
 weightClass = 700;
 }
 );
+kerningLTR = {
+"7FE84AD5-D318-40C5-A81A-3CDC73FF77D2" = {
+"eight-ar.prop" = {
+"one-ar.prop" = -49;
+"seven-ar.prop" = -49;
+"six-ar.prop" = -49;
+"three-ar.prop" = -49;
+"two-ar.prop" = -49;
+};
+"four-ar.prop" = {
+"eight-ar.prop" = 24;
+"one-ar.prop" = -24;
+};
+"nine-ar.prop" = {
+"eight-ar.prop" = 24;
+"zero-ar.prop" = 24;
+};
+"one-ar.prop" = {
+"nine-ar.prop" = -49;
+"six-ar.prop" = -98;
+"three-ar.prop" = -49;
+"two-ar.prop" = -49;
+};
+"seven-ar.prop" = {
+"eight-ar.prop" = -24;
+"one-ar.prop" = -24;
+};
+"six-ar.prop" = {
+"one-ar.prop" = -24;
+};
+"three-ar.prop" = {
+"seven-ar.prop" = 49;
+};
+"two-ar.prop" = {
+"eight-ar.prop" = -24;
+"seven-ar.prop" = 49;
+};
+"zero-ar.prop" = {
+"eight-ar.prop" = 24;
+"seven-ar.prop" = 24;
+};
+};
+};
 metrics = (
 {
 type = ascender;
