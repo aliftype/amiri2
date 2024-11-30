@@ -1,5 +1,5 @@
 {
-.appVersion = "3327";
+.appVersion = "3324";
 .formatVersion = 3;
 axes = (
 {
@@ -1901,7 +1901,6 @@ code = "lookup crown {
 @Raa_2 = [reh-ar.fina.MemRaaIsol];
 @side2_3 = [seen-ar.init.SenHaaInit sad-ar.init.SadHaaInit lam-ar.init.LamHaaHaaInit];
 @side2_4 = [sad-ar.init.AboveHaa seen-ar.init.AboveHaa heh-ar.init.AboveHaa hah-ar.init.AboveHaa meem-ar.init.AboveHaa kaf-ar.init.AboveHaa ain-ar.init.AboveHaa];
-#@Teh_m = [tehMarbuta-ar.fina.LamHeh tehMarbuta-ar.fina.KafHeh tehMarbutagoal-ar.fina.LamHeh tehMarbutagoal-ar.fina.KafHeh];
 
 # teh marbuta
 lookup kern_1 {
@@ -1928,9 +1927,16 @@ lookup kern_2 {
     pos @Raa_2 @side2_3 <-98 0 -98 0>;
     pos @Raa_2 @side2_4 <-195 0 -195 0>;
     #pos @Raa_2 @aBaaDotBelow <88 0 88 0>;
-    # the dots of teh marbuta are very close to exclamation mark
-    #pos @Teh_m exclam <73 0 73 0>;
 } kern_2;
+
+# the dots of teh marbuta are very close to exclamation mark
+lookup kern_8 {
+	lookupflag UseMarkFilteringSet [twodotshorizontalabove-ar];
+	pos [heh-ar.fina.LamHeh heh-ar.fina.KafHeh]' <73 0 73 0>
+		 twodotshorizontalabove-ar
+    	 exclam
+	;
+} kern_8;
 
 lookup kern_3 {
     lookupflag IgnoreMarks;
@@ -1969,7 +1975,8 @@ lookup kern_7 {
     pos @side1_4 space [@Kaf_1 @Kaf_2 @Kaf_3 @Kaf_4 @Kaf_5]' -244;
     # some applications might just remove it
     pos @side1_4 [@Kaf_1 @Kaf_2 @Kaf_3 @Kaf_4 @Kaf_5]' -244;
-} kern_7;";
+} kern_7;
+";
 tag = kern;
 },
 {
