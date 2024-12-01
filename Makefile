@@ -24,8 +24,8 @@ FONTDIR = fonts
 TESTDIR = tests
 
 FONT = ${FONTDIR}/${NAME}.ttf
-JSON = #${TESTDIR}/shaping.json
-HTML = #${TESTDIR}/shaping.html
+JSON = ${TESTDIR}/shaping.json
+HTML = ${TESTDIR}/shaping.html
 SVG = FontSample.svg
 
 GLYPHSFILE = ${SOURCEDIR}/${NAME}.glyphspackage
