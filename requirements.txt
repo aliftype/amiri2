@@ -4,7 +4,7 @@
 #
 #    pip-compile requirements.in
 #
-aliftools[filters,sample,shaping] @ git+https://github.com/aliftype/tools.git@391cb8cffba56812e1d13fac664dc750b7232e24
+aliftools[filters,sample,shaping] @ git+https://github.com/aliftype/tools.git@c80341be4cc707bd88803820cf946f0e43a03fc6
     # via
     #   -r requirements.in
     #   aliftools
