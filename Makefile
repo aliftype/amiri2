@@ -51,13 +51,12 @@ ${FONT}: ${GLYPHSFILE}
 	$(info   BUILD  ${@F})
 	${PYTHON} -m fontmake $< \
 			      --output-path=$@ \
-			      -o variable \
+			      --output=variable \
 			      --verbose=WARNING \
-			      --master-dir="{tmp}" \
 			      --flatten-components \
 			      --filter ... \
 			      --filter DecomposeTransformedComponentsFilter \
-			      --filter "alifTools.filters::ClearPlaceholdersFilter(outlines=False)" \
+			      --filter "alifTools.filters::ClearPlaceholdersFilter()" \
 			      --filter "alifTools.filters::FontVersionFilter(fontVersion=${VERSION})"
 
 ${TESTDIR}/%.json: ${TESTDIR}/%.yaml ${FONT}
