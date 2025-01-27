@@ -33,7 +33,7 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: dist
-        path: AmiriNext-*.zip
+        path: ALifAmiri-*.zip
         if-no-files-found: error
 
   deploy:

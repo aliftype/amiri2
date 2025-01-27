@@ -1,5 +1,5 @@
 {
-.appVersion = "3340";
+.appVersion = "3341";
 .formatVersion = 3;
 axes = (
 {
@@ -197,7 +197,7 @@ value = 1;
 }
 );
 date = "2010-05-07 21:08:01 +0000";
-familyName = "Amiri Next";
+familyName = "Alif Amiri";
 featurePrefixes = (
 {
 code = "languagesystem DFLT dflt;
