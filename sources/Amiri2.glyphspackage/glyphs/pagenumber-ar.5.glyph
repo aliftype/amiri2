@@ -1,0 +1,52 @@
+{
+glyphname = "pagenumber-ar.5";
+layers = (
+{
+anchors = (
+{
+name = digits;
+pos = (43,0);
+userData = {
+GPOS_Context = "";
+};
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+piece = {
+Wide = 100;
+};
+ref = _part.pagenumber;
+}
+);
+width = 2522;
+},
+{
+anchors = (
+{
+name = digits;
+pos = (44,0);
+userData = {
+GPOS_Context = "";
+};
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+metricLeft = "=17";
+metricRight = "=16";
+shapes = (
+{
+piece = {
+Wide = 100;
+};
+ref = _part.pagenumber;
+}
+);
+width = 2522;
+}
+);
+metricLeft = "=29";
+metricRight = "=29";
+subCategory = Format;
+}

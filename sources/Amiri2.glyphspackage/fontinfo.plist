@@ -788,33 +788,74 @@ code = "#
 #
 @Pound = [pound-ar piastre-ar];
 lookup digit2small {
-    sub @Digits by @Digits.small;
+	sub @Digits			by @Digits.small;
 } digit2small;
 
 lookup digit2medi {
-    sub @Digits by @Digits.medium;
+	sub @Digits			by @Digits.medium;
 } digit2medi;
 
+lookup Sign2 {
+	sub number-ar		by number-ar.2;
+	sub pagenumber-ar	by pagenumber-ar.2;
+} Sign2;
+
 lookup Sign3 {
-    sub number-ar by number-ar.3;
-    sub pagenumber-ar by pagenumber-ar.3;
+	sub number-ar		by number-ar.3;
+	sub pagenumber-ar	by pagenumber-ar.3;
 } Sign3;
 
 lookup Sign4 {
-    sub number-ar by number-ar.4;
+	sub number-ar		by number-ar.4;
+	sub pagenumber-ar	by pagenumber-ar.4;
 } Sign4;
+
+lookup Sign5 {
+	sub number-ar		by number-ar.5;
+	sub pagenumber-ar	by pagenumber-ar.5;
+} Sign5;
 
 # first we replace any sequence of digits (up to two, three or four places)
 # following a subtending sign by smaller alternates
 feature rlig {
-    sub [endofayah-ar]                                            @Digits' lookup digit2small @Digits' lookup digit2small @Digits' lookup digit2small;
-    sub [endofayah-ar footnotemarker-ar]                          @Digits' lookup digit2small @Digits' lookup digit2small;
-    sub [endofayah-ar footnotemarker-ar]                          @Digits' lookup digit2small;
+	sub	 endofayah-ar
+		 @Digits' lookup digit2small
+		 @Digits' lookup digit2small
+		 @Digits' lookup digit2small
+	;
+	sub	[endofayah-ar footnotemarker-ar]
+		 @Digits' lookup digit2small
+		 @Digits' lookup digit2small
+	;
+	sub	[endofayah-ar footnotemarker-ar]
+		 @Digits' lookup digit2small
+	;
 
-    sub [number-ar year-ar samvat-ar]' lookup Sign4               @Digits' lookup digit2medi  @Digits' lookup digit2medi  @Digits' lookup digit2medi @Digits' lookup digit2medi;
-    sub [number-ar year-ar pagenumber-ar samvat-ar]' lookup Sign3 @Digits' lookup digit2medi  @Digits' lookup digit2medi  @Digits' lookup digit2medi;
-    sub [number-ar year-ar pagenumber-ar samvat-ar]               @Digits' lookup digit2medi  @Digits' lookup digit2medi;
-    sub [number-ar year-ar pagenumber-ar samvat-ar]               @Digits' lookup digit2medi;
+	sub	[number-ar pagenumber-ar]' lookup Sign5
+		 @Digits' lookup digit2medi
+		 @Digits' lookup digit2medi
+		 @Digits' lookup digit2medi
+		 @Digits' lookup digit2medi
+		 @Digits' lookup digit2medi
+	;
+	sub	[number-ar year-ar pagenumber-ar samvat-ar]' lookup Sign4
+		 @Digits' lookup digit2medi
+		 @Digits' lookup digit2medi
+		 @Digits' lookup digit2medi
+		 @Digits' lookup digit2medi
+	;
+	sub	[number-ar year-ar pagenumber-ar samvat-ar]' lookup Sign3
+		 @Digits' lookup digit2medi
+		 @Digits' lookup digit2medi
+		 @Digits' lookup digit2medi
+	;
+	sub	[number-ar year-ar pagenumber-ar samvat-ar]' lookup Sign2
+		 @Digits' lookup digit2medi
+		 @Digits' lookup digit2medi
+	;
+	sub	[number-ar year-ar pagenumber-ar samvat-ar]
+		 @Digits' lookup digit2medi
+	;
 } rlig;
 ";
 name = enclosing;
