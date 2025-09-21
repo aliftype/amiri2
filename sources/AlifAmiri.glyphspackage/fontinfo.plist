@@ -1,5 +1,5 @@
 {
-.appVersion = "3414";
+.appVersion = "3428";
 .formatVersion = 3;
 axes = (
 {
@@ -2397,7 +2397,7 @@ value = "Khaled Hosny";
 },
 {
 key = designerURL;
-value = "http://www.amirifont.org";
+value = "https://khaledhosny.com";
 },
 {
 key = licenses;
