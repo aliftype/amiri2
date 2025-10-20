@@ -1,4 +1,4 @@
-# Copyright (c) 2020-2024 Khaled Hosny
+# Copyright (c) 2020-2025 Khaled Hosny
 #
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU Affero General Public License as
@@ -16,7 +16,7 @@
 NAME = Amiri2
 
 SHELL = bash
-MAKEFLAGS := -srj
+MAKEFLAGS := -sr
 PYTHON := venv/bin/python3
 
 SOURCEDIR = sources
@@ -64,7 +64,7 @@ ${TESTDIR}/%.json: ${TESTDIR}/%.yaml ${FONT}
 	${PYTHON} -m alifTools.shaping.update $< $@ ${FONT}
 
 ${TESTDIR}/shaping.html: ${FONT} ${TESTDIR}/shaping-config.yml
-	$(info   SHAPE  $(<F))
+	$(info   SHAPE  ${<F})
 	${PYTHON} -m alifTools.shaping.check $< ${TESTDIR}/shaping-config.yml $@
 
 ${SVG}: ${FONT}
@@ -74,7 +74,7 @@ ${SVG}: ${FONT}
 				      --dark-foreground=D1D7E0 \
 				      -o $@
 
-dist: ${FONT} ${SVG}
+dist: ${FONT}
 	$(info   DIST   ${DIST}.zip)
 	install -Dm644 -t ${DIST} ${FONT}
 	install -Dm644 -t ${DIST} README.md
@@ -82,4 +82,4 @@ dist: ${FONT} ${SVG}
 	zip -rq ${DIST}.zip ${DIST}
 
 clean:
-	rm -rf ${FONT} ${SVG} ${DIST} ${DIST}.zip
+	rm -rf ${FONT} ${HTML} ${SVG} ${DIST} ${DIST}.zip
