@@ -1,7 +1,7 @@
 [![Build](https://github.com/aliftype/amiri-next/actions/workflows/build.yml/badge.svg)](https://github.com/aliftype/amiri-next/actions/workflows/build.yml)
 
-Alif Amiri
-==========
+Amiri 2
+=======
 
 ![Sample](FontSample.svg)
 

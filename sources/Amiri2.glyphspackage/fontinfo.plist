@@ -1,5 +1,5 @@
 {
-.appVersion = "3428";
+.appVersion = "3434";
 .formatVersion = 3;
 axes = (
 {
@@ -197,7 +197,7 @@ value = 1;
 }
 );
 date = "2010-05-07 21:08:01 +0000";
-familyName = "Alif Amiri";
+familyName = "Amiri 2";
 featurePrefixes = (
 {
 code = "languagesystem DFLT dflt;
@@ -2373,7 +2373,7 @@ key = copyrights;
 values = (
 {
 language = dflt;
-value = "Copyright 2010-2024 The Amiri Project Authors (https://github.com/aliftype/amiri-next).";
+value = "Copyright 2010-2025 The Amiri Project Authors (https://github.com/aliftype/amiri-next).";
 }
 );
 },
