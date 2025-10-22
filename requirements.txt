@@ -34,7 +34,7 @@ fonttools[lxml,ufo,unicode]==4.60.1
     #   glyphslib
     #   ufo2ft
     #   ufolib2
-glyphslib==6.12.0
+glyphslib==6.12.1
     # via fontmake
 lxml==6.0.2
     # via fonttools
