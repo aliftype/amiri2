@@ -1,5 +1,5 @@
 {
-.appVersion = "3434";
+.appVersion = "3536";
 .formatVersion = 3;
 axes = (
 {
@@ -476,6 +476,7 @@ feature ccmp {
 	sub kafDotbelow-ar by kaf-ar dotbelow-ar;
 	sub kafRing-ar by keheh-ar.isol ring-ar.below;
 	sub gaf-ar by keheh-ar.isol gafsarkashabove-ar;
+	sub keheh-ar by keheh-ar.isol;
 	sub kehehDotabove-ar by keheh-ar.isol dotabove-ar;
 	sub kehehTwodotshorizontalabove-ar by keheh-ar.isol twodotshorizontalabove-ar;
 	sub kehehThreedotsabove-ar by keheh-ar.isol threedotsupabove-ar;
