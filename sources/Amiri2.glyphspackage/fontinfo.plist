@@ -777,8 +777,22 @@ feature mark {
     pos [wawSmall-ar.low] [maddalong-ar] <24 0 122 0>;
     # alef
     pos [alef-ar.fina alef-ar.fina.wide alef-ar.fina.KafMemAlf alef-ar.fina.meem] [maddalong-ar] <122 0 122 0>;
-    pos [alef-ar.fina alef-ar.fina.wide alef-ar.fina.KafMemAlf alef-ar.fina.meem] [madda-ar] <171 0 171 0>;
+    pos [alef-ar.fina.wide] [madda-ar] <171 0 171 0>;
     pos [alef-ar.isol] [maddalong-ar] <73 0 146 0>;
+    # Wider alef with marks
+    pos alef-ar.fina madda-ar <98 0 98 0>;
+    pos alef-ar.fina.kaf madda-ar <98 0 98 0>;
+    pos alef-ar.fina.meem madda-ar <98 0 97 0>;
+    pos alef-ar.fina.KafMemAlf madda-ar <98 0 100 0>;
+    pos alef-ar.isol hamzaabove-ar <12 0 17 0>;
+    pos alef-ar.fina hamzaabove-ar <60 0 60 0>;
+    pos alef-ar.fina.kaf hamzaabove-ar <74 0 74 0>;
+    pos alef-ar.fina.meem hamzaabove-ar <101 0 101 0>;
+    pos alef-ar.fina.KafMemAlf hamzaabove-ar <92 0 92 0>;
+    pos alef-ar.fina wasla-ar <49 0 49 0>;
+    pos alef-ar.fina.kaf wasla-ar <59 0 59 0>;
+    pos alef-ar.fina.meem wasla-ar <54 0 54 0>;
+    pos alef-ar.fina.KafMemAlf wasla-ar <54 0 56 0>;
 } mark;
 ";
 name = quran;
@@ -1697,7 +1711,7 @@ feature rlig {
 
 # replace final alef followed by madda by a wider one
 feature rlig {
-    sub @Tashkil.above [alef-ar.fina]' [madda-ar maddalong-ar] by [alef-ar.fina.wide];
+    sub @Tashkil.above [alef-ar.fina]' [maddalong-ar] by [alef-ar.fina.wide];
 } rlig;
 
 # Wider alef wasl and alef with hamza above after faa
