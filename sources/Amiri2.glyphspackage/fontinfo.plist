@@ -1851,8 +1851,11 @@ feature rlig {
 } rlig;
 
 # If the Alef has no Hamza below, or there is no marks above the Baa, revert to
-# the original, non-wide form (notice there is no IgnoreMarks flag).
+# the original, non-wide form. The mark filtering set skips the dot marks of
+# the Baa, but not the tashkil marks.
 feature rlig {
+    lookupflag UseMarkFilteringSet [@Tashkil.above @Tashkil.below alefabove-ar hamzabelow-ar wavyhamzabelow-ar];
+    ignore sub beh-ar.init.wide' alef-ar.fina [hamzabelow-ar wavyhamzabelow-ar];
     sub [beh-ar.init.wide]' [alef-ar.fina] by [beh-ar.init];
 } rlig;
 
