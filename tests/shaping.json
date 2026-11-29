@@ -1,4 +1,9 @@
 {
+  "harfbuzz": "15.0.0",
+  "uharfbuzz": "0.57.0",
+  "fonts": {
+    "Amiri2.ttf": "2b3ce70bf45780b10627dc997583e2cec8a4150b"
+  },
   "tests": [
     {
       "only": "Amiri2.ttf",
