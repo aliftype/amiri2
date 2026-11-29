@@ -1101,11 +1101,12 @@ lookup BaaHeh {
     sub meem-ar.init by meem-ar.init.MemHehInit;
     sub beh-ar.medi by beh-ar.medi.BaaHehMedi;
     sub heh-ar.medi by heh-ar.medi.BaaHehMedi;
+    sub hehgoal-ar.medi by heh-ar.medi.BaaHehMedi;
 } BaaHeh;
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [beh-ar.init beh-ar.medi meem-ar.init]' lookup BaaHeh [heh-ar.medi]' lookup BaaHeh;
+    sub [beh-ar.init beh-ar.medi meem-ar.init]' lookup BaaHeh [heh-ar.medi hehgoal-ar.medi]' lookup BaaHeh;
 } rlig;
 
 lookup BaaBaaHeh {
@@ -1136,6 +1137,7 @@ lookup BaaSenAltInit {
     sub reh-ar.fina by reh-ar.fina.PostTooth;
     sub seen-ar.medi by seen-ar.medi.beh.alt;
     sub heh-ar.medi by heh-ar.medi.PostTooth;
+    sub hehgoal-ar.medi by heh-ar.medi.PostTooth;
     sub yeh-ar.fina by yeh-ar.fina.PostTooth;
     sub meem-ar.fina by meem-ar.fina.PostTooth;
 } BaaSenAltInit;
@@ -1540,7 +1542,7 @@ feature rlig {
     lookupflag IgnoreMarks;
     sub [kaf-ar.init kaf-ar.medi]' lookup KafLam [lam-ar.medi]' lookup KafLamHeh [heh-ar.fina hehgoal-ar.fina dal-ar.fina]' lookup LamHehIsol;
     sub [kaf-ar.init kaf-ar.medi]' lookup KafMemAlf [meem-ar.medi]' lookup KafMemAlf [lam-ar.medi lam-ar.fina alef-ar.fina]' lookup KafMemAlf;
-    sub [beh-ar.init]' lookup BaaSenAltInit [seen-ar.medi]' lookup BaaSenAltInit [heh-ar.medi reh-ar.fina yeh-ar.fina meem-ar.fina]' lookup BaaSenAltInit;
+    sub [beh-ar.init]' lookup BaaSenAltInit [seen-ar.medi]' lookup BaaSenAltInit [heh-ar.medi hehgoal-ar.medi reh-ar.fina yeh-ar.fina meem-ar.fina]' lookup BaaSenAltInit;
     sub [lam-ar.init]' lookup LamHaaHaaInit [hah-ar.medi]' lookup LamHaaHaaInit [hah-ar.medi]' lookup LamHaaHaaInit2;
     sub [kaf-ar.init kaf-ar.medi]' lookup KafHeh [heh-ar.fina hehgoal-ar.fina dal-ar.fina]' lookup KafHeh;
     sub [lam-ar.medi]' lookup LamMemFina [meem-ar.fina]' lookup LamMemFina;
@@ -1595,7 +1597,7 @@ feature rlig {
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [kaf-ar.init kaf-ar.medi]' heh-ar.medi by [kaf-ar.init.PreHeh kaf-ar.medi.PreHeh];
+    sub [kaf-ar.init kaf-ar.medi]' [heh-ar.medi hehgoal-ar.medi] by [kaf-ar.init.PreHeh kaf-ar.medi.PreHeh];
 } rlig;
 
 lookup ToothYaaBari {
@@ -1681,6 +1683,7 @@ feature rlig {
 
 lookup HehMediTooth {
     sub heh-ar.medi by heh-ar.medi.PostTooth;
+    sub hehgoal-ar.medi by heh-ar.medi.PostTooth;
     sub sad-ar.init by sad-ar.init.PreYaa;
     sub sad-ar.medi by sad-ar.medi.PreYaa;
     sub seen-ar.init by seen-ar.init.PreYaa;
@@ -1689,7 +1692,7 @@ lookup HehMediTooth {
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [sad-ar.init sad-ar.medi seen-ar.init seen-ar.medi]' lookup HehMediTooth [heh-ar.medi]' lookup HehMediTooth;
+    sub [sad-ar.init sad-ar.medi seen-ar.init seen-ar.medi]' lookup HehMediTooth [heh-ar.medi hehgoal-ar.medi]' lookup HehMediTooth;
 } rlig;
 
 # replace final alef followed by madda by a wider one
@@ -1710,7 +1713,7 @@ feature rlig {
 
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [ain-ar.init hah-ar.init hah-ar.medi]' [alef-ar.fina dal-ar.fina heh-ar.fina lam-ar.fina lam-ar.medi lam-ar.medi.LamMemFina lam-ar.medi.LamWawFina lam-ar.medi.LamHeh lam-ar.medi.LamYaaFina kaf-ar.fina lam-ar.medi.LamQafFina beh-ar.medi.BaaRaaFina lam-ar.medi.alef lam-ar.medi.LamMemMedi lam-ar.medi.LamLamMedi beh-ar.medi.BaaNonFina beh-ar.medi.high kaf-ar.medi kaf-ar.medi.KafMemAlf kaf-ar.medi.KafMemMedi kaf-ar.medi.KafMemFina kaf-ar.medi.KafLam kaf-ar.medi.KafHeh kaf-ar.medi.KafBaaMedi kaf-ar.medi.KafRaaFina kaf-ar.medi.KafYaaFina kaf-ar.medi.PreHeh] by [ain-ar.init.Finjani hah-ar.init.Finjani hah-ar.medi.Finjani];
+    sub [ain-ar.init hah-ar.init hah-ar.medi]' [alef-ar.fina dal-ar.fina heh-ar.fina hehgoal-ar.fina lam-ar.fina lam-ar.medi lam-ar.medi.LamMemFina lam-ar.medi.LamWawFina lam-ar.medi.LamHeh lam-ar.medi.LamYaaFina kaf-ar.fina lam-ar.medi.LamQafFina beh-ar.medi.BaaRaaFina lam-ar.medi.alef lam-ar.medi.LamMemMedi lam-ar.medi.LamLamMedi beh-ar.medi.BaaNonFina beh-ar.medi.high kaf-ar.medi kaf-ar.medi.KafMemAlf kaf-ar.medi.KafMemMedi kaf-ar.medi.KafMemFina kaf-ar.medi.KafLam kaf-ar.medi.KafHeh kaf-ar.medi.KafBaaMedi kaf-ar.medi.KafRaaFina kaf-ar.medi.KafYaaFina kaf-ar.medi.PreHeh] by [ain-ar.init.Finjani hah-ar.init.Finjani hah-ar.medi.Finjani];
 } rlig;
 
 lookup BaaYaaFina {
