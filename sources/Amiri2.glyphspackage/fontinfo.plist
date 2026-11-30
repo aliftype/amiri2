@@ -527,6 +527,7 @@ feature ccmp {
 	sub hehHamzaabove-ar by heh-ar.isol hamzaabove-ar;
 	sub hehgoalHamzaabove-ar by hehgoal-ar hamzaabove-ar;
 	sub tehMarbutagoal-ar by hehgoal-ar twodotshorizontalabove-ar;
+	sub hehDoachashmee-ar by hehDoachashmee-ar.isol;
 	sub hehVinvertedabove-ar by hehDoachashmee-ar.isol vinvertedabove-ar;
 
 	# Waw family
@@ -604,7 +605,7 @@ feature init {
 	sub noonThreedotsabove-ar by beh-ar.init threedotsdownbelow-ar;
 	sub noonAfrican-ar by beh-ar.init dotabove-ar;
 	sub heh-ar.isol by heh-ar.init;
-	sub hehDoachashmee-ar.isol by heh-ar.init;
+	sub hehDoachashmee-ar.isol by hehDoachashmee-ar.init;
 	sub hehgoal-ar by heh-ar.init;
 	sub yeh-ar.isol by beh-ar.init;
 	sub yehFarsi-ar by beh-ar.init twodotshorizontalbelow-ar;
