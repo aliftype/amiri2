@@ -9,7 +9,7 @@ pos = (170,627);
 },
 {
 name = DotBelow;
-pos = (330,-102);
+pos = (330,-166);
 },
 {
 name = HamzaAbove;
@@ -113,7 +113,7 @@ pos = (170,627);
 },
 {
 name = DotBelow;
-pos = (330,-102);
+pos = (330,-166);
 },
 {
 name = HamzaAbove;

@@ -11,7 +11,7 @@ alignment = 1;
 ref = "meem-ar";
 },
 {
-pos = (260,-118);
+pos = (281,-129);
 ref = "dotbelow-ar";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "meem-ar";
 },
 {
-pos = (260,-118);
+pos = (281,-129);
 ref = "dotbelow-ar";
 }
 );

@@ -29,7 +29,7 @@ pos = (274,0);
 },
 {
 name = TaaAbove;
-pos = (328,363);
+pos = (181,363);
 },
 {
 name = TashkilAbove;
@@ -105,7 +105,7 @@ width = 292;
 anchors = (
 {
 name = DotAbove;
-pos = (187,462);
+pos = (181,462);
 },
 {
 name = DotAlt;
@@ -113,15 +113,15 @@ pos = (75,6);
 },
 {
 name = DotBelow;
-pos = (113,-327);
+pos = (107,-328);
 },
 {
 name = HamzaAbove;
-pos = (187,461);
+pos = (181,461);
 },
 {
 name = RingBelow;
-pos = (90,-139);
+pos = (85,-139);
 },
 {
 name = Stroke;
@@ -129,7 +129,7 @@ pos = (279,0);
 },
 {
 name = TaaAbove;
-pos = (333,363);
+pos = (181,363);
 },
 {
 name = TashkilAbove;
@@ -141,11 +141,11 @@ pos = (186,-327);
 },
 {
 name = TwoDotsAbove;
-pos = (132,462);
+pos = (127,462);
 },
 {
 name = VAbove;
-pos = (187,461);
+pos = (181,461);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

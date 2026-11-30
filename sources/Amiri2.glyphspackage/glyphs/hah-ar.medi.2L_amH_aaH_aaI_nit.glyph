@@ -13,7 +13,7 @@ pos = (39,591);
 },
 {
 name = DotBelow;
-pos = (78,-137);
+pos = (158,-137);
 },
 {
 name = HamzaAbove;
@@ -45,7 +45,7 @@ pos = (-15,591);
 },
 {
 name = TwoDotsBelow;
-pos = (24,-137);
+pos = (154,-137);
 },
 {
 name = VAbove;
@@ -125,7 +125,7 @@ pos = (39,591);
 },
 {
 name = DotBelow;
-pos = (78,-137);
+pos = (158,-137);
 },
 {
 name = HamzaAbove;
@@ -157,7 +157,7 @@ pos = (-15,591);
 },
 {
 name = TwoDotsBelow;
-pos = (24,-137);
+pos = (154,-137);
 },
 {
 name = VAbove;

@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "ba268745a9740e477eb67db1f152ee4959ba02bb"
+    "Amiri2.ttf": "03fd6babfe8090c4e7e0e7c186d5b0fabce6c4ef"
   },
   "tests": [
     {
@@ -66,12 +66,12 @@
     {
       "only": "Amiri2.ttf",
       "input": "أ ‍أ",
-      "expectation": "hamzaabove-ar=3@122,288+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@93,332+0|alef-ar.isol=0@12,0+234"
+      "expectation": "hamzaabove-ar=3@122,332+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@93,332+0|alef-ar.isol=0@12,0+234"
     },
     {
       "only": "Amiri2.ttf",
       "input": "أ ‍أ",
-      "expectation": "hamzaabove-ar=3@122,288+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@93,332+0|alef-ar.isol=0@12,0+234",
+      "expectation": "hamzaabove-ar=3@122,332+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@93,332+0|alef-ar.isol=0@12,0+234",
       "variations": {
         "wght": 500.0
       }
@@ -79,7 +79,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "أ ‍أ",
-      "expectation": "hamzaabove-ar=3@122,288+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@93,332+0|alef-ar.isol=0@12,0+234",
+      "expectation": "hamzaabove-ar=3@122,332+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@93,332+0|alef-ar.isol=0@12,0+234",
       "variations": {
         "wght": 600.0
       }
@@ -87,7 +87,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "أ ‍أ",
-      "expectation": "hamzaabove-ar=3@122,288+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@93,332+0|alef-ar.isol=0@12,0+234",
+      "expectation": "hamzaabove-ar=3@122,332+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@93,332+0|alef-ar.isol=0@12,0+234",
       "variations": {
         "wght": 700.0
       }
@@ -153,12 +153,12 @@
     {
       "only": "Amiri2.ttf",
       "input": "ٱ ‍ٱ",
-      "expectation": "wasla-ar=3@-128,83+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-158,127+0|alef-ar.isol=0+217"
+      "expectation": "wasla-ar=3@-128,127+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-158,127+0|alef-ar.isol=0+217"
     },
     {
       "only": "Amiri2.ttf",
       "input": "ٱ ‍ٱ",
-      "expectation": "wasla-ar=3@-128,83+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-158,127+0|alef-ar.isol=0+217",
+      "expectation": "wasla-ar=3@-128,127+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-158,127+0|alef-ar.isol=0+217",
       "variations": {
         "wght": 500.0
       }
@@ -166,7 +166,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ٱ ‍ٱ",
-      "expectation": "wasla-ar=3@-128,83+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-158,127+0|alef-ar.isol=0+217",
+      "expectation": "wasla-ar=3@-128,127+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-158,127+0|alef-ar.isol=0+217",
       "variations": {
         "wght": 600.0
       }
@@ -174,7 +174,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ٱ ‍ٱ",
-      "expectation": "wasla-ar=3@-128,83+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-158,127+0|alef-ar.isol=0+217",
+      "expectation": "wasla-ar=3@-128,127+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-158,127+0|alef-ar.isol=0+217",
       "variations": {
         "wght": 700.0
       }
@@ -298,12 +298,12 @@
     {
       "only": "Amiri2.ttf",
       "input": "ج ج‍ ‍ج‍ ‍ج",
-      "expectation": "dotbelow-ar=10@391,-224+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotbelow-ar=6@293,-161+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotbelow-ar=2@303,-167+0|hah-ar.init=2+655|space=1+292|dotbelow-ar=0@391,-224+0|hah-ar.isol=0+661"
+      "expectation": "dotbelow-ar=10@391,-224+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotbelow-ar=6@293,-161+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotbelow-ar=2@298,-167+0|hah-ar.init=2+655|space=1+292|dotbelow-ar=0@391,-224+0|hah-ar.isol=0+661"
     },
     {
       "only": "Amiri2.ttf",
       "input": "ج ج‍ ‍ج‍ ‍ج",
-      "expectation": "dotbelow-ar=10@391,-224+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotbelow-ar=6@293,-161+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotbelow-ar=2@303,-167+0|hah-ar.init=2+655|space=1+292|dotbelow-ar=0@391,-224+0|hah-ar.isol=0+661",
+      "expectation": "dotbelow-ar=10@391,-224+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotbelow-ar=6@293,-161+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotbelow-ar=2@298,-167+0|hah-ar.init=2+655|space=1+292|dotbelow-ar=0@391,-224+0|hah-ar.isol=0+661",
       "variations": {
         "wght": 500.0
       }
@@ -311,7 +311,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ج ج‍ ‍ج‍ ‍ج",
-      "expectation": "dotbelow-ar=10@391,-224+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotbelow-ar=6@293,-161+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotbelow-ar=2@303,-167+0|hah-ar.init=2+655|space=1+292|dotbelow-ar=0@391,-224+0|hah-ar.isol=0+661",
+      "expectation": "dotbelow-ar=10@391,-224+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotbelow-ar=6@293,-161+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotbelow-ar=2@298,-167+0|hah-ar.init=2+655|space=1+292|dotbelow-ar=0@391,-224+0|hah-ar.isol=0+661",
       "variations": {
         "wght": 600.0
       }
@@ -319,7 +319,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ج ج‍ ‍ج‍ ‍ج",
-      "expectation": "dotbelow-ar=10@391,-224+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotbelow-ar=6@293,-161+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotbelow-ar=2@303,-167+0|hah-ar.init=2+655|space=1+292|dotbelow-ar=0@391,-224+0|hah-ar.isol=0+661",
+      "expectation": "dotbelow-ar=10@391,-224+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotbelow-ar=6@293,-161+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotbelow-ar=2@298,-167+0|hah-ar.init=2+655|space=1+292|dotbelow-ar=0@391,-224+0|hah-ar.isol=0+661",
       "variations": {
         "wght": 700.0
       }
@@ -356,12 +356,12 @@
     {
       "only": "Amiri2.ttf",
       "input": "خ خ‍ ‍خ‍ ‍خ",
-      "expectation": "dotabove-ar=10@342,371+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotabove-ar=6@317,396+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotabove-ar=2@303,396+0|hah-ar.init=2+655|space=1+292|dotabove-ar=0@342,371+0|hah-ar.isol=0+661"
+      "expectation": "dotabove-ar=10@342,371+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotabove-ar=6@317,396+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotabove-ar=2@298,396+0|hah-ar.init=2+655|space=1+292|dotabove-ar=0@342,371+0|hah-ar.isol=0+661"
     },
     {
       "only": "Amiri2.ttf",
       "input": "خ خ‍ ‍خ‍ ‍خ",
-      "expectation": "dotabove-ar=10@342,371+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotabove-ar=6@317,396+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotabove-ar=2@303,396+0|hah-ar.init=2+655|space=1+292|dotabove-ar=0@342,371+0|hah-ar.isol=0+661",
+      "expectation": "dotabove-ar=10@342,371+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotabove-ar=6@317,396+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotabove-ar=2@298,396+0|hah-ar.init=2+655|space=1+292|dotabove-ar=0@342,371+0|hah-ar.isol=0+661",
       "variations": {
         "wght": 500.0
       }
@@ -369,7 +369,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "خ خ‍ ‍خ‍ ‍خ",
-      "expectation": "dotabove-ar=10@342,371+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotabove-ar=6@317,396+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotabove-ar=2@303,396+0|hah-ar.init=2+655|space=1+292|dotabove-ar=0@342,371+0|hah-ar.isol=0+661",
+      "expectation": "dotabove-ar=10@342,371+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotabove-ar=6@317,396+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotabove-ar=2@298,396+0|hah-ar.init=2+655|space=1+292|dotabove-ar=0@342,371+0|hah-ar.isol=0+661",
       "variations": {
         "wght": 600.0
       }
@@ -377,7 +377,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "خ خ‍ ‍خ‍ ‍خ",
-      "expectation": "dotabove-ar=10@342,371+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotabove-ar=6@317,396+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotabove-ar=2@303,396+0|hah-ar.init=2+655|space=1+292|dotabove-ar=0@342,371+0|hah-ar.isol=0+661",
+      "expectation": "dotabove-ar=10@342,371+0|hah-ar.fina=10+639|space=8+0|space=8+292|space=6+0|dotabove-ar=6@317,396+0|hah-ar.medi=6+610|space=4+0|space=4+292|space=2+0|dotabove-ar=2@298,396+0|hah-ar.init=2+655|space=1+292|dotabove-ar=0@342,371+0|hah-ar.isol=0+661",
       "variations": {
         "wght": 700.0
       }

@@ -33,7 +33,7 @@ pos = (366,-487);
 },
 {
 name = RingBelow;
-pos = (312,-293);
+pos = (366,-389);
 },
 {
 name = Tail;
@@ -168,7 +168,7 @@ pos = (366,-487);
 },
 {
 name = RingBelow;
-pos = (312,-293);
+pos = (366,-389);
 },
 {
 name = Tail;

@@ -8,6 +8,10 @@ name = DotAbove;
 pos = (62,853);
 },
 {
+name = Stroke;
+pos = (71,565);
+},
+{
 name = TaaAbove;
 pos = (62,804);
 },
@@ -87,6 +91,10 @@ anchors = (
 {
 name = DotAbove;
 pos = (62,853);
+},
+{
+name = Stroke;
+pos = (71,565);
 },
 {
 name = TaaAbove;
