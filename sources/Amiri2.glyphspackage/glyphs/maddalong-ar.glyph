@@ -4,16 +4,16 @@ layers = (
 {
 anchors = (
 {
-name = _AlefAbove;
-pos = (0,635);
-},
-{
 name = _MarkAbove;
 pos = (0,781);
 },
 {
 name = _TashkilAbove;
 pos = (0,810);
+},
+{
+name = _TashkilAbove.alef;
+pos = (0,635);
 },
 {
 name = _TashkilTashkilAbove;
@@ -62,16 +62,16 @@ width = 177;
 {
 anchors = (
 {
-name = _AlefAbove;
-pos = (0,635);
-},
-{
 name = _MarkAbove;
 pos = (0,781);
 },
 {
 name = _TashkilAbove;
 pos = (0,810);
+},
+{
+name = _TashkilAbove.alef;
+pos = (0,635);
 },
 {
 name = _TashkilTashkilAbove;

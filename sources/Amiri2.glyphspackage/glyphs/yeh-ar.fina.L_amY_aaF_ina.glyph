@@ -4,10 +4,6 @@ layers = (
 {
 anchors = (
 {
-name = AlefAbove;
-pos = (293,0);
-},
-{
 name = DigitAbove;
 pos = (284,261);
 },
@@ -42,6 +38,10 @@ pos = (166,93);
 {
 name = TashkilAbove;
 pos = (190,801);
+},
+{
+name = TashkilAbove.alef;
+pos = (293,0);
 },
 {
 name = TashkilBelow;
@@ -127,10 +127,6 @@ width = 469;
 {
 anchors = (
 {
-name = AlefAbove;
-pos = (293,0);
-},
-{
 name = DigitAbove;
 pos = (284,261);
 },
@@ -165,6 +161,10 @@ pos = (166,93);
 {
 name = TashkilAbove;
 pos = (190,801);
+},
+{
+name = TashkilAbove.alef;
+pos = (293,0);
 },
 {
 name = TashkilBelow;

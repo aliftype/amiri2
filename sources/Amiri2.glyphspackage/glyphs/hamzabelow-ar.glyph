@@ -12,15 +12,15 @@ name = TashkilTashkilBelow;
 pos = (0,-547);
 },
 {
-name = _HamzaBelow;
-pos = (0,-244);
-},
-{
 name = _MarkBelow;
 pos = (0,-225);
 },
 {
 name = _TashkilBelow;
+pos = (0,-244);
+},
+{
+name = _TashkilBelow.hamza;
 pos = (0,-244);
 }
 );
@@ -45,15 +45,15 @@ name = TashkilTashkilBelow;
 pos = (0,-547);
 },
 {
-name = _HamzaBelow;
-pos = (0,-244);
-},
-{
 name = _MarkBelow;
 pos = (0,-225);
 },
 {
 name = _TashkilBelow;
+pos = (0,-244);
+},
+{
+name = _TashkilBelow.hamza;
 pos = (0,-244);
 }
 );

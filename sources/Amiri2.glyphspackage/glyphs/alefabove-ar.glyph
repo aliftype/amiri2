@@ -8,10 +8,6 @@ name = TashkilTashkilAbove2;
 pos = (120,1230);
 },
 {
-name = _AlefAbove;
-pos = (193,801);
-},
-{
 name = _HamzaAbove;
 pos = (153,969);
 },
@@ -21,6 +17,10 @@ pos = (190,801);
 },
 {
 name = _TashkilAbove;
+pos = (193,801);
+},
+{
+name = _TashkilAbove.alef;
 pos = (193,801);
 },
 {
@@ -64,10 +64,6 @@ name = TashkilTashkilAbove2;
 pos = (120,1230);
 },
 {
-name = _AlefAbove;
-pos = (193,801);
-},
-{
 name = _HamzaAbove;
 pos = (153,969);
 },
@@ -77,6 +73,10 @@ pos = (190,801);
 },
 {
 name = _TashkilAbove;
+pos = (193,801);
+},
+{
+name = _TashkilAbove.alef;
 pos = (193,801);
 },
 {
