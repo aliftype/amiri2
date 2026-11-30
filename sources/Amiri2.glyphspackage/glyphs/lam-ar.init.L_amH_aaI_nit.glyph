@@ -5,11 +5,11 @@ layers = (
 anchors = (
 {
 name = DotAbove;
-pos = (151,815);
+pos = (151,830);
 },
 {
 name = Stroke;
-pos = (158,527);
+pos = (158,542);
 },
 {
 name = TaaAbove;
@@ -25,7 +25,7 @@ pos = (411,-327);
 },
 {
 name = TwoDotsAbove;
-pos = (93,815);
+pos = (93,830);
 },
 {
 name = TwoDotsBelow;
@@ -33,7 +33,7 @@ pos = (151,0);
 },
 {
 name = VAbove;
-pos = (151,767);
+pos = (153,781);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -97,11 +97,11 @@ width = 559;
 anchors = (
 {
 name = DotAbove;
-pos = (151,815);
+pos = (151,830);
 },
 {
 name = Stroke;
-pos = (158,527);
+pos = (158,542);
 },
 {
 name = TaaAbove;
@@ -117,7 +117,7 @@ pos = (411,-327);
 },
 {
 name = TwoDotsAbove;
-pos = (93,815);
+pos = (93,830);
 },
 {
 name = TwoDotsBelow;
@@ -125,7 +125,7 @@ pos = (151,0);
 },
 {
 name = VAbove;
-pos = (151,767);
+pos = (151,779);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

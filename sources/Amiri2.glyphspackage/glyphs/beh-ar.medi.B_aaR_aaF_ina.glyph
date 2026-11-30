@@ -9,7 +9,7 @@ pos = (137,488);
 },
 {
 name = DigitBelow;
-pos = (132,-186);
+pos = (93,-185);
 },
 {
 name = DotAbove;
@@ -128,7 +128,7 @@ pos = (137,488);
 },
 {
 name = DigitBelow;
-pos = (132,-186);
+pos = (93,-185);
 },
 {
 name = DotAbove;

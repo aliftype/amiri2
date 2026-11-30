@@ -2,6 +2,12 @@
 glyphname = "yehbarree-ar.fina";
 layers = (
 {
+anchors = (
+{
+name = DigitAbove;
+pos = (460,622);
+}
+);
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
@@ -53,6 +59,12 @@ nodes = (
 width = 571;
 },
 {
+anchors = (
+{
+name = DigitAbove;
+pos = (460,622);
+}
+);
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {

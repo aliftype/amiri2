@@ -29,7 +29,7 @@ pos = (245,-71);
 },
 {
 name = TaaAbove;
-pos = (146,195);
+pos = (0,195);
 },
 {
 name = TashkilAbove;
@@ -109,7 +109,7 @@ width = 275;
 anchors = (
 {
 name = DotAbove;
-pos = (102,244);
+pos = (98,244);
 },
 {
 name = DotAlt;
@@ -125,7 +125,7 @@ pos = (102,244);
 },
 {
 name = RingBelow;
-pos = (77,-215);
+pos = (72,-215);
 },
 {
 name = Stroke;
@@ -133,7 +133,7 @@ pos = (249,-71);
 },
 {
 name = TaaAbove;
-pos = (150,195);
+pos = (0,195);
 },
 {
 name = TashkilAbove;
@@ -145,7 +145,7 @@ pos = (214,-327);
 },
 {
 name = TwoDotsAbove;
-pos = (53,244);
+pos = (49,244);
 },
 {
 name = VAbove;

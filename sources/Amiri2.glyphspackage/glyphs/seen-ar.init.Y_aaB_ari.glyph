@@ -13,7 +13,7 @@ pos = (191,564);
 },
 {
 name = DotBelow;
-pos = (215,-102);
+pos = (215,-166);
 },
 {
 name = TashkilAbove;
@@ -125,7 +125,7 @@ pos = (191,564);
 },
 {
 name = DotBelow;
-pos = (215,-102);
+pos = (215,-166);
 },
 {
 name = TashkilAbove;

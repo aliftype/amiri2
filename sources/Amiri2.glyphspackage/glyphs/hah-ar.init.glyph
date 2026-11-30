@@ -5,19 +5,19 @@ layers = (
 anchors = (
 {
 name = DigitBelow;
-pos = (303,-99);
+pos = (298,-98);
 },
 {
 name = DotAbove;
-pos = (303,464);
+pos = (298,464);
 },
 {
 name = DotBelow;
-pos = (303,-99);
+pos = (298,-99);
 },
 {
 name = HamzaAbove;
-pos = (303,464);
+pos = (298,464);
 },
 {
 name = HamzaBelow;
@@ -25,11 +25,11 @@ pos = (303,-99);
 },
 {
 name = TaaAbove;
-pos = (303,464);
+pos = (298,464);
 },
 {
 name = TaaBelow;
-pos = (303,97);
+pos = (297,96);
 },
 {
 name = TashkilAbove;
@@ -115,19 +115,19 @@ width = 655;
 anchors = (
 {
 name = DigitBelow;
-pos = (303,-99);
+pos = (298,-98);
 },
 {
 name = DotAbove;
-pos = (303,464);
+pos = (298,464);
 },
 {
 name = DotBelow;
-pos = (303,-99);
+pos = (298,-99);
 },
 {
 name = HamzaAbove;
-pos = (303,464);
+pos = (298,464);
 },
 {
 name = HamzaBelow;
@@ -135,11 +135,11 @@ pos = (303,-99);
 },
 {
 name = TaaAbove;
-pos = (303,464);
+pos = (298,464);
 },
 {
 name = TaaBelow;
-pos = (303,97);
+pos = (297,96);
 },
 {
 name = TashkilAbove;
