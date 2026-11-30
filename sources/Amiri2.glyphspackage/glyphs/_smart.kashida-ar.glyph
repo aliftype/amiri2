@@ -4,16 +4,8 @@ layers = (
 {
 anchors = (
 {
-name = AlefAbove;
-pos = (46,244);
-},
-{
 name = HamzaAbove;
 pos = (46,244);
-},
-{
-name = HamzaBelow;
-pos = (46,-93);
 },
 {
 name = MarkAbove;
@@ -26,6 +18,14 @@ pos = (46,-327);
 {
 name = NoonAbove;
 pos = (46,244);
+},
+{
+name = TashkilAbove.alef;
+pos = (46,244);
+},
+{
+name = TashkilBelow.hamza;
+pos = (46,-93);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -70,16 +70,8 @@ width = 93;
 {
 anchors = (
 {
-name = AlefAbove;
-pos = (46,244);
-},
-{
 name = HamzaAbove;
 pos = (46,244);
-},
-{
-name = HamzaBelow;
-pos = (46,-93);
 },
 {
 name = MarkAbove;
@@ -92,6 +84,14 @@ pos = (46,-327);
 {
 name = NoonAbove;
 pos = (46,244);
+},
+{
+name = TashkilAbove.alef;
+pos = (46,244);
+},
+{
+name = TashkilBelow.hamza;
+pos = (46,-93);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -136,16 +136,8 @@ width = 93;
 {
 anchors = (
 {
-name = AlefAbove;
-pos = (649,244);
-},
-{
 name = HamzaAbove;
 pos = (649,244);
-},
-{
-name = HamzaBelow;
-pos = (649,-92.773);
 },
 {
 name = MarkAbove;
@@ -158,6 +150,14 @@ pos = (649,-327);
 {
 name = NoonAbove;
 pos = (649,244);
+},
+{
+name = TashkilAbove.alef;
+pos = (649,244);
+},
+{
+name = TashkilBelow.hamza;
+pos = (649,-92.773);
 }
 );
 associatedMasterId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -205,16 +205,8 @@ width = 1296;
 {
 anchors = (
 {
-name = AlefAbove;
-pos = (649,244);
-},
-{
 name = HamzaAbove;
 pos = (649,244);
-},
-{
-name = HamzaBelow;
-pos = (649,-92.773);
 },
 {
 name = MarkAbove;
@@ -227,6 +219,14 @@ pos = (649,-327);
 {
 name = NoonAbove;
 pos = (649,244);
+},
+{
+name = TashkilAbove.alef;
+pos = (649,244);
+},
+{
+name = TashkilBelow.hamza;
+pos = (649,-92.773);
 }
 );
 associatedMasterId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

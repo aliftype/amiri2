@@ -12,16 +12,20 @@ name = HamzaAbove;
 pos = (110,786);
 },
 {
-name = HamzaBelow;
-pos = (270,-137);
-},
-{
 name = TashkilAbove;
 pos = (49,801);
 },
 {
+name = TashkilAbove.madda;
+pos = (134,786);
+},
+{
 name = TashkilBelow;
 pos = (151,-327);
+},
+{
+name = TashkilBelow.hamza;
+pos = (270,-137);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -90,16 +94,20 @@ name = HamzaAbove;
 pos = (110,786);
 },
 {
-name = HamzaBelow;
-pos = (270,-137);
-},
-{
 name = TashkilAbove;
 pos = (49,801);
 },
 {
+name = TashkilAbove.madda;
+pos = (134,786);
+},
+{
 name = TashkilBelow;
 pos = (151,-327);
+},
+{
+name = TashkilBelow.hamza;
+pos = (270,-137);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

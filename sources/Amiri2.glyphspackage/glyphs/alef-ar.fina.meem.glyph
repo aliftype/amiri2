@@ -12,16 +12,16 @@ name = HamzaAbove;
 pos = (49,732);
 },
 {
-name = HamzaBelow;
-pos = (132,-188);
-},
-{
 name = TashkilAbove;
 pos = (49,801);
 },
 {
 name = TashkilBelow;
 pos = (132,-327);
+},
+{
+name = TashkilBelow.hamza;
+pos = (132,-188);
 },
 {
 name = entry;
@@ -80,16 +80,16 @@ name = HamzaAbove;
 pos = (49,732);
 },
 {
-name = HamzaBelow;
-pos = (132,-188);
-},
-{
 name = TashkilAbove;
 pos = (49,801);
 },
 {
 name = TashkilBelow;
 pos = (132,-327);
+},
+{
+name = TashkilBelow.hamza;
+pos = (132,-188);
 },
 {
 name = entry;
