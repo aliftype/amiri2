@@ -9,7 +9,7 @@ pos = (24,635);
 },
 {
 name = HamzaAbove;
-pos = (212,786);
+pos = (110,786);
 },
 {
 name = HamzaBelow;
@@ -87,7 +87,7 @@ pos = (24,635);
 },
 {
 name = HamzaAbove;
-pos = (212,786);
+pos = (110,786);
 },
 {
 name = HamzaBelow;

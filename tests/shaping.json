@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "03fd6babfe8090c4e7e0e7c186d5b0fabce6c4ef"
+    "Amiri2.ttf": "1e2ec3f58e3c2569bbf53df37320e726bb080938"
   },
   "tests": [
     {
@@ -66,12 +66,12 @@
     {
       "only": "Amiri2.ttf",
       "input": "أ ‍أ",
-      "expectation": "hamzaabove-ar=3@122,332+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@93,332+0|alef-ar.isol=0@12,0+234"
+      "expectation": "hamzaabove-ar=3@152,332+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@118,332+0|alef-ar.isol=0@12,0+234"
     },
     {
       "only": "Amiri2.ttf",
       "input": "أ ‍أ",
-      "expectation": "hamzaabove-ar=3@122,332+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@93,332+0|alef-ar.isol=0@12,0+234",
+      "expectation": "hamzaabove-ar=3@152,332+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@118,332+0|alef-ar.isol=0@12,0+234",
       "variations": {
         "wght": 500.0
       }
@@ -79,7 +79,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "أ ‍أ",
-      "expectation": "hamzaabove-ar=3@122,332+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@93,332+0|alef-ar.isol=0@12,0+234",
+      "expectation": "hamzaabove-ar=3@152,332+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@118,332+0|alef-ar.isol=0@12,0+234",
       "variations": {
         "wght": 600.0
       }
@@ -87,7 +87,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "أ ‍أ",
-      "expectation": "hamzaabove-ar=3@122,332+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@93,332+0|alef-ar.isol=0@12,0+234",
+      "expectation": "hamzaabove-ar=3@152,332+0|alef-ar.fina=3@60,0+289|space=1+0|space=1+292|hamzaabove-ar=0@118,332+0|alef-ar.isol=0@12,0+234",
       "variations": {
         "wght": 700.0
       }
@@ -153,12 +153,12 @@
     {
       "only": "Amiri2.ttf",
       "input": "ٱ ‍ٱ",
-      "expectation": "wasla-ar=3@-128,127+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-158,127+0|alef-ar.isol=0+217"
+      "expectation": "wasla-ar=3@-98,127+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-133,127+0|alef-ar.isol=0+217"
     },
     {
       "only": "Amiri2.ttf",
       "input": "ٱ ‍ٱ",
-      "expectation": "wasla-ar=3@-128,127+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-158,127+0|alef-ar.isol=0+217",
+      "expectation": "wasla-ar=3@-98,127+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-133,127+0|alef-ar.isol=0+217",
       "variations": {
         "wght": 500.0
       }
@@ -166,7 +166,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ٱ ‍ٱ",
-      "expectation": "wasla-ar=3@-128,127+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-158,127+0|alef-ar.isol=0+217",
+      "expectation": "wasla-ar=3@-98,127+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-133,127+0|alef-ar.isol=0+217",
       "variations": {
         "wght": 600.0
       }
@@ -174,7 +174,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ٱ ‍ٱ",
-      "expectation": "wasla-ar=3@-128,127+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-158,127+0|alef-ar.isol=0+217",
+      "expectation": "wasla-ar=3@-98,127+0|alef-ar.fina=3@49,0+278|space=1+0|space=1+292|wasla-ar=0@-133,127+0|alef-ar.isol=0+217",
       "variations": {
         "wght": 700.0
       }
