@@ -17,7 +17,15 @@ pos = (-145,744);
 },
 {
 name = DotBelow;
-pos = (36,-128);
+pos = (36,-166);
+},
+{
+name = DotBelow.ring;
+pos = (27,-203);
+},
+{
+name = DotBelow.tall;
+pos = (36,-129);
 },
 {
 name = HamzaAbove;
@@ -107,7 +115,15 @@ pos = (-145,744);
 },
 {
 name = DotBelow;
-pos = (36,-128);
+pos = (36,-166);
+},
+{
+name = DotBelow.ring;
+pos = (27,-203);
+},
+{
+name = DotBelow.tall;
+pos = (36,-129);
 },
 {
 name = HamzaAbove;

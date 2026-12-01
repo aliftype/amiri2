@@ -28,10 +28,6 @@ name = HamzaBelow;
 pos = (355,-361);
 },
 {
-name = RingBelow;
-pos = (355,-263);
-},
-{
 name = Tail;
 pos = (146,210);
 },
@@ -150,10 +146,6 @@ pos = (132,356);
 {
 name = HamzaBelow;
 pos = (355,-361);
-},
-{
-name = RingBelow;
-pos = (355,-263);
 },
 {
 name = Tail;

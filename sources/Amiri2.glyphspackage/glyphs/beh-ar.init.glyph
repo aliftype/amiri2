@@ -20,6 +20,10 @@ name = DotBelow;
 pos = (83,-171);
 },
 {
+name = DotBelow.ring;
+pos = (107,-210);
+},
+{
 name = DotBelowAlt;
 pos = (83,-366);
 },
@@ -119,6 +123,10 @@ pos = (85,439);
 {
 name = DotBelow;
 pos = (83,-171);
+},
+{
+name = DotBelow.ring;
+pos = (107,-210);
 },
 {
 name = DotBelowAlt;
