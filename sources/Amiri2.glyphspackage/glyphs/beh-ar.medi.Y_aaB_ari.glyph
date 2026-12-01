@@ -20,6 +20,10 @@ name = DotBelow;
 pos = (24,-381);
 },
 {
+name = DotBelow.ring;
+pos = (34,-420);
+},
+{
 name = HamzaAbove;
 pos = (39,361);
 },
@@ -113,6 +117,10 @@ pos = (39,425);
 {
 name = DotBelow;
 pos = (24,-381);
+},
+{
+name = DotBelow.ring;
+pos = (34,-420);
 },
 {
 name = HamzaAbove;

@@ -550,7 +550,7 @@ feature ccmp {
 	sub alefMaksura-ar by yeh-ar.isol;
 	sub yeh-ar by yeh-ar.isol twodotshorizontalbelow-ar;
 	sub yehHamzaabove-ar by yeh-ar.isol hamzaabove-ar;
-	sub yehKashmiri-ar by yeh-ar.isol ring-ar.below;
+	sub yehKashmiri-ar by yeh-ar.isol ring-ar;
 	sub yehVabove-ar by yehFarsi-ar vabove-ar;
 	sub yehFarsiVinverted-ar by yehFarsi-ar vinvertedabove-ar;
 	sub yehFarsiTwodotsabove-ar by yehFarsi-ar twodotshorizontalabove-ar;
@@ -1963,7 +1963,7 @@ feature mark {
     pos beh-ar.init.BaaNonIsol [vbelow-ar] <0 0 10 0>;
     pos beh-ar.init.BaaNonIsol [dotbelow-ar twodotsverticalbelow-ar vinvertedbelow-ar] <0 0 19 0>;
     pos beh-ar.init.BaaNonIsol [fourbelow-ar] <0 0 20 0>;
-    pos beh-ar.init.BaaNonIsol [ring-ar.below] <0 0 48 0>;
+    pos beh-ar.init.BaaNonIsol [ring-ar] <0 0 48 0>;
     pos beh-ar.init.BaaNonIsol [dotabove-ar twodotsverticalabove-ar] <0 0 59 0>;
     pos beh-ar.init.BaaNonIsol [vabove-ar] <0 0 85 0>;
     pos beh-ar.init.BaaNonIsol [hamzaabove-ar] <0 0 104 0>;
@@ -1971,7 +1971,7 @@ feature mark {
     pos beh-ar.init.BaaNonIsol [threedotsdownabove-ar] <0 0 107 0>;
     pos beh-ar.init.BaaNonIsol [fourdotsabove-ar twodotshorizontalabove-ar] <0 0 109 0>;
     pos beh-ar.init.BaaNonIsol [tahabove-ar.alt] <0 0 130 0>;
-    pos beh-ar.init.BaaRaaIsol [ring-ar.below] <0 0 30 0>;
+    pos beh-ar.init.BaaRaaIsol [ring-ar] <0 0 30 0>;
     pos beh-ar.init.BaaRaaIsol [dotabove-ar twodotsverticalabove-ar] <0 0 69 0>;
     pos beh-ar.init.BaaRaaIsol [vabove-ar] <0 0 95 0>;
     pos beh-ar.init.BaaRaaIsol [hamzaabove-ar] <0 0 114 0>;
@@ -1982,7 +1982,7 @@ feature mark {
     pos beh-ar.init.high [dotabove-ar twodotsverticalabove-ar] <0 0 25 0>;
     pos beh-ar.init.high [vabove-ar] <0 0 76 0>;
     pos beh-ar.init.high [dotbelow-ar] <0 0 86 0>;
-    pos beh-ar.init.high [ring-ar.below] <0 0 90 0>;
+    pos beh-ar.init.high [ring-ar] <0 0 90 0>;
     pos beh-ar.init.high [vinvertedbelow-ar] <0 0 93 0>;
     pos beh-ar.init.high [hamzaabove-ar] <0 0 94 0>;
     pos beh-ar.init.high [tahabove-ar.alt] <0 0 96 0>;

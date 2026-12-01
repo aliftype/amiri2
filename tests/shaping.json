@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "f236b5aac8138afae168e0477345faa11e41213d"
+    "Amiri2.ttf": "3c4a8ccc32bb95921d9b27df535e0e22833a157d"
   },
   "tests": [
     {
@@ -6301,12 +6301,12 @@
     {
       "only": "Amiri2.ttf",
       "input": "ؠ ؠ‍ ‍ؠ‍ ‍ؠ",
-      "expectation": "ring-ar.below=10@366,-389+0|yeh-ar.fina=10+585|space=8+0|space=8+292|space=6+0|ring-ar.below=6@122,59+0|beh-ar.medi=6+244|space=4+0|space=4+292|space=2+0|ring-ar.below=2@107,73+0|beh-ar.init=2+190|space=1+292|ring-ar.below=0@355,-249+0|yeh-ar.isol=0+764"
+      "expectation": "ring-ar=10@366,-389+0|yeh-ar.fina=10+585|space=8+0|space=8+292|space=6+0|ring-ar=6@127,-73+0|beh-ar.medi=6+244|space=4+0|space=4+292|space=2+0|ring-ar=2@107,-112+0|beh-ar.init=2+190|space=1+292|ring-ar=0@355,-248+0|yeh-ar.isol=0+764"
     },
     {
       "only": "Amiri2.ttf",
       "input": "ؠ ؠ‍ ‍ؠ‍ ‍ؠ",
-      "expectation": "ring-ar.below=10@366,-389+0|yeh-ar.fina=10+585|space=8+0|space=8+292|space=6+0|ring-ar.below=6@122,59+0|beh-ar.medi=6+244|space=4+0|space=4+292|space=2+0|ring-ar.below=2@107,73+0|beh-ar.init=2+190|space=1+292|ring-ar.below=0@355,-249+0|yeh-ar.isol=0+764",
+      "expectation": "ring-ar=10@366,-389+0|yeh-ar.fina=10+585|space=8+0|space=8+292|space=6+0|ring-ar=6@127,-73+0|beh-ar.medi=6+244|space=4+0|space=4+292|space=2+0|ring-ar=2@107,-112+0|beh-ar.init=2+190|space=1+292|ring-ar=0@355,-248+0|yeh-ar.isol=0+764",
       "variations": {
         "wght": 500.0
       }
@@ -6314,7 +6314,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ؠ ؠ‍ ‍ؠ‍ ‍ؠ",
-      "expectation": "ring-ar.below=10@366,-389+0|yeh-ar.fina=10+585|space=8+0|space=8+292|space=6+0|ring-ar.below=6@122,59+0|beh-ar.medi=6+244|space=4+0|space=4+292|space=2+0|ring-ar.below=2@107,73+0|beh-ar.init=2+190|space=1+292|ring-ar.below=0@355,-249+0|yeh-ar.isol=0+764",
+      "expectation": "ring-ar=10@366,-389+0|yeh-ar.fina=10+585|space=8+0|space=8+292|space=6+0|ring-ar=6@127,-73+0|beh-ar.medi=6+244|space=4+0|space=4+292|space=2+0|ring-ar=2@107,-112+0|beh-ar.init=2+190|space=1+292|ring-ar=0@355,-248+0|yeh-ar.isol=0+764",
       "variations": {
         "wght": 600.0
       }
@@ -6322,7 +6322,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ؠ ؠ‍ ‍ؠ‍ ‍ؠ",
-      "expectation": "ring-ar.below=10@366,-389+0|yeh-ar.fina=10+585|space=8+0|space=8+292|space=6+0|ring-ar.below=6@122,59+0|beh-ar.medi=6+244|space=4+0|space=4+292|space=2+0|ring-ar.below=2@107,73+0|beh-ar.init=2+190|space=1+292|ring-ar.below=0@355,-249+0|yeh-ar.isol=0+764",
+      "expectation": "ring-ar=10@366,-389+0|yeh-ar.fina=10+585|space=8+0|space=8+292|space=6+0|ring-ar=6@127,-73+0|beh-ar.medi=6+244|space=4+0|space=4+292|space=2+0|ring-ar=2@107,-112+0|beh-ar.init=2+190|space=1+292|ring-ar=0@355,-248+0|yeh-ar.isol=0+764",
       "variations": {
         "wght": 700.0
       }
@@ -8563,12 +8563,12 @@
     {
       "only": "Amiri2.ttf",
       "input": "بؠ",
-      "expectation": "ring-ar.below=1@355,-263+0|yeh-ar.fina.KafYaaIsol=1+476|dotbelow-ar=0@167,-356+0|beh-ar.init.BaaYaaIsol=0+258"
+      "expectation": "ring-ar=1@355,-263+0|yeh-ar.fina.KafYaaIsol=1+476|dotbelow-ar=0@167,-356+0|beh-ar.init.BaaYaaIsol=0+258"
     },
     {
       "only": "Amiri2.ttf",
       "input": "بؠ",
-      "expectation": "ring-ar.below=1@355,-263+0|yeh-ar.fina.KafYaaIsol=1+476|dotbelow-ar=0@167,-356+0|beh-ar.init.BaaYaaIsol=0+258",
+      "expectation": "ring-ar=1@355,-263+0|yeh-ar.fina.KafYaaIsol=1+476|dotbelow-ar=0@167,-356+0|beh-ar.init.BaaYaaIsol=0+258",
       "variations": {
         "wght": 500.0
       }
@@ -8576,7 +8576,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "بؠ",
-      "expectation": "ring-ar.below=1@355,-263+0|yeh-ar.fina.KafYaaIsol=1+476|dotbelow-ar=0@167,-356+0|beh-ar.init.BaaYaaIsol=0+258",
+      "expectation": "ring-ar=1@355,-263+0|yeh-ar.fina.KafYaaIsol=1+476|dotbelow-ar=0@167,-356+0|beh-ar.init.BaaYaaIsol=0+258",
       "variations": {
         "wght": 600.0
       }
@@ -8584,7 +8584,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "بؠ",
-      "expectation": "ring-ar.below=1@355,-263+0|yeh-ar.fina.KafYaaIsol=1+476|dotbelow-ar=0@167,-356+0|beh-ar.init.BaaYaaIsol=0+258",
+      "expectation": "ring-ar=1@355,-263+0|yeh-ar.fina.KafYaaIsol=1+476|dotbelow-ar=0@167,-356+0|beh-ar.init.BaaYaaIsol=0+258",
       "variations": {
         "wght": 700.0
       }
@@ -8592,12 +8592,12 @@
     {
       "only": "Amiri2.ttf",
       "input": "سؠ",
-      "expectation": "ring-ar.below=1@368,-386+0|yeh-ar.fina.PostTooth=1+730|seen-ar.init.PreYaa=0+344"
+      "expectation": "ring-ar=1@368,-386+0|yeh-ar.fina.PostTooth=1+730|seen-ar.init.PreYaa=0+344"
     },
     {
       "only": "Amiri2.ttf",
       "input": "سؠ",
-      "expectation": "ring-ar.below=1@368,-386+0|yeh-ar.fina.PostTooth=1+730|seen-ar.init.PreYaa=0+344",
+      "expectation": "ring-ar=1@368,-386+0|yeh-ar.fina.PostTooth=1+730|seen-ar.init.PreYaa=0+344",
       "variations": {
         "wght": 500.0
       }
@@ -8605,7 +8605,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "سؠ",
-      "expectation": "ring-ar.below=1@368,-386+0|yeh-ar.fina.PostTooth=1+730|seen-ar.init.PreYaa=0+344",
+      "expectation": "ring-ar=1@368,-386+0|yeh-ar.fina.PostTooth=1+730|seen-ar.init.PreYaa=0+344",
       "variations": {
         "wght": 600.0
       }
@@ -8613,7 +8613,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "سؠ",
-      "expectation": "ring-ar.below=1@368,-386+0|yeh-ar.fina.PostTooth=1+730|seen-ar.init.PreYaa=0+344",
+      "expectation": "ring-ar=1@368,-386+0|yeh-ar.fina.PostTooth=1+730|seen-ar.init.PreYaa=0+344",
       "variations": {
         "wght": 700.0
       }
