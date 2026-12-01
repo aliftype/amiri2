@@ -41,11 +41,11 @@ pos = (298,-327);
 },
 {
 name = TwoDotsAbove;
-pos = (254,464);
+pos = (244,464);
 },
 {
 name = TwoDotsBelow;
-pos = (249,-99);
+pos = (244,-99);
 },
 {
 name = VAbove;
@@ -151,11 +151,11 @@ pos = (298,-327);
 },
 {
 name = TwoDotsAbove;
-pos = (254,464);
+pos = (244,464);
 },
 {
 name = TwoDotsBelow;
-pos = (249,-99);
+pos = (244,-99);
 },
 {
 name = VAbove;
