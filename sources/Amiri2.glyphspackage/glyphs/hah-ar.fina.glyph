@@ -45,7 +45,15 @@ pos = (288,439);
 },
 {
 name = TwoDotsBelow;
-pos = (336,-156);
+pos = (337,-132);
+},
+{
+name = TwoDotsBelow.threedotsup;
+pos = (337,-108);
+},
+{
+name = TwoDotsBelow.twodots;
+pos = (337,-157);
 },
 {
 name = VAbove;
@@ -197,7 +205,15 @@ pos = (288,439);
 },
 {
 name = TwoDotsBelow;
-pos = (336,-156);
+pos = (337,-132);
+},
+{
+name = TwoDotsBelow.threedotsup;
+pos = (337,-108);
+},
+{
+name = TwoDotsBelow.twodots;
+pos = (337,-157);
 },
 {
 name = VAbove;

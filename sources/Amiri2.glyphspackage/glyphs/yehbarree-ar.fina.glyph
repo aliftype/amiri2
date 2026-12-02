@@ -5,7 +5,11 @@ layers = (
 anchors = (
 {
 name = DigitAbove;
-pos = (460,622);
+pos = (471,623);
+},
+{
+name = DigitAbove.three;
+pos = (450,620);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -62,7 +66,11 @@ width = 571;
 anchors = (
 {
 name = DigitAbove;
-pos = (460,622);
+pos = (471,623);
+},
+{
+name = DigitAbove.three;
+pos = (450,620);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

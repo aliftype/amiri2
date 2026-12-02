@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*TwoDotsBelow";
+pos = (241,-152);
+userData = {
+GPOS_Context = "* & dotabove-ar";
+};
+},
+{
 name = DigitBelow;
 pos = (259,-72);
 },
@@ -14,6 +21,10 @@ pos = (160,542);
 {
 name = DotBelow;
 pos = (319,-176);
+},
+{
+name = DotBelow.twodotsvertical;
+pos = (305,-141);
 },
 {
 name = HamzaAbove;
@@ -46,6 +57,18 @@ pos = (111,542);
 {
 name = TwoDotsBelow;
 pos = (231,-142);
+},
+{
+name = TwoDotsBelow.fourdots;
+pos = (271,-147);
+},
+{
+name = TwoDotsBelow.threedotsup;
+pos = (261,-132);
+},
+{
+name = TwoDotsBelow.twodots;
+pos = (256,-167);
 },
 {
 name = VAbove;
@@ -130,6 +153,13 @@ width = 104;
 {
 anchors = (
 {
+name = "*TwoDotsBelow";
+pos = (241,-152);
+userData = {
+GPOS_Context = "* & dotabove-ar";
+};
+},
+{
 name = DigitBelow;
 pos = (259,-72);
 },
@@ -140,6 +170,10 @@ pos = (160,542);
 {
 name = DotBelow;
 pos = (319,-176);
+},
+{
+name = DotBelow.twodotsvertical;
+pos = (305,-141);
 },
 {
 name = HamzaAbove;
@@ -172,6 +206,18 @@ pos = (111,542);
 {
 name = TwoDotsBelow;
 pos = (231,-142);
+},
+{
+name = TwoDotsBelow.fourdots;
+pos = (271,-147);
+},
+{
+name = TwoDotsBelow.threedotsup;
+pos = (261,-132);
+},
+{
+name = TwoDotsBelow.twodots;
+pos = (256,-167);
 },
 {
 name = VAbove;

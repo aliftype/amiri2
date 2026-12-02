@@ -15,7 +15,7 @@ pos = (342,371);
 ref = "dotabove-ar";
 },
 {
-pos = (392,-346);
+pos = (393,-269);
 ref = "threedotsdownbelow-ar";
 }
 );
@@ -33,7 +33,7 @@ pos = (342,371);
 ref = "dotabove-ar";
 },
 {
-pos = (392,-346);
+pos = (393,-269);
 ref = "threedotsdownbelow-ar";
 }
 );

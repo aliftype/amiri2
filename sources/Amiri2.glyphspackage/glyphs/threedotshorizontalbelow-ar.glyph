@@ -10,6 +10,10 @@ pos = (20,-93);
 {
 name = _TwoDotsBelow;
 pos = (0,93);
+},
+{
+name = _TwoDotsBelow.threedotshorizontal;
+pos = (0,93);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -30,6 +34,10 @@ pos = (20,-93);
 },
 {
 name = _TwoDotsBelow;
+pos = (0,93);
+},
+{
+name = _TwoDotsBelow.threedotshorizontal;
 pos = (0,93);
 }
 );

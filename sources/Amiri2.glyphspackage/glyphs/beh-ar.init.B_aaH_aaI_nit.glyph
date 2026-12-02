@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*RingBelow";
+pos = (366,376);
+userData = {
+GPOS_Context = "* twodotshorizontalabove-ar &";
+};
+},
+{
 name = DigitAbove;
 pos = (347,684);
 },
@@ -18,6 +25,10 @@ pos = (347,683);
 {
 name = DotBelow;
 pos = (459,-196);
+},
+{
+name = DotBelow.v;
+pos = (479,-195);
 },
 {
 name = DotBelowAlt;
@@ -116,6 +127,13 @@ width = 587;
 {
 anchors = (
 {
+name = "*RingBelow";
+pos = (366,376);
+userData = {
+GPOS_Context = "* twodotshorizontalabove-ar &";
+};
+},
+{
 name = DigitAbove;
 pos = (347,684);
 },
@@ -130,6 +148,10 @@ pos = (347,683);
 {
 name = DotBelow;
 pos = (459,-196);
+},
+{
+name = DotBelow.v;
+pos = (479,-195);
 },
 {
 name = DotBelowAlt;

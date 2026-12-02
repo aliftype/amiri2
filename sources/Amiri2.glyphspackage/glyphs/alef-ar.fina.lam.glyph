@@ -5,7 +5,7 @@ layers = (
 anchors = (
 {
 name = DigitAbove;
-pos = (39,562);
+pos = (15,562);
 },
 {
 name = HamzaAbove;
@@ -75,7 +75,7 @@ width = 446;
 anchors = (
 {
 name = DigitAbove;
-pos = (39,562);
+pos = (15,562);
 },
 {
 name = HamzaAbove;

@@ -4,20 +4,39 @@ layers = (
 {
 anchors = (
 {
+name = "*TwoDotsBelow";
+pos = (164,-171);
+userData = {
+GPOS_Context = "* twodotshorizontalabove-ar &";
+};
+},
+{
 name = DigitAbove;
 pos = (115,500);
 },
 {
 name = DigitBelow;
-pos = (203,-171);
+pos = (129,-171);
 },
 {
 name = DotAbove;
 pos = (115,500);
 },
 {
+name = DotAbove.twodotsvertical;
+pos = (120,402);
+},
+{
 name = DotBelow;
 pos = (129,-171);
+},
+{
+name = DotBelow.v;
+pos = (203,-171);
+},
+{
+name = DotBelow.vinverted;
+pos = (154,-171);
 },
 {
 name = DotBelowAlt;
@@ -52,8 +71,32 @@ name = TwoDotsAbove;
 pos = (83,500);
 },
 {
+name = TwoDotsAbove.fourdots;
+pos = (83,378);
+},
+{
+name = TwoDotsAbove.threedots;
+pos = (83,378);
+},
+{
+name = TwoDotsAbove.threedotsdown;
+pos = (83,402);
+},
+{
 name = TwoDotsBelow;
 pos = (100,-171);
+},
+{
+name = TwoDotsBelow.threedots;
+pos = (93,-171);
+},
+{
+name = TwoDotsBelow.threedotshorizontal;
+pos = (164,-171);
+},
+{
+name = TwoDotsBelow.threedotsup;
+pos = (105,-171);
 },
 {
 name = TwoDotsBelowAlt;
@@ -61,7 +104,7 @@ pos = (108,-366);
 },
 {
 name = VAbove;
-pos = (115,500);
+pos = (116,403);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -108,20 +151,39 @@ width = 285;
 {
 anchors = (
 {
+name = "*TwoDotsBelow";
+pos = (164,-171);
+userData = {
+GPOS_Context = "* twodotshorizontalabove-ar &";
+};
+},
+{
 name = DigitAbove;
 pos = (115,500);
 },
 {
 name = DigitBelow;
-pos = (203,-171);
+pos = (129,-171);
 },
 {
 name = DotAbove;
 pos = (115,500);
 },
 {
+name = DotAbove.twodotsvertical;
+pos = (120,402);
+},
+{
 name = DotBelow;
 pos = (129,-171);
+},
+{
+name = DotBelow.v;
+pos = (203,-171);
+},
+{
+name = DotBelow.vinverted;
+pos = (154,-171);
 },
 {
 name = DotBelowAlt;
@@ -156,8 +218,32 @@ name = TwoDotsAbove;
 pos = (83,500);
 },
 {
+name = TwoDotsAbove.fourdots;
+pos = (83,378);
+},
+{
+name = TwoDotsAbove.threedots;
+pos = (83,378);
+},
+{
+name = TwoDotsAbove.threedotsdown;
+pos = (83,402);
+},
+{
 name = TwoDotsBelow;
 pos = (100,-171);
+},
+{
+name = TwoDotsBelow.threedots;
+pos = (93,-171);
+},
+{
+name = TwoDotsBelow.threedotshorizontal;
+pos = (164,-171);
+},
+{
+name = TwoDotsBelow.threedotsup;
+pos = (105,-171);
 },
 {
 name = TwoDotsBelowAlt;
@@ -165,7 +251,7 @@ pos = (108,-366);
 },
 {
 name = VAbove;
-pos = (115,500);
+pos = (115,402);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

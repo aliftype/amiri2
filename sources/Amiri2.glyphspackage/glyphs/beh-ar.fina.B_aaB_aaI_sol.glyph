@@ -48,6 +48,10 @@ name = TwoDotsBelow;
 pos = (361,-156);
 },
 {
+name = TwoDotsBelow.threedotshorizontal;
+pos = (385,-156);
+},
+{
 name = VAbove;
 pos = (423,425);
 }
@@ -165,6 +169,10 @@ pos = (369,425);
 {
 name = TwoDotsBelow;
 pos = (361,-156);
+},
+{
+name = TwoDotsBelow.threedotshorizontal;
+pos = (385,-156);
 },
 {
 name = VAbove;
