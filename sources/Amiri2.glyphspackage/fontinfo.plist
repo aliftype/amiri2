@@ -338,7 +338,7 @@ feature ccmp {
 	sub behThreedotsupabove-ar by beh-ar.isol threedotsupabove-ar dotbelow-ar;
 	sub behThreedotsupbelow-ar by beh-ar.isol threedotsupbelow-ar;
 	sub tehThreedotsupbelow-ar by beh-ar.isol twodotshorizontalabove-ar threedotsupbelow-ar;
-	sub behTwodotsbelowDotabove-ar by beh-ar.isol dotabove-ar twodotshorizontalbelow-ar;
+	sub behTwodotsbelowDotabove-ar by beh-ar.isol twodotshorizontalbelow-ar dotabove-ar;
 	sub behVinvertedbelow-ar by beh-ar.isol vinvertedbelow-ar;
 	sub behVabove-ar by beh-ar.isol vabove-ar;
 	sub behVbelow-ar by beh-ar.isol vbelow-ar;
@@ -363,7 +363,7 @@ feature ccmp {
 	sub dyeh-ar by hah-ar.isol twodotsverticalbelow-ar;
 	sub hahThreedotsupbelow-ar by hah-ar.isol threedotsupbelow-ar;
 	sub hahTahbelow-ar by hah-ar.isol tahbelow-ar;
-	sub hahTahTwodotshorizontalabove-ar by hah-ar.isol twodotshorizontalbelow-ar tahabove-ar.alt;
+	sub hahTahTwodotshorizontalabove-ar by hah-ar.isol tahbelow-ar twodotshorizontalbelow-ar;
 	sub hahFourbelow-ar by hah-ar.isol fourbelow-ar;
 	sub jeemTwodotsabove-ar by hah-ar.isol dotbelow-ar twodotshorizontalabove-ar;
 	sub jeemThreedotsabove-ar by hah-ar.isol dotbelow-ar threedotsupabove-ar;
@@ -539,7 +539,7 @@ feature ccmp {
 	sub kirghizoe-ar by waw-ar.isol stroke-ar;
 	sub oe-ar by waw-ar.isol vabove-ar;
 	sub u-ar by waw-ar.isol commaabove-ar;
-	sub yu-ar by waw-ar.isol alefabove-ar;
+	sub yu-ar by waw-ar.isol alefabove-ar.alt;
 	sub kirghizyu-ar by waw-ar.isol vinvertedabove-ar;
 	sub ve-ar by waw-ar.isol threedotsupabove-ar;
 	sub wawTwoabove-ar by waw-ar.isol twoabove-ar;
@@ -1024,8 +1024,8 @@ feature rlig {
 
 # replace tashkil following hamza by smaller alternates
 feature rlig {
-    sub [hamzaabove-ar] [fatha-ar fatha-ar.small damma-ar sukun-ar]' by [fatha-ar.small2 fatha-ar.small2 damma-ar.small sukun-ar.small2];
-    sub [hamzabelow-ar dotvowelbelow-ar] [kasra-ar]' by [kasra-ar.small2];
+    sub [alef-ar.isol alef-ar.fina alef-ar.fina.kaf alef-ar.fina.meem alef-ar.fina.KafMemAlf alef-ar.fina.lam alef-ar.fina.lam.2] [hamzaabove-ar wavyhamzaabove-ar] [fatha-ar fatha-ar.small damma-ar sukun-ar]' by [fatha-ar.small2 fatha-ar.small2 damma-ar.small sukun-ar.small2];
+    sub [hamzabelow-ar wavyhamzabelow-ar dotvowelbelow-ar] [kasra-ar]' by [kasra-ar.small2];
 } rlig;
 
 lookup BaaInitWide {
@@ -2023,6 +2023,7 @@ feature mark {
     pos beh-ar.init.BaaNonIsol' <0 0 47 0> dotabove-ar tahabove-ar.alt;
     pos beh-ar.init.BaaNonIsol' <0 0 -21 0> dotabove-ar twodotshorizontalbelow-ar;
     pos beh-ar.init.BaaNonIsol' <0 0 2 0> dotabove-ar vabove-ar;
+    pos beh-ar.init.BaaNonIsol' <0 0 59 0> twodotshorizontalbelow-ar dotabove-ar;
     pos beh-ar.init.BaaNonIsol' <0 0 124 0> twodotshorizontalbelow-ar threeabove-ar;
     pos beh-ar.init.BaaNonIsol' <0 0 114 0> twodotshorizontalbelow-ar twoabove-ar;
     pos beh-ar.init.BaaNonIsol' <0 0 114 0> twodotshorizontalbelow-ar vabove-ar;
@@ -2031,6 +2032,7 @@ feature mark {
     pos beh-ar.init.BaaRaaIsol' <0 0 46 0> dotabove-ar tahabove-ar.alt;
     pos beh-ar.init.BaaRaaIsol' <0 0 -11 0> dotabove-ar twodotshorizontalbelow-ar;
     pos beh-ar.init.BaaRaaIsol' <0 0 2 0> dotabove-ar vabove-ar;
+    pos beh-ar.init.BaaRaaIsol' <0 0 58 0> twodotshorizontalbelow-ar dotabove-ar;
     pos beh-ar.init.BaaRaaIsol' <0 0 114 0> twodotshorizontalbelow-ar threeabove-ar;
     pos beh-ar.init.BaaRaaIsol' <0 0 114 0> twodotshorizontalbelow-ar twoabove-ar;
     pos beh-ar.init.BaaRaaIsol' <0 0 114 0> twodotshorizontalbelow-ar vabove-ar;

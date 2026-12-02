@@ -33,7 +33,7 @@ pos = (174,300);
 },
 {
 name = TashkilAbove;
-pos = (99,801);
+pos = (98,801);
 },
 {
 name = TashkilBelow;
@@ -145,7 +145,7 @@ pos = (174,300);
 },
 {
 name = TashkilAbove;
-pos = (96,801);
+pos = (98,801);
 },
 {
 name = TashkilBelow;

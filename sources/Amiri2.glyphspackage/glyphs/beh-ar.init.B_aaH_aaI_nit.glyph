@@ -11,6 +11,13 @@ GPOS_Context = "* twodotshorizontalabove-ar &";
 };
 },
 {
+name = "*TashkilAbove";
+pos = (322,938);
+userData = {
+GPOS_Context = "* hamzaabove-ar &";
+};
+},
+{
 name = DigitAbove;
 pos = (347,684);
 },
@@ -131,6 +138,13 @@ name = "*RingBelow";
 pos = (366,376);
 userData = {
 GPOS_Context = "* twodotshorizontalabove-ar &";
+};
+},
+{
+name = "*TashkilAbove";
+pos = (322,938);
+userData = {
+GPOS_Context = "* hamzaabove-ar &";
 };
 },
 {

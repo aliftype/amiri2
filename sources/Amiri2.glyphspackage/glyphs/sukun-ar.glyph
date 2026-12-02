@@ -5,19 +5,19 @@ layers = (
 anchors = (
 {
 name = _MarkAbove;
-pos = (180,800);
+pos = (180,801);
 },
 {
 name = _TashkilAbove;
-pos = (180,800);
+pos = (182,801);
 },
 {
 name = _TashkilAboveDot;
-pos = (180,800);
+pos = (182,801);
 },
 {
 name = _TashkilTashkilAbove;
-pos = (180,800);
+pos = (181,802);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";

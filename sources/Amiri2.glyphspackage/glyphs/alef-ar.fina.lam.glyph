@@ -4,12 +4,30 @@ layers = (
 {
 anchors = (
 {
+name = "*TashkilAbove.hamza";
+pos = (84,986);
+userData = {
+GPOS_Context = "* hamzaabove-ar &";
+};
+},
+{
+name = "*TashkilAbove.wavy";
+pos = (112,986);
+userData = {
+GPOS_Context = "* wavyhamzaabove-ar &";
+};
+},
+{
 name = DigitAbove;
 pos = (15,562);
 },
 {
 name = HamzaAbove;
 pos = (109,733);
+},
+{
+name = HamzaAbove.wavy;
+pos = (136,733);
 },
 {
 name = TashkilAbove;
@@ -74,12 +92,30 @@ width = 446;
 {
 anchors = (
 {
+name = "*TashkilAbove.hamza";
+pos = (84,986);
+userData = {
+GPOS_Context = "* hamzaabove-ar &";
+};
+},
+{
+name = "*TashkilAbove.wavy";
+pos = (112,986);
+userData = {
+GPOS_Context = "* wavyhamzaabove-ar &";
+};
+},
+{
 name = DigitAbove;
 pos = (15,562);
 },
 {
 name = HamzaAbove;
 pos = (109,733);
+},
+{
+name = HamzaAbove.wavy;
+pos = (136,733);
 },
 {
 name = TashkilAbove;

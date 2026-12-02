@@ -41,6 +41,10 @@ pos = (298,-327);
 },
 {
 name = TwoDotsAbove;
+pos = (249,464);
+},
+{
+name = TwoDotsAbove.threedots;
 pos = (244,464);
 },
 {
@@ -151,6 +155,10 @@ pos = (298,-327);
 },
 {
 name = TwoDotsAbove;
+pos = (249,464);
+},
+{
+name = TwoDotsAbove.threedots;
 pos = (244,464);
 },
 {

@@ -4,6 +4,27 @@ layers = (
 {
 anchors = (
 {
+name = "*AlefAbove";
+pos = (73,479);
+userData = {
+GPOS_Context = "* &";
+};
+},
+{
+name = "*TashkilAbove";
+pos = (112,742);
+userData = {
+GPOS_Context = "* hamzaabove-ar &";
+};
+},
+{
+name = "*TwoDotsBelow";
+pos = (73,-137);
+userData = {
+GPOS_Context = "* & [vinvertedabove-ar twodotshorizontalabove-ar threedotsupabove-ar]";
+};
+},
+{
 name = DigitAbove;
 pos = (137,488);
 },
@@ -130,6 +151,27 @@ width = 258;
 },
 {
 anchors = (
+{
+name = "*AlefAbove";
+pos = (73,479);
+userData = {
+GPOS_Context = "* &";
+};
+},
+{
+name = "*TashkilAbove";
+pos = (112,742);
+userData = {
+GPOS_Context = "* hamzaabove-ar &";
+};
+},
+{
+name = "*TwoDotsBelow";
+pos = (73,-137);
+userData = {
+GPOS_Context = "* & [vinvertedabove-ar twodotshorizontalabove-ar threedotsupabove-ar]";
+};
+},
 {
 name = DigitAbove;
 pos = (137,488);
