@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*TwoDotsAbove";
+pos = (488,708);
+userData = {
+GPOS_Context = "* gafsarkashabove-ar &";
+};
+},
+{
 name = Dash;
 pos = (829,771);
 },
@@ -32,8 +39,20 @@ name = TwoDotsAbove;
 pos = (595,708);
 },
 {
+name = TwoDotsAbove.threedots;
+pos = (490,708);
+},
+{
 name = TwoDotsBelow;
-pos = (860,-98);
+pos = (401,-157);
+},
+{
+name = TwoDotsBelow.threedotsup;
+pos = (426,-139);
+},
+{
+name = TwoDotsBelow.twodots;
+pos = (407,-154);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -125,6 +144,13 @@ width = 1132;
 {
 anchors = (
 {
+name = "*TwoDotsAbove";
+pos = (488,708);
+userData = {
+GPOS_Context = "* gafsarkashabove-ar &";
+};
+},
+{
 name = Dash;
 pos = (829,771);
 },
@@ -153,8 +179,20 @@ name = TwoDotsAbove;
 pos = (595,708);
 },
 {
+name = TwoDotsAbove.threedots;
+pos = (490,708);
+},
+{
 name = TwoDotsBelow;
-pos = (860,-98);
+pos = (401,-157);
+},
+{
+name = TwoDotsBelow.threedotsup;
+pos = (426,-139);
+},
+{
+name = TwoDotsBelow.twodots;
+pos = (407,-154);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

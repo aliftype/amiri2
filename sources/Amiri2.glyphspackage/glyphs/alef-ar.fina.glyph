@@ -8,8 +8,16 @@ name = DigitAbove;
 pos = (-12,630);
 },
 {
+name = DigitAbove.three;
+pos = (-12,679);
+},
+{
 name = HamzaAbove;
 pos = (92,796);
+},
+{
+name = HamzaAbove.wavy;
+pos = (62,796);
 },
 {
 name = SeenAbove;
@@ -83,8 +91,16 @@ name = DigitAbove;
 pos = (-12,630);
 },
 {
+name = DigitAbove.three;
+pos = (-12,679);
+},
+{
 name = HamzaAbove;
 pos = (92,796);
+},
+{
+name = HamzaAbove.wavy;
+pos = (62,796);
 },
 {
 name = SeenAbove;

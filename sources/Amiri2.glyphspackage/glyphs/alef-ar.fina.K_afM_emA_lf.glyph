@@ -5,11 +5,19 @@ layers = (
 anchors = (
 {
 name = DigitAbove;
-pos = (-15,653);
+pos = (-5,653);
+},
+{
+name = DigitAbove.three;
+pos = (-5,702);
 },
 {
 name = HamzaAbove;
 pos = (59,796);
+},
+{
+name = HamzaAbove.wasla;
+pos = (85,796);
 },
 {
 name = TashkilAbove;
@@ -74,11 +82,19 @@ width = 172;
 anchors = (
 {
 name = DigitAbove;
-pos = (-15,653);
+pos = (-5,653);
+},
+{
+name = DigitAbove.three;
+pos = (-5,702);
 },
 {
 name = HamzaAbove;
 pos = (59,796);
+},
+{
+name = HamzaAbove.wasla;
+pos = (85,796);
 },
 {
 name = TashkilAbove;

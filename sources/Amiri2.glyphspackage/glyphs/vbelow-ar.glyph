@@ -12,7 +12,7 @@ name = _DotBelow;
 pos = (20,-337);
 },
 {
-name = _DotBelow.tall;
+name = _DotBelow.v;
 pos = (20,-337);
 }
 );
@@ -37,7 +37,7 @@ name = _DotBelow;
 pos = (20,-337);
 },
 {
-name = _DotBelow.tall;
+name = _DotBelow.v;
 pos = (20,-337);
 }
 );

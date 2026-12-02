@@ -20,6 +20,10 @@ name = DotBelow;
 pos = (132,-186);
 },
 {
+name = DotBelow.vinverted;
+pos = (152,-186);
+},
+{
 name = HamzaAbove;
 pos = (137,488);
 },
@@ -50,6 +54,10 @@ pos = (88,488);
 {
 name = TwoDotsBelow;
 pos = (78,-137);
+},
+{
+name = TwoDotsBelow.threedotshorizontal;
+pos = (122,-136);
 },
 {
 name = VAbove;
@@ -139,6 +147,10 @@ name = DotBelow;
 pos = (132,-186);
 },
 {
+name = DotBelow.vinverted;
+pos = (152,-186);
+},
+{
 name = HamzaAbove;
 pos = (137,488);
 },
@@ -169,6 +181,10 @@ pos = (88,488);
 {
 name = TwoDotsBelow;
 pos = (78,-137);
+},
+{
+name = TwoDotsBelow.threedotshorizontal;
+pos = (122,-136);
 },
 {
 name = VAbove;

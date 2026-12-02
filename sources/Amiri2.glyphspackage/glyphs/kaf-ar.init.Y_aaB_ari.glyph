@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*TwoDotsAbove";
+pos = (-322,906);
+userData = {
+GPOS_Context = "* gafsarkashabove-ar &";
+};
+},
+{
 name = Dash;
 pos = (30,1003);
 },
@@ -98,6 +105,13 @@ width = 791;
 },
 {
 anchors = (
+{
+name = "*TwoDotsAbove";
+pos = (-322,906);
+userData = {
+GPOS_Context = "* gafsarkashabove-ar &";
+};
+},
 {
 name = Dash;
 pos = (30,1003);

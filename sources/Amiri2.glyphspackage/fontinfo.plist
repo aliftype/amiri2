@@ -794,6 +794,16 @@ feature mark {
     pos alef-ar.fina.kaf wasla-ar <59 0 59 0>;
     pos alef-ar.fina.meem wasla-ar <54 0 54 0>;
     pos alef-ar.fina.KafMemAlf wasla-ar <54 0 56 0>;
+    pos alef-ar.isol twoabove-ar <49 0 44 0>;
+    pos alef-ar.isol threeabove-ar <49 0 45 0>;
+    pos alef-ar.fina [twoabove-ar threeabove-ar] <103 0 103 0>;
+    pos alef-ar.fina.kaf [twoabove-ar threeabove-ar] <103 0 103 0>;
+    pos alef-ar.fina.meem twoabove-ar <101 0 100 0>;
+    pos alef-ar.fina.meem threeabove-ar <101 0 101 0>;
+    pos alef-ar.fina.KafMemAlf [twoabove-ar threeabove-ar] <96 0 96 0>;
+    pos alef-ar.fina.lam twoabove-ar <47 0 48 0>;
+    pos alef-ar.fina.lam threeabove-ar <48 0 48 0>;
+    pos alef-ar.fina.lam.2 [twoabove-ar threeabove-ar] <39 0 39 0>;
 } mark;
 ";
 name = quran;

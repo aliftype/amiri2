@@ -11,7 +11,7 @@ alignment = 1;
 ref = "keheh-ar";
 },
 {
-pos = (681,628);
+pos = (542,628);
 ref = "twodotshorizontalabove-ar";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "keheh-ar";
 },
 {
-pos = (681,628);
+pos = (542,628);
 ref = "twodotshorizontalabove-ar";
 }
 );
