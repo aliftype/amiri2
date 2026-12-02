@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*TaaBelow";
+pos = (341,146);
+userData = {
+GPOS_Context = "* & twodotshorizontalbelow-ar";
+};
+},
+{
 name = "*TwoDotsBelow";
 pos = (345,-127);
 userData = {
@@ -82,6 +89,13 @@ width = 138;
 },
 {
 anchors = (
+{
+name = "*TaaBelow";
+pos = (341,146);
+userData = {
+GPOS_Context = "* & twodotshorizontalbelow-ar";
+};
+},
 {
 name = "*TwoDotsBelow";
 pos = (345,-127);

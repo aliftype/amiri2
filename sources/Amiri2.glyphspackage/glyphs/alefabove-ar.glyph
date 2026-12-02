@@ -8,6 +8,10 @@ name = TashkilTashkilAbove2;
 pos = (120,1230);
 },
 {
+name = _AlefAbove;
+pos = (193,801);
+},
+{
 name = _HamzaAbove;
 pos = (153,969);
 },
@@ -62,6 +66,10 @@ anchors = (
 {
 name = TashkilTashkilAbove2;
 pos = (120,1230);
+},
+{
+name = _AlefAbove;
+pos = (193,801);
 },
 {
 name = _HamzaAbove;

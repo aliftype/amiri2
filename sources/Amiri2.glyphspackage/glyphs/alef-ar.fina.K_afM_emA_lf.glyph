@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*TashkilAbove";
+pos = (35,1050);
+userData = {
+GPOS_Context = "* [hamzaabove-ar wavyhamzaabove-ar] &";
+};
+},
+{
 name = DigitAbove;
 pos = (-5,653);
 },
@@ -80,6 +87,13 @@ width = 172;
 },
 {
 anchors = (
+{
+name = "*TashkilAbove";
+pos = (35,1050);
+userData = {
+GPOS_Context = "* [hamzaabove-ar wavyhamzaabove-ar] &";
+};
+},
 {
 name = DigitAbove;
 pos = (-5,653);

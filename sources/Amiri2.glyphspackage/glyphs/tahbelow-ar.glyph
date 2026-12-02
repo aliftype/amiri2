@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*MarkDotBelow";
+pos = (15,10);
+userData = {
+GPOS_Context = "hah-ar.fina.AboveHaaIsol * &";
+};
+},
+{
 name = MarkDotBelow;
 pos = (15,0);
 },
@@ -27,6 +34,13 @@ width = 136;
 },
 {
 anchors = (
+{
+name = "*MarkDotBelow";
+pos = (15,10);
+userData = {
+GPOS_Context = "hah-ar.fina.AboveHaaIsol * &";
+};
+},
 {
 name = MarkDotBelow;
 pos = (15,0);

@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*AlefAbove";
+pos = (88,479);
+userData = {
+GPOS_Context = "* &";
+};
+},
+{
 name = "*DotAbove.ring";
 pos = (122,366);
 userData = {
@@ -11,10 +18,24 @@ GPOS_Context = "* & ring-ar.below";
 };
 },
 {
+name = "*DotAbove.twodots";
+pos = (122,366);
+userData = {
+GPOS_Context = "* twodotshorizontalbelow-ar &";
+};
+},
+{
 name = "*RingBelow";
 pos = (122,88);
 userData = {
 GPOS_Context = "* dotabove-ar &";
+};
+},
+{
+name = "*TashkilAbove";
+pos = (98,547);
+userData = {
+GPOS_Context = "* hamzaabove-ar &";
 };
 },
 {
@@ -110,6 +131,13 @@ width = 168;
 {
 anchors = (
 {
+name = "*AlefAbove";
+pos = (88,479);
+userData = {
+GPOS_Context = "* &";
+};
+},
+{
 name = "*DotAbove.ring";
 pos = (122,366);
 userData = {
@@ -117,10 +145,24 @@ GPOS_Context = "* & ring-ar.below";
 };
 },
 {
+name = "*DotAbove.twodots";
+pos = (122,366);
+userData = {
+GPOS_Context = "* twodotshorizontalbelow-ar &";
+};
+},
+{
 name = "*RingBelow";
 pos = (122,88);
 userData = {
 GPOS_Context = "* dotabove-ar &";
+};
+},
+{
+name = "*TashkilAbove";
+pos = (98,547);
+userData = {
+GPOS_Context = "* hamzaabove-ar &";
 };
 },
 {
