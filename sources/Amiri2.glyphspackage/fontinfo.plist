@@ -2073,8 +2073,10 @@ code = "lookup crown {
 @Raa_2 = [reh-ar.fina.MemRaaIsol];
 @side2_3 = [seen-ar.init.SenHaaInit sad-ar.init.SadHaaInit lam-ar.init.LamHaaHaaInit];
 @side2_4 = [sad-ar.init.AboveHaa seen-ar.init.AboveHaa heh-ar.init.AboveHaa hah-ar.init.AboveHaa meem-ar.init.AboveHaa kaf-ar.init.AboveHaa ain-ar.init.AboveHaa];
-@BaaDotBelow =[beh-ar.init beh-ar.init.BaaBaaHaaInit beh-ar.init.BaaBaaHeh beh-ar.init.BaaBaaIsol beh-ar.init.BaaBaaMemInit beh-ar.init.BaaBaaYaa beh-ar.init.BaaDal beh-ar.init.BaaHaaInit beh-ar.init.BaaHaaMemInit beh-ar.init.BaaHehInit beh-ar.init.BaaMemHaaInit beh-ar.init.BaaMemInit beh-ar.init.BaaMemIsol beh-ar.init.BaaNonIsol beh-ar.init.BaaRaaIsol beh-ar.init.BaaYaaIsol beh-ar.init.high beh-ar.init.seen beh-ar.init.seen.alt beh-ar.init.wide];
+@BaaDotBelow = [beh-ar.init beh-ar.init.BaaBaaHaaInit beh-ar.init.BaaBaaHeh beh-ar.init.BaaBaaIsol beh-ar.init.BaaBaaMemInit beh-ar.init.BaaBaaYaa beh-ar.init.BaaDal beh-ar.init.BaaHaaInit beh-ar.init.BaaHaaMemInit beh-ar.init.BaaHehInit beh-ar.init.BaaMemHaaInit beh-ar.init.BaaMemInit beh-ar.init.BaaMemIsol beh-ar.init.BaaNonIsol beh-ar.init.BaaRaaIsol beh-ar.init.BaaYaaIsol beh-ar.init.high beh-ar.init.seen beh-ar.init.seen.alt beh-ar.init.wide];
 @DotsBelow = [dotbelow-ar twodotshorizontalbelow-ar twodotsverticalbelow-ar threedotsdownbelow-ar threedotsupbelow-ar threedotshorizontalbelow-ar fourdotsbelow-ar fourbelow-ar vbelow-ar vinvertedbelow-ar];
+# the marks that are a part of the raa, waw and dal letters
+@RaaDalMarks = [alefabove-ar.alt commaabove-ar dotabove-ar dotabove-ar.alt dotbelow-ar fourdotsabove-ar hamzaabove-ar ring-ar.below stroke-ar tahabove-ar.alt threeabove-ar threedotsdownabove-ar threedotsdownbelow-ar threedotsupabove-ar twoabove-ar twodotshorizontalabove-ar twodotshorizontalbelow-ar twodotsverticalabove-ar twodotsverticalbelow-ar vabove-ar vbelow-ar vinvertedabove-ar vinvertedbelow-ar];
 
 # teh marbuta
 lookup kern_1 {
@@ -2142,12 +2144,30 @@ lookup kern_5 {
     pos @Alf_1 @Kaf_4 <-146 0 -146 0>;
 } kern_5;
 
+# The pairs of kern_1 and kern_5 for a first letter with one or two marks of
+# the letter, or with a hamza below. Other marks stop the kerning.
+lookup kern_10 {
+	lookupflag 0;
+    pos @Raa_1' <-293 0 -293 0> @RaaDalMarks @Kaf_1;
+    pos @Raa_1' <-293 0 -293 0> @RaaDalMarks @RaaDalMarks @Kaf_1;
+    pos @RehWaw' <-146 0 -146 0> @RaaDalMarks @Kaf_4;
+    pos @RehWaw' <-146 0 -146 0> @RaaDalMarks @RaaDalMarks @Kaf_4;
+    pos @Dal_1' <-195 0 -195 0> @RaaDalMarks @Kaf_4;
+    pos @Dal_1' <-195 0 -195 0> @RaaDalMarks @RaaDalMarks @Kaf_4;
+    pos @Alf_1' <-244 0 -244 0> hamzabelow-ar [@Kaf_1 @Kaf_5];
+    pos @Alf_1' <-98 0 -98 0> hamzabelow-ar @Kaf_2;
+    pos @Alf_1' <-122 0 -122 0> hamzabelow-ar @Kaf_3;
+    pos @Alf_1' <-146 0 -146 0> hamzabelow-ar @Kaf_4;
+} kern_10;
+
 lookup kern_6 {
 	lookupflag 0;
     # raa/waw/dal followed by isolated dagger alef followed by madda needs some
     # space to avoid fatha/madda clash
-    pos @Raa_1' <98 0 98 0> fatha-ar alefabove-ar [madda-ar maddalong-ar];
-    pos [hamza-ar.isol]' <98 0 98 0> fatha-ar alefabove-ar;
+    pos @Raa_1' <98 0 98 0> fatha-ar alefabove-ar.isol [madda-ar maddalong-ar];
+    pos @Raa_1' <98 0 98 0> @RaaDalMarks fatha-ar alefabove-ar.isol [madda-ar maddalong-ar];
+    pos @Raa_1' <98 0 98 0> @RaaDalMarks @RaaDalMarks fatha-ar alefabove-ar.isol [madda-ar maddalong-ar];
+    pos [hamza-ar.isol]' <98 0 98 0> fatha-ar alefabove-ar.isol;
 } kern_6;
 
 lookup kern_7 {
