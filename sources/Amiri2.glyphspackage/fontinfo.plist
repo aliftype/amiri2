@@ -2097,8 +2097,8 @@ lookup kern_2 {
     # Arabic semicolon
     pos @Dal_1 @Kaf_5 <-293 0 -293 0>;
     pos @Dal_1 [@Kaf_2 @Kaf_3] <-195 0 -195 0>;
-    #pos @Raa_2 [@Kaf_2 @Kaf_3 @Kaf_4] <-195 0 -195 0>;
-    #pos @Raa_2 [@Kaf_1 @Kaf_5] <-391 0 -391 0>;
+    pos @Raa_2 [@Kaf_2 @Kaf_3 @Kaf_4] <-195 0 -195 0>;
+    pos @Raa_2 [@Kaf_1 @Kaf_5] <-391 0 -391 0>;
     pos @Raa_2 @side2_3 <-98 0 -98 0>;
     pos @Raa_2 @side2_4 <-195 0 -195 0>;
 } kern_2;
