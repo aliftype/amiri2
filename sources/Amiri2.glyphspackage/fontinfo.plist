@@ -2073,6 +2073,8 @@ code = "lookup crown {
 @Raa_2 = [reh-ar.fina.MemRaaIsol];
 @side2_3 = [seen-ar.init.SenHaaInit sad-ar.init.SadHaaInit lam-ar.init.LamHaaHaaInit];
 @side2_4 = [sad-ar.init.AboveHaa seen-ar.init.AboveHaa heh-ar.init.AboveHaa hah-ar.init.AboveHaa meem-ar.init.AboveHaa kaf-ar.init.AboveHaa ain-ar.init.AboveHaa];
+@BaaDotBelow =[beh-ar.init beh-ar.init.BaaBaaHaaInit beh-ar.init.BaaBaaHeh beh-ar.init.BaaBaaIsol beh-ar.init.BaaBaaMemInit beh-ar.init.BaaBaaYaa beh-ar.init.BaaDal beh-ar.init.BaaHaaInit beh-ar.init.BaaHaaMemInit beh-ar.init.BaaHehInit beh-ar.init.BaaMemHaaInit beh-ar.init.BaaMemInit beh-ar.init.BaaMemIsol beh-ar.init.BaaNonIsol beh-ar.init.BaaRaaIsol beh-ar.init.BaaYaaIsol beh-ar.init.high beh-ar.init.seen beh-ar.init.seen.alt beh-ar.init.wide];
+@DotsBelow = [dotbelow-ar twodotshorizontalbelow-ar twodotsverticalbelow-ar threedotsdownbelow-ar threedotsupbelow-ar threedotshorizontalbelow-ar fourdotsbelow-ar fourbelow-ar vbelow-ar vinvertedbelow-ar];
 
 # teh marbuta
 lookup kern_1 {
@@ -2089,7 +2091,6 @@ lookup kern_2 {
     pos @RehWaw @Kaf_5 <-293 0 -293 0>;
     pos @RehWaw [@Kaf_2 @Kaf_3] <-146 0 -146 0>;
     pos @RehWaw @side2_3 <-49 0 -49 0>;
-    #pos @RehWaw @aYaa.init <39 0 39 0>;
     pos @RehWaw semicolon-ar <59 0 59 0>;
     # Arabic semicolon
     pos @Dal_1 @Kaf_5 <-293 0 -293 0>;
@@ -2098,7 +2099,6 @@ lookup kern_2 {
     #pos @Raa_2 [@Kaf_1 @Kaf_5] <-391 0 -391 0>;
     pos @Raa_2 @side2_3 <-98 0 -98 0>;
     pos @Raa_2 @side2_4 <-195 0 -195 0>;
-    #pos @Raa_2 @aBaaDotBelow <88 0 88 0>;
 } kern_2;
 
 # the dots of teh marbuta are very close to exclamation mark
@@ -2110,10 +2110,22 @@ lookup kern_8 {
 	;
 } kern_8;
 
+# The plain initial yaa gets 39 units in addition to the 83 units of kern_3.
+# The second rule of each pair is for a raa or waw that has a mark below.
+lookup kern_9 {
+	lookupflag UseMarkFilteringSet @DotsBelow;
+    pos @RehWaw' <39 0 39 0> beh-ar.init [twodotshorizontalbelow-ar fourbelow-ar];
+    pos @RehWaw' <39 0 39 0> @DotsBelow beh-ar.init [twodotshorizontalbelow-ar fourbelow-ar];
+    pos @Raa_2' <88 0 88 0> @BaaDotBelow @DotsBelow;
+    pos @Raa_2' <88 0 88 0> @DotsBelow @BaaDotBelow @DotsBelow;
+} kern_9;
+
 lookup kern_3 {
-    lookupflag IgnoreMarks;
+    lookupflag UseMarkFilteringSet [@DotsBelow hamzabelow-ar wavyhamzabelow-ar];
     # +ve kern so that the tail of raa/waw does not touch the dot of baa
-    #pos [@RehWaw @AlefHamzaBelow] @aBaaDotBelow <83 0 83 0>;
+    pos @RehWaw' <83 0 83 0> @BaaDotBelow @DotsBelow;
+    pos @RehWaw' <83 0 83 0> @DotsBelow @BaaDotBelow @DotsBelow;
+    pos [alef-ar.isol @Alf_2]' <83 0 83 0> [hamzabelow-ar wavyhamzabelow-ar] @BaaDotBelow @DotsBelow;
 } kern_3;
 
 lookup kern_4 {
