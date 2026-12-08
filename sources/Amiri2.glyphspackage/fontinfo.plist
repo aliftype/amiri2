@@ -524,7 +524,7 @@ feature ccmp {
 	# Heh family
 	sub heh-ar by heh-ar.isol;
 	sub tehMarbuta-ar by heh-ar.isol twodotshorizontalabove-ar;
-	sub hehHamzaabove-ar by heh-ar.isol hamzaabove-ar;
+	sub hehHamzaabove-ar by ae-ar hamzaabove-ar;
 	sub hehgoalHamzaabove-ar by hehgoal-ar hamzaabove-ar;
 	sub tehMarbutagoal-ar by hehgoal-ar twodotshorizontalabove-ar;
 	sub hehDoachashmee-ar by hehDoachashmee-ar.isol;
@@ -584,6 +584,11 @@ feature ccmp {
 	by	 crown-ar.alt2;
 } ccmp;
 
+# The final ae stays nominal for the lellah rules.
+feature isol {
+	sub ae-ar by heh-ar.isol;
+} isol;
+
 feature init {
 	sub beh-ar.isol by beh-ar.init;
 	sub hah-ar.isol by hah-ar.init;
@@ -593,9 +598,10 @@ feature init {
 	sub ain-ar.isol by ain-ar.init;
 	sub feh-ar.isol by feh-ar.init;
 	sub fehAfrican-ar by feh-ar.init dotbelow-ar;
-	sub qaf-ar.isol by feh-ar.init;
-	sub qafAfrican-ar by feh-ar.init dotabove-ar;
-	sub qafThreedotsaboveAfrican-ar by feh-ar.init dotabove_threedotsupabove-ar;
+	# The initial qaf stays nominal for the lellah rules.
+	sub qaf-ar.isol by qaf-ar;
+	sub qafAfrican-ar by qaf-ar dotabove-ar;
+	sub qafThreedotsaboveAfrican-ar by qaf-ar dotabove_threedotsupabove-ar;
 	sub kaf-ar by kaf-ar.init;
 	sub kafswash-ar.isol by kafswash-ar.init;
 	sub keheh-ar.isol by kaf-ar.init;
@@ -669,7 +675,6 @@ feature fina {
 	sub heh-ar.isol by heh-ar.fina;
 	sub hehDoachashmee-ar.isol by hehDoachashmee-ar.fina;
 	sub hehgoal-ar by hehgoal-ar.fina;
-	sub ae-ar by heh-ar.fina;
 	sub waw-ar.isol by waw-ar.fina;
 	#sub waw-ar.alt by waw-ar.fina.alt;
 	#sub wawStraight-ar by wawStraight-ar.fina;
@@ -687,7 +692,6 @@ feature rlig {
 	sub kaf-ar by kaf-ar.isol miniKeheh-ar;
 	sub noonThreedotsabove-ar by noon-ar.isol threedotsupabove-ar;
 	sub noonAfrican-ar by noon-ar.isol;
-	sub ae-ar by heh-ar.isol;
 	sub hehgoal-ar by heh-ar.isol;
 	sub yehFarsi-ar by yeh-ar.isol;
 } rlig;
@@ -768,7 +772,7 @@ feature ccmp {
 # alternate glyph for that
 feature rlig {
     lookupflag IgnoreMarks;
-    sub [heh-ar.isol heh-ar.fina] [wawSmall-ar]' by [wawSmall-ar.low];
+    sub [heh-ar.isol heh-ar.fina ae-ar] [wawSmall-ar]' by [wawSmall-ar.low];
 } rlig;
 
 # some glyphs need more room to accommodate madda mark, so we change the advance
@@ -932,30 +936,62 @@ lookup LamMediLellah {
 @Af = [alef-ar.fina];# alefWasla-ar.fina];
 @Hf = [heh-ar.fina hehgoal-ar.fina];
 @xF = [fatha-ar alefabove-ar];
+# The dot of the feh and of the African feh.
+@FehDot = [dotabove-ar dotbelow-ar];
 
 lookup LamLamInitX {
     sub lam-ar.init by lam-ar.init.LamLamInit;
     sub lam-ar.medi by lam-ar.medi.LamLamInit;
 } LamLamInitX;
 
+lookup LamHehX {
+    sub lam-ar.medi by lam-ar.medi.LamHeh;
+    sub heh-ar.fina by heh-ar.fina.LamHeh;
+    sub hehgoal-ar.fina by hehgoal-ar.fina.LamHeh;
+} LamHehX;
+
 # [بت]
-@Ignore = [ain-ar.fina ain-ar.isol alef-ar.isol alef-ar.fina beh-ar.fina beh-ar.isol dal-ar.fina dal-ar.isol feh-ar.fina feh-ar.isol hah-ar.fina hah-ar.isol heh-ar.fina heh-ar.isol kaf-ar.fina kaf-ar.isol lam-ar.fina lam-ar.isol meem-ar.fina meem-ar.isol noon-ar.fina noon-ar.isol qaf-ar.fina qaf-ar.isol reh-ar.fina reh-ar.isol sad-ar.fina sad-ar.isol seen-ar.fina seen-ar.isol tah-ar.fina tah-ar.isol waw-ar.fina waw-ar.isol yeh-ar.fina yeh-ar.isol];
+@Ignore = [ain-ar.fina ain-ar.isol alef-ar.isol alef-ar.fina beh-ar.fina beh-ar.isol dal-ar.fina dal-ar.isol feh-ar.fina feh-ar.isol hah-ar.fina hah-ar.isol heh-ar.fina heh-ar.isol hehgoal-ar.fina ae-ar kaf-ar.fina kaf-ar.isol lam-ar.fina lam-ar.isol meem-ar.fina meem-ar.isol noon-ar.fina noon-ar.isol qaf-ar.fina qaf-ar.isol reh-ar.fina reh-ar.isol sad-ar.fina sad-ar.isol seen-ar.fina seen-ar.isol tah-ar.fina tah-ar.isol waw-ar.fina waw-ar.isol yeh-ar.fina yeh-ar.isol];
+# The teh marbuta is a heh with two dots.
 feature rlig {
-    lookupflag IgnoreMarks;
+    lookupflag UseMarkFilteringSet [twodotshorizontalabove-ar];
+    # Suppress *للة
+    sub lam-ar.init' lookup LamLamInitX lam-ar.medi' lookup LamLamInitX @Hf twodotshorizontalabove-ar;
+    # Suppress فللة
+    sub feh-ar.init lam-ar.medi lam-ar.medi' lookup LamHehX @Hf' lookup LamHehX twodotshorizontalabove-ar;
+} rlig;
+
+# The final alef madda is a final alef with a mark.
+feature rlig {
+    lookupflag UseMarkFilteringSet [madda-ar];
+    sub alef-ar.fina madda-ar lam-ar.init' lookup LamLamInitX lam-ar.medi' lookup LamLamInitX @Hf;
+} rlig;
+
+# Letter marks, without the madda, the wasla and the small meem.
+@LetterMarks = [alefabove-ar.alt commaabove-ar dotabove-ar dotabove-ar.alt dotabove_threedotsupabove-ar dotbelow-ar dotbelow_threedotsdownbelow-ar doublestroke-ar fourabove-ar fourbelow-ar fourdotsabove-ar fourdotsbelow-ar gafsarkashabove-ar hamzaabove-ar hamzabelow-ar miniKeheh-ar noonabove-ar ring-ar ring-ar.below stroke-ar tahabove-ar.alt tahbelow-ar tehabove-ar threeabove-ar threedotsdownabove-ar threedotsdownbelow-ar threedotshorizontalbelow-ar threedotsupabove-ar threedotsupbelow-ar twoabove-ar twodotshorizontalabove-ar twodotshorizontalbelow-ar twodotsverticalabove-ar twodotsverticalbelow-ar vabove-ar vbelow-ar vinvertedabove-ar vinvertedbelow-ar wavyhamzaabove-ar wavyhamzabelow-ar yeh.tail];
+
+feature rlig {
+    lookupflag UseMarkFilteringSet @LetterMarks;
     # Allow الله/ولله/ـالله
     ignore sub [@Ai @Af waw-ar.isol] lam-ar.init' lam-ar.medi' @Hf;
     # Supress any remaining *لله
     sub @Ignore lam-ar.init' lookup LamLamInitX lam-ar.medi' lookup LamLamInitX @Hf;
+    sub @Ignore @LetterMarks lam-ar.init' lookup LamLamInitX lam-ar.medi' lookup LamLamInitX @Hf;
+    sub @Ignore @LetterMarks @LetterMarks lam-ar.init' lookup LamLamInitX lam-ar.medi' lookup LamLamInitX @Hf;
     # Allow فوالله
-    ignore sub feh-ar.init waw-ar.fina @Ai' lam-ar.init' lam-ar.medi' @Hf;
+    ignore sub feh-ar.init @FehDot waw-ar.fina @Ai' lam-ar.init' lam-ar.medi' @Hf;
     # Allow والله
     ignore sub waw-ar.isol @Ai' lam-ar.init' lam-ar.medi' @Hf;
     # Supress any remaining *الله
     sub @Ignore @Ai' lam-ar.init' lookup LamLamInitX lam-ar.medi' lookup LamLamInitX @Hf;
+    sub @Ignore @LetterMarks @Ai' lam-ar.init' lookup LamLamInitX lam-ar.medi' lookup LamLamInitX @Hf;
+    sub @Ignore @LetterMarks @LetterMarks @Ai' lam-ar.init' lookup LamLamInitX lam-ar.medi' lookup LamLamInitX @Hf;
     # Allow فتالله/فبالله
-    ignore sub feh-ar.init beh-ar.medi @Af' lam-ar.init' lam-ar.medi' @Hf;
+    ignore sub feh-ar.init @FehDot beh-ar.medi [dotbelow-ar twodotshorizontalabove-ar] @Af' lam-ar.init' lam-ar.medi' @Hf;
     # Allow تالله/بالله/كالله/فالله
-    ignore sub [beh-ar.init kaf-ar.init feh-ar.init] @Af' lam-ar.init' lam-ar.medi' @Hf;
+    ignore sub beh-ar.init [dotbelow-ar twodotshorizontalabove-ar] @Af' lam-ar.init' lam-ar.medi' @Hf;
+    ignore sub kaf-ar.init @Af' lam-ar.init' lam-ar.medi' @Hf;
+    ignore sub feh-ar.init @FehDot @Af' lam-ar.init' lam-ar.medi' @Hf;
     # Supress any remaining *ـالله
     sub @Af' lam-ar.init' lookup LamLamInitX lam-ar.medi' lookup LamLamInitX @Hf;
 } rlig;
@@ -969,6 +1005,9 @@ feature rlig {
     ignore sub @Ai lam-ar.init' fatha-ar' lam-ar.medi' @Hf';
     ignore sub @Ai lam-ar.init' fatha-ar' lam-ar.medi' shadda-ar' @Hf';
     ignore sub @Ai lam-ar.init' fatha-ar' lam-ar.medi' shadda-ar' @xF' @Hf';
+    ignore sub @Ai [madda-ar wasla-ar] lam-ar.init' fatha-ar' lam-ar.medi' @Hf';
+    ignore sub @Ai [madda-ar wasla-ar] lam-ar.init' fatha-ar' lam-ar.medi' shadda-ar' @Hf';
+    ignore sub @Ai [madda-ar wasla-ar] lam-ar.init' fatha-ar' lam-ar.medi' shadda-ar' @xF' @Hf';
     sub lam-ar.init' lookup LamInitLellah fatha-ar' lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
     sub lam-ar.init' lookup LamInitLellah fatha-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
     sub lam-ar.init' lookup LamInitLellah fatha-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
@@ -976,6 +1015,9 @@ feature rlig {
     ignore sub @Ai lam-ar.init' shadda-ar' lam-ar.medi' @Hf';
     ignore sub @Ai lam-ar.init' shadda-ar' lam-ar.medi' shadda-ar' @Hf';
     ignore sub @Ai lam-ar.init' shadda-ar' lam-ar.medi' shadda-ar' @xF' @Hf';
+    ignore sub @Ai [madda-ar wasla-ar] lam-ar.init' shadda-ar' lam-ar.medi' @Hf';
+    ignore sub @Ai [madda-ar wasla-ar] lam-ar.init' shadda-ar' lam-ar.medi' shadda-ar' @Hf';
+    ignore sub @Ai [madda-ar wasla-ar] lam-ar.init' shadda-ar' lam-ar.medi' shadda-ar' @xF' @Hf';
     sub lam-ar.init' lookup LamInitLellah kasra-ar' lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
     sub lam-ar.init' lookup LamInitLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
     sub lam-ar.init' lookup LamInitLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
@@ -983,27 +1025,36 @@ feature rlig {
     ignore sub @Ai lam-ar.init' shadda-ar' kasra-ar' lam-ar.medi' @Hf';
     ignore sub @Ai lam-ar.init' shadda-ar' kasra-ar' lam-ar.medi' shadda-ar' @Hf';
     ignore sub @Ai lam-ar.init' shadda-ar' kasra-ar' lam-ar.medi' shadda-ar' @xF' @Hf';
+    ignore sub @Ai [madda-ar wasla-ar] lam-ar.init' shadda-ar' kasra-ar' lam-ar.medi' @Hf';
+    ignore sub @Ai [madda-ar wasla-ar] lam-ar.init' shadda-ar' kasra-ar' lam-ar.medi' shadda-ar' @Hf';
+    ignore sub @Ai [madda-ar wasla-ar] lam-ar.init' shadda-ar' kasra-ar' lam-ar.medi' shadda-ar' @xF' @Hf';
     sub lam-ar.init' lookup LamInitLellah shadda-ar' kasra-ar' lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
     sub lam-ar.init' lookup LamInitLellah shadda-ar' kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
     sub lam-ar.init' lookup LamInitLellah shadda-ar' kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
     # فلله
-    sub feh-ar.isol' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
-    sub feh-ar.isol' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
-    sub feh-ar.isol' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
-    sub feh-ar.isol' fatha-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
-    sub feh-ar.isol' fatha-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
-    sub feh-ar.isol' fatha-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
-    sub feh-ar.isol' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
-    sub feh-ar.isol' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
-    sub feh-ar.isol' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
-    sub feh-ar.isol' fatha-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
-    sub feh-ar.isol' fatha-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
-    sub feh-ar.isol' fatha-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
+    sub feh-ar.init' @FehDot' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
+    sub feh-ar.init' @FehDot' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
+    sub feh-ar.init' @FehDot' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
+    sub feh-ar.init' @FehDot' fatha-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
+    sub feh-ar.init' @FehDot' fatha-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
+    sub feh-ar.init' @FehDot' fatha-ar' lam-ar.medi' lookup LamMediFaLellah lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
+    sub feh-ar.init' @FehDot' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
+    sub feh-ar.init' @FehDot' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
+    sub feh-ar.init' @FehDot' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
+    sub feh-ar.init' @FehDot' fatha-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah @Hf' lookup HehFinaLellah;
+    sub feh-ar.init' @FehDot' fatha-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @Hf' lookup HehFinaLellah;
+    sub feh-ar.init' @FehDot' fatha-ar' lam-ar.medi' lookup LamMediFaLellah kasra-ar' lam-ar.medi' lookup LamMediLellah shadda-ar' @xF' @Hf' lookup HehFinaLellah;
 } rlig;
 
 # Now put shadda+dagger alef above the medial lam if there are no marks on it.
 feature rlig {
     sub lam-ar.medi.Lellah' heh-ar.fina.Lellah by lam-ar.medi.Lellah2;
+} rlig;
+
+# Final ae and initial qaf.
+feature rlig {
+    sub ae-ar by heh-ar.fina;
+    sub qaf-ar by feh-ar.init;
 } rlig;
 ";
 name = lellah;
