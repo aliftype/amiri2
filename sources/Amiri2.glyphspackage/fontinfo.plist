@@ -1903,7 +1903,7 @@ feature rlig {
     # Ditto for يبين and co.
     lookupflag UseMarkFilteringSet [dotbelow-ar twodotshorizontalbelow-ar];
     sub	 [beh-ar.medi.BaaBaaInit]
-		 dotbelow-ar
+		 [dotbelow-ar twodotshorizontalbelow-ar]
 		 [beh-ar.medi.BaaNonFina beh-ar.medi.BaaRaaFina]
 		 twodotshorizontalbelow-ar'
 	by	 twodotsverticalbelow-ar;
