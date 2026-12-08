@@ -7,7 +7,7 @@ anchors = (
 name = "*TwoDotsAbove";
 pos = (-322,906);
 userData = {
-GPOS_Context = "* gafsarkashabove-ar &";
+GPOS_Context = "* gafsarkashabove-ar.alt2 &";
 };
 },
 {
@@ -109,7 +109,7 @@ anchors = (
 name = "*TwoDotsAbove";
 pos = (-322,906);
 userData = {
-GPOS_Context = "* gafsarkashabove-ar &";
+GPOS_Context = "* gafsarkashabove-ar.alt2 &";
 };
 },
 {

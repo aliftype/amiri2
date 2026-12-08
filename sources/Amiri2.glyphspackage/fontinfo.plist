@@ -1937,6 +1937,12 @@ feature rlig {
     sub @Tashkil.below' lookup KasraAynFina ain-ar.fina;
     sub @Tashkil.below' lookup KasraHaaFina hah-ar.fina;
 } rlig;
+
+# The gaf stroke has three shapes. The shape depends on the kaf form.
+feature rlig {
+    sub [keheh-ar.fina kaf-ar.medi kaf-ar.medi.KafBaaMedi kaf-ar.medi.KafLam kaf-ar.medi.KafMemAlf kaf-ar.medi.PreHeh kaf-ar.init.KafBaaInit kaf-ar.init.KafLam kaf-ar.init.KafMemAlf kaf-ar.init.KafYaaIsol kaf-ar.init.YaaBari] gafsarkashabove-ar' by gafsarkashabove-ar.alt2;
+    sub [kaf-ar.medi.KafHeh kaf-ar.medi.KafMemFina kaf-ar.medi.KafMemMedi kaf-ar.medi.KafRaaFina kaf-ar.medi.KafYaaFina kaf-ar.init.AboveHaa kaf-ar.init.KafMemInit kaf-ar.init.KafMemIsol] gafsarkashabove-ar' by gafsarkashabove-ar.alt1;
+} rlig;
 ";
 name = contextuals;
 },
