@@ -1558,9 +1558,14 @@ feature rlig {
     sub kaf-ar.medi' lookup KafMemFina @Tashkil.below' meem-ar.fina' lookup KafMemFinaExtended @Tashkil.below';
 } rlig;
 
-# No IgnoreMarks here, too narrow to carry vowels
+# No IgnoreMarks here, too narrow to carry vowels. The mark filtering set
+# skips the dot marks, but not the tashkil marks and the small letters above.
+# The second rule is for the letters that have a small v as a part of the
+# letter.
 feature rlig {
+    lookupflag UseMarkFilteringSet [@Tashkil.above @Tashkil.below meemStopabove-ar.alt tehabove-ar];
     sub [beh-ar.init]' lookup BaaMemHaaInit [meem-ar.medi]' lookup BaaMemHaaInit [hah-ar.medi]' lookup BaaMemHaaInit;
+    sub [beh-ar.init]' lookup BaaMemHaaInit [vabove-ar vinvertedabove-ar]' [meem-ar.medi]' lookup BaaMemHaaInit [hah-ar.medi]' lookup BaaMemHaaInit;
 } rlig;
 
 feature rlig {
