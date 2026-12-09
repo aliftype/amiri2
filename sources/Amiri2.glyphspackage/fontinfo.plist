@@ -574,6 +574,12 @@ feature ccmp {
 	sub yehbarreeTwoabove-ar by yehbarree-ar.isol twoabove-ar;
 } ccmp;
 
+# Keep hamza below dotless yeh closer do the letter like dots not like vowel
+# marks.
+feature ccmp {
+	sub yeh-ar.isol hamzabelow-ar' by hamzabelow-ar.alt;
+} ccmp;
+
 feature ccmp {
 	lookupflag UseMarkFilteringSet [crown-ar];
 	sub	[alef-ar.isol lam-ar.isol]
@@ -969,7 +975,7 @@ feature rlig {
 } rlig;
 
 # Letter marks, without the madda, the wasla and the small meem.
-@LetterMarks = [alefabove-ar.alt commaabove-ar dotabove-ar dotabove-ar.alt dotabove_threedotsupabove-ar dotbelow-ar dotbelow_threedotsdownbelow-ar doublestroke-ar fourabove-ar fourbelow-ar fourdotsabove-ar fourdotsbelow-ar gafsarkashabove-ar hamzaabove-ar hamzabelow-ar miniKeheh-ar noonabove-ar.alt ring-ar ring-ar.below stroke-ar tahabove-ar.alt tahbelow-ar tehabove-ar threeabove-ar threedotsdownabove-ar threedotsdownbelow-ar threedotshorizontalbelow-ar threedotsupabove-ar threedotsupbelow-ar twoabove-ar twodotshorizontalabove-ar twodotshorizontalbelow-ar twodotsverticalabove-ar twodotsverticalbelow-ar vabove-ar vbelow-ar vinvertedabove-ar vinvertedbelow-ar wavyhamzaabove-ar wavyhamzabelow-ar yeh.tail];
+@LetterMarks = [alefabove-ar.alt commaabove-ar dotabove-ar dotabove-ar.alt dotabove_threedotsupabove-ar dotbelow-ar dotbelow_threedotsdownbelow-ar doublestroke-ar fourabove-ar fourbelow-ar fourdotsabove-ar fourdotsbelow-ar gafsarkashabove-ar hamzaabove-ar hamzabelow-ar hamzabelow-ar.alt miniKeheh-ar noonabove-ar.alt ring-ar ring-ar.below stroke-ar tahabove-ar.alt tahbelow-ar tehabove-ar threeabove-ar threedotsdownabove-ar threedotsdownbelow-ar threedotshorizontalbelow-ar threedotsupabove-ar threedotsupbelow-ar twoabove-ar twodotshorizontalabove-ar twodotshorizontalbelow-ar twodotsverticalabove-ar twodotsverticalbelow-ar vabove-ar vbelow-ar vinvertedabove-ar vinvertedbelow-ar wavyhamzaabove-ar wavyhamzabelow-ar yeh.tail];
 
 feature rlig {
     lookupflag UseMarkFilteringSet @LetterMarks;
@@ -1077,7 +1083,7 @@ feature rlig {
 # replace tashkil following hamza by smaller alternates
 feature rlig {
     sub [alef-ar.isol alef-ar.fina alef-ar.fina.kaf alef-ar.fina.meem alef-ar.fina.KafMemAlf alef-ar.fina.lam alef-ar.fina.lam.2] [hamzaabove-ar wavyhamzaabove-ar] [fatha-ar fatha-ar.small damma-ar sukun-ar]' by [fatha-ar.small2 fatha-ar.small2 damma-ar.small sukun-ar.small2];
-    sub [hamzabelow-ar wavyhamzabelow-ar dotvowelbelow-ar] [kasra-ar]' by [kasra-ar.small2];
+    sub [hamzabelow-ar hamzabelow-ar.alt wavyhamzabelow-ar dotvowelbelow-ar] [kasra-ar]' by [kasra-ar.small2];
 } rlig;
 
 lookup BaaInitWide {

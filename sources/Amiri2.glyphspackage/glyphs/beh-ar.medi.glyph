@@ -31,6 +31,10 @@ name = HamzaAbove;
 pos = (122,361);
 },
 {
+name = HamzaBelow;
+pos = (132,-93);
+},
+{
 name = RingBelow;
 pos = (122,59);
 },
@@ -137,6 +141,10 @@ pos = (127,-171);
 {
 name = HamzaAbove;
 pos = (122,361);
+},
+{
+name = HamzaBelow;
+pos = (132,-93);
 },
 {
 name = RingBelow;
