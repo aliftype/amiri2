@@ -2116,7 +2116,7 @@ code = "lookup crown {
 } crown;
 
 @Dal_1 = [dal-ar.fina dal-ar.fina.BaaDal dal-ar.fina.KafDal dal-ar.fina.LamDal dal-ar.isol];
-@side1_4 = [heh-ar.isol heh-ar.fina heh-ar.fina.KafHeh heh-ar.fina.LamHeh];
+@side1_4 = [heh-ar.isol heh-ar.fina heh-ar.fina.KafHeh heh-ar.fina.LamHeh hehgoal-ar.fina hehgoal-ar.fina.KafHeh hehgoal-ar.fina.LamHeh];
 # final alef with no hamza above
 @Alf_1 = [alef-ar.fina.lam]; #alefHamzabelow-ar.fina.LamAlfFina];
 @Alf_2 = [alef-ar.fina alef-ar.fina.kaf alef-ar.fina.KafMemAlf alef-ar.fina.lam alef-ar.fina.lam.2 alef-ar.fina.meem];
