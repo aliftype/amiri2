@@ -12,7 +12,7 @@ ref = "waw-ar";
 },
 {
 alignment = 1;
-pos = (31,-42);
+pos = (12,-104);
 ref = "commaabove-ar";
 }
 );
@@ -27,7 +27,7 @@ ref = "waw-ar";
 },
 {
 alignment = 1;
-pos = (31,-42);
+pos = (12,-104);
 ref = "commaabove-ar";
 }
 );

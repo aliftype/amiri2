@@ -5,7 +5,7 @@ layers = (
 anchors = (
 {
 name = DotAbove;
-pos = (383,615);
+pos = (352,654);
 },
 {
 name = DotBelow;
@@ -21,7 +21,7 @@ pos = (342,-327);
 },
 {
 name = TwoDotsAbove;
-pos = (327,615);
+pos = (312,605);
 },
 {
 name = TwoDotsBelow;
@@ -129,7 +129,7 @@ width = 1032;
 anchors = (
 {
 name = DotAbove;
-pos = (383,615);
+pos = (352,654);
 },
 {
 name = DotBelow;
@@ -145,7 +145,7 @@ pos = (342,-327);
 },
 {
 name = TwoDotsAbove;
-pos = (327,615);
+pos = (312,605);
 },
 {
 name = TwoDotsBelow;

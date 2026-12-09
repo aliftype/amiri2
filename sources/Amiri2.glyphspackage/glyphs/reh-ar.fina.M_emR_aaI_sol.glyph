@@ -36,7 +36,7 @@ pos = (312,-102);
 },
 {
 name = TaaAbove;
-pos = (355,355);
+pos = (307,355);
 },
 {
 name = TashkilAbove;
@@ -154,7 +154,7 @@ pos = (312,-102);
 },
 {
 name = TaaAbove;
-pos = (355,355);
+pos = (307,355);
 },
 {
 name = TashkilAbove;

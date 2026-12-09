@@ -4,6 +4,34 @@ layers = (
 {
 anchors = (
 {
+name = "*DigitBelow.YaaBari";
+pos = (303,-381);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet @mark_DigitBelow; * & beh-ar.medi.YaaBari";
+};
+},
+{
+name = "*DotBelow.YaaBari";
+pos = (303,-381);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet @mark_DotBelow; * & beh-ar.medi.YaaBari";
+};
+},
+{
+name = "*TaaBelow.YaaBari";
+pos = (302,-381);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet @mark_TaaBelow; * & beh-ar.medi.YaaBari";
+};
+},
+{
+name = "*TwoDotsBelow.YaaBari";
+pos = (249,-381);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet @mark_TwoDotsBelow; * & beh-ar.medi.YaaBari";
+};
+},
+{
 name = DigitBelow;
 pos = (298,-98);
 },
@@ -117,6 +145,34 @@ width = 655;
 },
 {
 anchors = (
+{
+name = "*DigitBelow.YaaBari";
+pos = (303,-381);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet @mark_DigitBelow; * & beh-ar.medi.YaaBari";
+};
+},
+{
+name = "*DotBelow.YaaBari";
+pos = (303,-381);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet @mark_DotBelow; * & beh-ar.medi.YaaBari";
+};
+},
+{
+name = "*TaaBelow.YaaBari";
+pos = (302,-381);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet @mark_TaaBelow; * & beh-ar.medi.YaaBari";
+};
+},
+{
+name = "*TwoDotsBelow.YaaBari";
+pos = (249,-381);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet @mark_TwoDotsBelow; * & beh-ar.medi.YaaBari";
+};
+},
 {
 name = DigitBelow;
 pos = (298,-98);
