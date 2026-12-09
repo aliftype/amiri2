@@ -1562,6 +1562,8 @@ lookup LamMemFinaExtended {
 } LamMemFinaExtended;
 
 feature rlig {
+    # The mark filtering set skips the ijam marks of the Lam.
+    lookupflag UseMarkFilteringSet [@Tashkil.above @Tashkil.below alefabove-ar];
     sub lam-ar.medi' lookup LamMemFina @Tashkil.above' meem-ar.fina' lookup LamMemFinaExtended @Tashkil.above';
     sub lam-ar.medi' lookup LamMemFina @Tashkil.above' @Tashkil.above' meem-ar.fina' lookup LamMemFinaExtended @Tashkil.above';
     sub lam-ar.medi' lookup LamMemFina @Tashkil.above' @Tashkil.above' meem-ar.fina' lookup LamMemFinaExtended @Tashkil.above' @Tashkil.above';
@@ -1577,6 +1579,8 @@ lookup MemExtended {
 } MemExtended;
 
 feature rlig {
+    # The mark filtering set skips the ijam marks of the Lam and the Kaf.
+    lookupflag UseMarkFilteringSet [@Tashkil.above @Tashkil.below alefabove-ar];
     sub [lam-ar.init kaf-ar.init]' lookup KafMemIsol @Tashkil.above' meem-ar.fina' lookup MemExtended @Tashkil.above';
     sub [lam-ar.init kaf-ar.init]' lookup KafMemIsol @Tashkil.above' @Tashkil.above' meem-ar.fina' lookup MemExtended @Tashkil.above';
     sub [lam-ar.init kaf-ar.init]' lookup KafMemIsol @Tashkil.above' @Tashkil.above' meem-ar.fina' lookup MemExtended @Tashkil.above' @Tashkil.above';
@@ -1592,6 +1596,8 @@ lookup LamMemInitTatweel {
 } LamMemInitTatweel;
 
 feature rlig {
+    # The mark filtering set skips the ijam marks of the Lam.
+    lookupflag UseMarkFilteringSet [@Tashkil.above @Tashkil.below alefabove-ar];
     sub lam-ar.init' lookup LamMemInit @Tashkil.above' meem-ar.medi' lookup LamMemInitTatweel @Tashkil.above';
     sub lam-ar.init' lookup LamMemInit @Tashkil.above' @Tashkil.above' meem-ar.medi' lookup LamMemInitTatweel @Tashkil.above';
     sub lam-ar.init' lookup LamMemInit @Tashkil.above' @Tashkil.above' meem-ar.medi' lookup LamMemInitTatweel @Tashkil.above' @Tashkil.above';
@@ -1607,6 +1613,8 @@ lookup KafMemFinaExtended {
 } KafMemFinaExtended;
 
 feature rlig {
+    # The mark filtering set skips the ijam marks of the Kaf.
+    lookupflag UseMarkFilteringSet [@Tashkil.above @Tashkil.below alefabove-ar];
     sub kaf-ar.medi' lookup KafMemFina @Tashkil.above' meem-ar.fina' lookup KafMemFinaExtended @Tashkil.above';
     sub kaf-ar.medi' lookup KafMemFina @Tashkil.above' @Tashkil.above' meem-ar.fina' lookup KafMemFinaExtended @Tashkil.above';
     sub kaf-ar.medi' lookup KafMemFina @Tashkil.above' @Tashkil.above' meem-ar.fina' lookup KafMemFinaExtended @Tashkil.above' @Tashkil.above';
@@ -1749,6 +1757,8 @@ lookup FaaMemTatweel {
 } FaaMemTatweel;
 
 feature rlig {
+    # The mark filtering set skips the dot marks of the Faa.
+    lookupflag UseMarkFilteringSet [@Tashkil.above @Tashkil.below alefabove-ar];
     sub feh-ar.init' lookup KafMemInit @Tashkil.above' meem-ar.medi' lookup FaaMemTatweel @Tashkil.above';
     sub feh-ar.init' lookup KafMemInit @Tashkil.above' @Tashkil.above' meem-ar.medi' lookup FaaMemTatweel @Tashkil.above';
     sub feh-ar.init' lookup KafMemInit @Tashkil.above' @Tashkil.above' meem-ar.medi' lookup FaaMemTatweel @Tashkil.above' @Tashkil.above';
