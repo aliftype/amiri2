@@ -2180,15 +2180,20 @@ lookup kern_9 {
 } kern_9;
 
 lookup kern_3 {
-    lookupflag UseMarkFilteringSet [@DotsBelow hamzabelow-ar wavyhamzabelow-ar];
+    lookupflag UseMarkFilteringSet @DotsBelow;
     # +ve kern so that the tail of raa/waw does not touch the dot of baa
     pos @RehWaw' <83 0 83 0> @BaaDotBelow @DotsBelow;
     pos @RehWaw' <83 0 83 0> @DotsBelow @BaaDotBelow @DotsBelow;
+} kern_3;
+
+# The same kern for an alef with hamza below.
+lookup kern_11 {
+    lookupflag UseMarkFilteringSet [@DotsBelow hamzabelow-ar wavyhamzabelow-ar];
     # The hamza below is low after raa and waw.
     ignore pos @RehWaw alef-ar.isol' [hamzabelow-ar wavyhamzabelow-ar];
     ignore pos @RehWaw @DotsBelow alef-ar.isol' [hamzabelow-ar wavyhamzabelow-ar];
     pos [alef-ar.isol @Alf_2]' <83 0 83 0> [hamzabelow-ar wavyhamzabelow-ar] @BaaDotBelow @DotsBelow;
-} kern_3;
+} kern_11;
 
 lookup kern_4 {
     # increase advance width for first glyph in 3-letter Baree Yaa ligatures
