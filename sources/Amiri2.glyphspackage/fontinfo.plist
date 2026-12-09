@@ -2183,6 +2183,9 @@ lookup kern_3 {
     # +ve kern so that the tail of raa/waw does not touch the dot of baa
     pos @RehWaw' <83 0 83 0> @BaaDotBelow @DotsBelow;
     pos @RehWaw' <83 0 83 0> @DotsBelow @BaaDotBelow @DotsBelow;
+    # The hamza below is low after raa and waw.
+    ignore pos @RehWaw alef-ar.isol' [hamzabelow-ar wavyhamzabelow-ar];
+    ignore pos @RehWaw @DotsBelow alef-ar.isol' [hamzabelow-ar wavyhamzabelow-ar];
     pos [alef-ar.isol @Alf_2]' <83 0 83 0> [hamzabelow-ar wavyhamzabelow-ar] @BaaDotBelow @DotsBelow;
 } kern_3;
 
