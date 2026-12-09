@@ -2168,12 +2168,13 @@ lookup kern_8 {
 	;
 } kern_8;
 
-# The plain initial yaa gets 39 units in addition to the 83 units of kern_3.
+# The plain initial beh with two or three dots or the digit four below gets
+# 39 units in addition to the 83 units of kern_3.
 # The second rule of each pair is for a raa or waw that has a mark below.
 lookup kern_9 {
 	lookupflag UseMarkFilteringSet @DotsBelow;
-    pos @RehWaw' <39 0 39 0> beh-ar.init [twodotshorizontalbelow-ar fourbelow-ar];
-    pos @RehWaw' <39 0 39 0> @DotsBelow beh-ar.init [twodotshorizontalbelow-ar fourbelow-ar];
+    pos @RehWaw' <39 0 39 0> beh-ar.init [twodotshorizontalbelow-ar twodotsverticalbelow-ar threedotsdownbelow-ar fourbelow-ar];
+    pos @RehWaw' <39 0 39 0> @DotsBelow beh-ar.init [twodotshorizontalbelow-ar twodotsverticalbelow-ar threedotsdownbelow-ar fourbelow-ar];
     pos @Raa_2' <88 0 88 0> @BaaDotBelow @DotsBelow;
     pos @Raa_2' <88 0 88 0> @DotsBelow @BaaDotBelow @DotsBelow;
 } kern_9;
