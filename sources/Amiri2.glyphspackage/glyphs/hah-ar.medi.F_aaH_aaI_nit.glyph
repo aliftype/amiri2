@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*HamzaAbove.kashida";
+pos = (439,439);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [hamzaabove-ar]; * [kashida-ar.05 kashida-ar.1] &";
+};
+},
+{
 name = DigitBelow;
 pos = (254,-127);
 },
@@ -63,6 +70,13 @@ width = 72;
 },
 {
 anchors = (
+{
+name = "*HamzaAbove.kashida";
+pos = (439,439);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [hamzaabove-ar]; * [kashida-ar.05 kashida-ar.1] &";
+};
+},
 {
 name = DigitBelow;
 pos = (254,-127);
