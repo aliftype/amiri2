@@ -2130,7 +2130,7 @@ code = "lookup crown {
 @side2_3 = [seen-ar.init.SenHaaInit sad-ar.init.SadHaaInit lam-ar.init.LamHaaHaaInit];
 @side2_4 = [sad-ar.init.AboveHaa seen-ar.init.AboveHaa heh-ar.init.AboveHaa hah-ar.init.AboveHaa meem-ar.init.AboveHaa kaf-ar.init.AboveHaa ain-ar.init.AboveHaa];
 @BaaDotBelow = [beh-ar.init beh-ar.init.BaaBaaHaaInit beh-ar.init.BaaBaaHeh beh-ar.init.BaaBaaIsol beh-ar.init.BaaBaaMemInit beh-ar.init.BaaBaaYaa beh-ar.init.BaaDal beh-ar.init.BaaHaaInit beh-ar.init.BaaHaaMemInit beh-ar.init.BaaHehInit beh-ar.init.BaaMemHaaInit beh-ar.init.BaaMemInit beh-ar.init.BaaMemIsol beh-ar.init.BaaNonIsol beh-ar.init.BaaRaaIsol beh-ar.init.BaaYaaIsol beh-ar.init.high beh-ar.init.seen beh-ar.init.seen.alt beh-ar.init.wide];
-@DotsBelow = [dotbelow-ar twodotshorizontalbelow-ar twodotsverticalbelow-ar threedotsdownbelow-ar threedotsupbelow-ar threedotshorizontalbelow-ar fourdotsbelow-ar fourbelow-ar vbelow-ar vinvertedbelow-ar];
+@DotsBelow = [dotbelow-ar twodotshorizontalbelow-ar twodotsverticalbelow-ar threedotsdownbelow-ar threedotsupbelow-ar threedotshorizontalbelow-ar fourdotsbelow-ar fourbelow-ar vbelow-ar vinvertedbelow-ar ring-ar];
 # the marks that are a part of the raa, waw and dal letters
 @RaaDalMarks = [alefabove-ar.alt commaabove-ar dotabove-ar dotabove-ar.alt dotbelow-ar fourdotsabove-ar hamzaabove-ar ring-ar.below stroke-ar tahabove-ar.alt threeabove-ar threedotsdownabove-ar threedotsdownbelow-ar threedotsupabove-ar twoabove-ar twodotshorizontalabove-ar twodotshorizontalbelow-ar twodotsverticalabove-ar twodotsverticalbelow-ar vabove-ar vbelow-ar vinvertedabove-ar vinvertedbelow-ar];
 
