@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*MarkDotAbove";
+pos = (-10,171);
+userData = {
+GPOS_Context = "seen-ar.init.SenBaaMemInit * &";
+};
+},
+{
 name = MarkDotAbove;
 pos = (-10,220);
 },
@@ -16,6 +23,10 @@ name = _DotHmaza;
 },
 {
 name = _TwoDotsAbove;
+pos = (-54,68);
+},
+{
+name = _TwoDotsAbove.twodots;
 pos = (-54,68);
 }
 );
@@ -66,6 +77,13 @@ width = 115;
 {
 anchors = (
 {
+name = "*MarkDotAbove";
+pos = (-10,171);
+userData = {
+GPOS_Context = "seen-ar.init.SenBaaMemInit * &";
+};
+},
+{
 name = MarkDotAbove;
 pos = (-10,220);
 },
@@ -78,6 +96,10 @@ name = _DotHmaza;
 },
 {
 name = _TwoDotsAbove;
+pos = (-54,68);
+},
+{
+name = _TwoDotsAbove.twodots;
 pos = (-54,68);
 }
 );

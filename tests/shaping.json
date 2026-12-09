@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "3620c7a1a1dcde3a19fdc3d3f78f67992225cac9"
+    "Amiri2.ttf": "b111b7466e0609e52649a8d17a93b8169e4132f9"
   },
   "tests": [
     {
@@ -19840,6 +19840,93 @@
       "only": "Amiri2.ttf",
       "input": "فځكم",
       "expectation": "meem-ar.fina.KafMemFina=3+226|kaf-ar.medi.KafMemFina=2+467|hamzaabove-ar=1@625,-25+0|kashida-ar.1=1+186|hah-ar.medi.FaaHaaInit=1+72|dotabove-ar=0@42,669+0|feh-ar.init.FaaHaaInit=0+584",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݰبما",
+      "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|tahabove-ar.alt=0@322,651+0|twodotshorizontalabove-ar=0@332,480+0|seen-ar.init.SenBaaMemInit=0+568"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݰبما",
+      "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|tahabove-ar.alt=0@322,651+0|twodotshorizontalabove-ar=0@332,480+0|seen-ar.init.SenBaaMemInit=0+568",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݰبما",
+      "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|tahabove-ar.alt=0@322,651+0|twodotshorizontalabove-ar=0@332,480+0|seen-ar.init.SenBaaMemInit=0+568",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݰبما",
+      "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|tahabove-ar.alt=0@322,651+0|twodotshorizontalabove-ar=0@332,480+0|seen-ar.init.SenBaaMemInit=0+568",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݽبما",
+      "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|fourabove-ar=0@332,397+0|seen-ar.init.SenBaaMemInit=0+568"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݽبما",
+      "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|fourabove-ar=0@332,397+0|seen-ar.init.SenBaaMemInit=0+568",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݽبما",
+      "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|fourabove-ar=0@332,397+0|seen-ar.init.SenBaaMemInit=0+568",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݽبما",
+      "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|fourabove-ar=0@332,397+0|seen-ar.init.SenBaaMemInit=0+568",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݜبما",
+      "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|fourdotsabove-ar=0@337,520+0|seen-ar.init.SenBaaMemInit=0+568"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݜبما",
+      "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|fourdotsabove-ar=0@337,520+0|seen-ar.init.SenBaaMemInit=0+568",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݜبما",
+      "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|fourdotsabove-ar=0@337,520+0|seen-ar.init.SenBaaMemInit=0+568",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݜبما",
+      "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|fourdotsabove-ar=0@337,520+0|seen-ar.init.SenBaaMemInit=0+568",
       "variations": {
         "wght": 700.0
       }
