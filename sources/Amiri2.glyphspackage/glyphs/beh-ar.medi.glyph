@@ -11,6 +11,13 @@ GPOS_Context = "* &";
 };
 },
 {
+name = "*TashkilAbove";
+pos = (122,801);
+userData = {
+GPOS_Context = "* vbelow-ar &";
+};
+},
+{
 name = DigitAbove;
 pos = (122,425);
 },
@@ -120,6 +127,13 @@ name = "*AlefAbove";
 pos = (137,479);
 userData = {
 GPOS_Context = "* &";
+};
+},
+{
+name = "*TashkilAbove";
+pos = (122,801);
+userData = {
+GPOS_Context = "* vbelow-ar &";
 };
 },
 {

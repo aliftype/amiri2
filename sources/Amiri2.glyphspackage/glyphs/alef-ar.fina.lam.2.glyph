@@ -11,6 +11,13 @@ GPOS_Context = "* hamzaabove-ar &";
 };
 },
 {
+name = "*TashkilAbove.hamzabelow";
+pos = (0,801);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_TashkilBelow.hamza @mark_TashkilAbove]; * @mark_TashkilBelow.hamza &";
+};
+},
+{
 name = "*TashkilAbove.wavy";
 pos = (139,1040);
 userData = {
@@ -24,6 +31,10 @@ pos = (24,635);
 {
 name = HamzaAbove;
 pos = (110,786);
+},
+{
+name = HamzaAbove.wasla;
+pos = (95,786);
 },
 {
 name = HamzaAbove.wavy;
@@ -111,6 +122,13 @@ GPOS_Context = "* hamzaabove-ar &";
 };
 },
 {
+name = "*TashkilAbove.hamzabelow";
+pos = (0,801);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_TashkilBelow.hamza @mark_TashkilAbove]; * @mark_TashkilBelow.hamza &";
+};
+},
+{
 name = "*TashkilAbove.wavy";
 pos = (139,1040);
 userData = {
@@ -124,6 +142,10 @@ pos = (24,635);
 {
 name = HamzaAbove;
 pos = (110,786);
+},
+{
+name = HamzaAbove.wasla;
+pos = (95,786);
 },
 {
 name = HamzaAbove.wavy;
