@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "b111b7466e0609e52649a8d17a93b8169e4132f9"
+    "Amiri2.ttf": "e153366db3f54151b49eff226894d91adfa72b83"
   },
   "tests": [
     {
@@ -19927,6 +19927,64 @@
       "only": "Amiri2.ttf",
       "input": "ݜبما",
       "expectation": "alef-ar.fina=3+229|meem-ar.medi.SenBaaMemInit=2+173|dotbelow-ar=1@233,-175+0|beh-ar.medi.SenBaaMemInit=1+217|fourdotsabove-ar=0@337,520+0|seen-ar.init.SenBaaMemInit=0+568",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "وإبا",
+      "expectation": "alef-ar.fina=3+229|dotbelow-ar=2@83,-239+0|beh-ar.init=2+190|hamzabelow-ar=1@161,-49+0|alef-ar.isol=1+217|waw-ar.isol=0+400"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "وإبا",
+      "expectation": "alef-ar.fina=3+229|dotbelow-ar=2@83,-239+0|beh-ar.init=2+190|hamzabelow-ar=1@161,-49+0|alef-ar.isol=1+217|waw-ar.isol=0+400",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "وإبا",
+      "expectation": "alef-ar.fina=3+229|dotbelow-ar=2@83,-239+0|beh-ar.init=2+190|hamzabelow-ar=1@161,-49+0|alef-ar.isol=1+217|waw-ar.isol=0+400",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "وإبا",
+      "expectation": "alef-ar.fina=3+229|dotbelow-ar=2@83,-239+0|beh-ar.init=2+190|hamzabelow-ar=1@161,-49+0|alef-ar.isol=1+217|waw-ar.isol=0+400",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ڔإبا",
+      "expectation": "alef-ar.fina=3+229|dotbelow-ar=2@83,-239+0|beh-ar.init=2+190|hamzabelow-ar=1@161,-49+0|alef-ar.isol=1+217|dotbelow-ar=0@273,-332+0|reh-ar.isol=0+399"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ڔإبا",
+      "expectation": "alef-ar.fina=3+229|dotbelow-ar=2@83,-239+0|beh-ar.init=2+190|hamzabelow-ar=1@161,-49+0|alef-ar.isol=1+217|dotbelow-ar=0@273,-332+0|reh-ar.isol=0+399",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ڔإبا",
+      "expectation": "alef-ar.fina=3+229|dotbelow-ar=2@83,-239+0|beh-ar.init=2+190|hamzabelow-ar=1@161,-49+0|alef-ar.isol=1+217|dotbelow-ar=0@273,-332+0|reh-ar.isol=0+399",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ڔإبا",
+      "expectation": "alef-ar.fina=3+229|dotbelow-ar=2@83,-239+0|beh-ar.init=2+190|hamzabelow-ar=1@161,-49+0|alef-ar.isol=1+217|dotbelow-ar=0@273,-332+0|reh-ar.isol=0+399",
       "variations": {
         "wght": 700.0
       }
