@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "2685425d3b2d0648715a8bb2f5f48544c8c7765e"
+    "Amiri2.ttf": "b3f8447ce191acb442cb8d006bb61bd6b9de7b7f"
   },
   "tests": [
     {
@@ -6852,12 +6852,12 @@
     {
       "only": "Amiri2.ttf",
       "input": "ࢬ ‍ࢬ",
-      "expectation": "yehRohingya-ar=3+571|space=1+0|space=1+292|yehRohingya-ar=0+571"
+      "expectation": "yehRohingya-ar.fina=3+571|space=1+0|space=1+292|yehRohingya-ar.isol=0+654"
     },
     {
       "only": "Amiri2.ttf",
       "input": "ࢬ ‍ࢬ",
-      "expectation": "yehRohingya-ar=3+571|space=1+0|space=1+292|yehRohingya-ar=0+571",
+      "expectation": "yehRohingya-ar.fina=3+571|space=1+0|space=1+292|yehRohingya-ar.isol=0+654",
       "variations": {
         "wght": 500.0
       }
@@ -6865,7 +6865,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ࢬ ‍ࢬ",
-      "expectation": "yehRohingya-ar=3+571|space=1+0|space=1+292|yehRohingya-ar=0+571",
+      "expectation": "yehRohingya-ar.fina=3+571|space=1+0|space=1+292|yehRohingya-ar.isol=0+654",
       "variations": {
         "wght": 600.0
       }
@@ -6873,7 +6873,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ࢬ ‍ࢬ",
-      "expectation": "yehRohingya-ar=3+571|space=1+0|space=1+292|yehRohingya-ar=0+571",
+      "expectation": "yehRohingya-ar.fina=3+571|space=1+0|space=1+292|yehRohingya-ar.isol=0+654",
       "variations": {
         "wght": 700.0
       }

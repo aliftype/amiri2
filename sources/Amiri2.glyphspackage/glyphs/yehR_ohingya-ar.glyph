@@ -9,7 +9,7 @@ shapes = (
 ref = "yehRohingya-ar.isol";
 }
 );
-width = 571;
+width = 654;
 },
 {
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -18,7 +18,7 @@ shapes = (
 ref = "yehRohingya-ar.isol";
 }
 );
-width = 571;
+width = 654;
 }
 );
 unicode = 2220;
