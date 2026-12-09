@@ -564,6 +564,7 @@ feature ccmp {
 	sub yehTwodotsbelowDotabove-ar by yeh-ar.isol twodotshorizontalbelow-ar dotabove-ar;
 	sub yehTail-ar by yeh-ar.isol yeh.tail;
 	sub yehTwodotsbelowNoonabove-ar by yeh-ar.isol twodotshorizontalbelow-ar noonabove-ar;
+	sub yehRohingya-ar by yehRohingya-ar.isol;
 	#sub yehthin-ar.init by beh-ar.init.thin twodotshorizontalbelow-ar.small;
 
 	# Bari Ye family
@@ -681,7 +682,7 @@ feature fina {
 	sub yeh-ar.isol by yeh-ar.fina;
 	sub yehFarsi-ar by yeh-ar.fina;
 	sub yehbarree-ar.isol by yehbarree-ar.fina;
-	#sub yehRohingya-ar by yehRohingya-ar.fina;
+	sub yehRohingya-ar.isol by yehRohingya-ar.fina;
 } fina;
 
 # isol
