@@ -1091,10 +1091,10 @@ lookup BaaInitWide {
 } BaaInitWide;
 
 feature rlig {
-	lookupflag UseMarkFilteringSet [@Tashkil.above gafsarkashabove-ar];
-    sub beh-ar.init' lookup BaaInitWide @Tashkil.above [kaf-ar.medi keheh-ar.fina] gafsarkashabove-ar;
-    sub beh-ar.init' lookup BaaInitWide @Tashkil.above @Tashkil.above [kaf-ar.medi keheh-ar.fina] gafsarkashabove-ar;
-    sub beh-ar.init' lookup BaaInitWide @Tashkil.above @Tashkil.above @Tashkil.above [kaf-ar.medi keheh-ar.fina] gafsarkashabove-ar;
+	lookupflag UseMarkFilteringSet [@Tashkil.above @Tashkil.below alefabove-ar alefbelow-ar];
+    sub beh-ar.init' lookup BaaInitWide @Tashkil.above [kaf-ar.medi keheh-ar.fina];
+    sub beh-ar.init' lookup BaaInitWide @Tashkil.above @Tashkil.above [kaf-ar.medi keheh-ar.fina];
+    sub beh-ar.init' lookup BaaInitWide @Tashkil.above @Tashkil.above @Tashkil.above [kaf-ar.medi keheh-ar.fina];
 } rlig;
 
 lookup AboveHaaInit {
