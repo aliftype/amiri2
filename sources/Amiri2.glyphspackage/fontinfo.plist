@@ -2095,6 +2095,7 @@ feature mark {
     pos beh-ar.init.BaaNonIsol' <0 0 2 0> dotabove-ar vabove-ar;
     pos beh-ar.init.BaaNonIsol' <0 0 59 0> twodotshorizontalbelow-ar dotabove-ar;
     pos beh-ar.init.BaaNonIsol' <0 0 124 0> twodotshorizontalbelow-ar threeabove-ar;
+    pos beh-ar.init.BaaNonIsol' <0 0 124 0> twodotshorizontalbelow-ar threedotsupabove-ar;
     pos beh-ar.init.BaaNonIsol' <0 0 114 0> twodotshorizontalbelow-ar twoabove-ar;
     pos beh-ar.init.BaaNonIsol' <0 0 114 0> twodotshorizontalbelow-ar vabove-ar;
     pos beh-ar.init.BaaNonIsol' <0 0 124 0> twodotshorizontalbelow-ar vinvertedabove-ar;
@@ -2104,6 +2105,7 @@ feature mark {
     pos beh-ar.init.BaaRaaIsol' <0 0 2 0> dotabove-ar vabove-ar;
     pos beh-ar.init.BaaRaaIsol' <0 0 58 0> twodotshorizontalbelow-ar dotabove-ar;
     pos beh-ar.init.BaaRaaIsol' <0 0 114 0> twodotshorizontalbelow-ar threeabove-ar;
+    pos beh-ar.init.BaaRaaIsol' <0 0 124 0> twodotshorizontalbelow-ar threedotsupabove-ar;
     pos beh-ar.init.BaaRaaIsol' <0 0 114 0> twodotshorizontalbelow-ar twoabove-ar;
     pos beh-ar.init.BaaRaaIsol' <0 0 114 0> twodotshorizontalbelow-ar vabove-ar;
     pos beh-ar.init.BaaRaaIsol' <0 0 124 0> twodotshorizontalbelow-ar vinvertedabove-ar;
