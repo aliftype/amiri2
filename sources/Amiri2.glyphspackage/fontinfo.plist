@@ -960,7 +960,7 @@ lookup LamHehX {
 } LamHehX;
 
 # [بت]
-@Ignore = [ain-ar.fina ain-ar.isol alef-ar.isol alef-ar.fina beh-ar.fina beh-ar.isol dal-ar.fina dal-ar.isol feh-ar.fina feh-ar.isol hah-ar.fina hah-ar.isol heh-ar.fina heh-ar.isol hehgoal-ar.fina ae-ar kaf-ar.fina kaf-ar.isol lam-ar.fina lam-ar.isol meem-ar.fina meem-ar.isol noon-ar.fina noon-ar.isol qaf-ar.fina qaf-ar.isol reh-ar.fina reh-ar.isol sad-ar.fina sad-ar.isol seen-ar.fina seen-ar.isol tah-ar.fina tah-ar.isol waw-ar.fina waw-ar.isol yeh-ar.fina yeh-ar.isol];
+@Ignore = [ain-ar.fina ain-ar.isol alef-ar.isol alef-ar.fina beh-ar.fina beh-ar.isol dal-ar.fina dal-ar.isol feh-ar.fina feh-ar.isol hah-ar.fina hah-ar.isol heh-ar.fina heh-ar.isol hehDoachashmee-ar.fina hehDoachashmee-ar.isol hehgoal-ar.fina highhamza-ar.isol ae-ar kaf-ar.fina kaf-ar.isol kafswash-ar.fina kafswash-ar.isol keheh-ar.fina keheh-ar.isol lam-ar.fina lam-ar.isol meem-ar.fina meem-ar.isol noon-ar.fina noon-ar.isol qaf-ar.fina qaf-ar.isol reh-ar.fina reh-ar.isol sad-ar.fina sad-ar.isol seen-ar.fina seen-ar.isol tah-ar.fina tah-ar.isol waw-ar.fina waw-ar.isol yeh-ar.fina yeh-ar.isol yehRohingya-ar.fina yehRohingya-ar.isol yehbarree-ar.fina yehbarree-ar.isol];
 # The teh marbuta is a heh with two dots.
 feature rlig {
     lookupflag UseMarkFilteringSet [twodotshorizontalabove-ar];
