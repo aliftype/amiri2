@@ -7,7 +7,15 @@ anchors = (
 name = "*TaaBelow";
 pos = (390,146);
 userData = {
-GPOS_Context = "* & twodotshorizontalbelow-ar";
+GPOS_Context = "* & twodotshorizontalcenter-ar";
+};
+},
+{
+name = "*TashkilBelow";
+pos = (405,-563);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotcenter @Marks.below]; * @dotcenter &;
+lookupflag UseMarkFilteringSet [@dotcenter @Marks.below]; * @dotcenter @dotcenter &";
 };
 },
 {
@@ -161,7 +169,15 @@ anchors = (
 name = "*TaaBelow";
 pos = (390,146);
 userData = {
-GPOS_Context = "* & twodotshorizontalbelow-ar";
+GPOS_Context = "* & twodotshorizontalcenter-ar";
+};
+},
+{
+name = "*TashkilBelow";
+pos = (405,-563);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotcenter @Marks.below]; * @dotcenter &;
+lookupflag UseMarkFilteringSet [@dotcenter @Marks.below]; * @dotcenter @dotcenter &";
 };
 },
 {

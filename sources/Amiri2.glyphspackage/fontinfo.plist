@@ -118,6 +118,56 @@ kasra-ar.small2";
 name = Tashkil.below;
 },
 {
+code = "dotcenter-ar
+dotcenter_threedotsdownbelow-ar
+twodotshorizontalcenter-ar
+twodotsverticalcenter-ar
+threedotsdowncenter-ar
+threedotsupcenter-ar
+fourdotscenter-ar
+fourcenter-ar
+tahcenter-ar
+vinvertedcenter-ar";
+name = dotcenter;
+},
+{
+code = "dotbelow-ar
+dotbelow_threedotsdownbelow-ar
+twodotshorizontalbelow-ar
+twodotsverticalbelow-ar
+threedotsdownbelow-ar
+threedotsupbelow-ar
+fourdotsbelow-ar
+fourbelow-ar
+tahbelow-ar
+vinvertedbelow-ar";
+name = dotbelow;
+},
+{
+code = "alefbelow-ar
+circlebelow-ar
+dotvowelbelow-ar
+hamzabelow-ar
+kasra-ar
+kasra-ar.small
+kasra-ar.small2
+kasraCurly-ar
+kasraDotbelow-ar
+kasrasmall-ar
+kasratan-ar
+kasratan-ar.small
+kasratanCurly-ar
+leftarrowheadbelow-ar
+meembelow-ar
+openkasratan-ar
+rightarrowheadbelow-ar
+toneloopbelow-ar
+toneonedotbelow-ar
+tonetwodotsbelow-ar
+wavyhamzabelow-ar";
+name = Marks.below;
+},
+{
 code = "reh-ar.fina
 reh-ar.isol
 waw-ar.fina
@@ -350,27 +400,27 @@ feature ccmp {
   
 	# Jeem family
 	sub hah-ar by hah-ar.isol;
-	sub jeem-ar by hah-ar.isol dotbelow-ar;
+	sub jeem-ar by hah-ar.isol dotcenter-ar;
 	sub khah-ar by hah-ar.isol dotabove-ar;
-	sub tcheh-ar by hah-ar.isol threedotsdownbelow-ar;
+	sub tcheh-ar by hah-ar.isol threedotsdowncenter-ar;
 	sub hahThreedotsabove-ar by hah-ar.isol threedotsupabove-ar;
 	sub hahHamzaabove-ar by hah-ar.isol hamzaabove-ar;
 	sub hahTwodotsverticalabove-ar by hah-ar.isol twodotsverticalabove-ar;
 	sub hahTwodotshorizontalabove-ar by hah-ar.isol twodotshorizontalabove-ar;
 	sub hahTahabove-ar by hah-ar.isol tahabove-ar.alt;
-	sub tcheheh-ar by hah-ar.isol fourdotsbelow-ar;
-	sub nyeh-ar by hah-ar.isol twodotshorizontalbelow-ar;
-	sub dyeh-ar by hah-ar.isol twodotsverticalbelow-ar;
-	sub hahThreedotsupbelow-ar by hah-ar.isol threedotsupbelow-ar;
-	sub hahTahbelow-ar by hah-ar.isol tahbelow-ar;
-	sub hahTahTwodotshorizontalabove-ar by hah-ar.isol tahbelow-ar twodotshorizontalbelow-ar;
-	sub hahFourbelow-ar by hah-ar.isol fourbelow-ar;
-	sub jeemTwodotsabove-ar by hah-ar.isol dotbelow-ar twodotshorizontalabove-ar;
-	sub jeemThreedotsabove-ar by hah-ar.isol dotbelow-ar threedotsupabove-ar;
-	sub tchehDotabove-ar by hah-ar.isol threedotsdownbelow-ar dotabove-ar;
-	sub tchehVabove-ar by hah-ar.isol threedotsdownbelow-ar vabove-ar;
-	sub jeemThreedotsbelow-ar by hah-ar.isol dotbelow_threedotsdownbelow-ar;
-	sub hahVinvertedbelow-ar by hah-ar.isol vinvertedbelow-ar;
+	sub tcheheh-ar by hah-ar.isol fourdotscenter-ar;
+	sub nyeh-ar by hah-ar.isol twodotshorizontalcenter-ar;
+	sub dyeh-ar by hah-ar.isol twodotsverticalcenter-ar;
+	sub hahThreedotsupbelow-ar by hah-ar.isol threedotsupcenter-ar;
+	sub hahTahbelow-ar by hah-ar.isol tahcenter-ar;
+	sub hahTahTwodotshorizontalabove-ar by hah-ar.isol tahcenter-ar twodotshorizontalcenter-ar;
+	sub hahFourbelow-ar by hah-ar.isol fourcenter-ar;
+	sub jeemTwodotsabove-ar by hah-ar.isol dotcenter-ar twodotshorizontalabove-ar;
+	sub jeemThreedotsabove-ar by hah-ar.isol dotcenter-ar threedotsupabove-ar;
+	sub tchehDotabove-ar by hah-ar.isol threedotsdowncenter-ar dotabove-ar;
+	sub tchehVabove-ar by hah-ar.isol threedotsdowncenter-ar vabove-ar;
+	sub jeemThreedotsbelow-ar by hah-ar.isol dotcenter_threedotsdownbelow-ar;
+	sub hahVinvertedbelow-ar by hah-ar.isol vinvertedcenter-ar;
 
 	# Dal family
 	sub dal-ar by dal-ar.isol;
@@ -596,7 +646,13 @@ feature isol {
 	sub ae-ar by heh-ar.isol;
 } isol;
 
+# The center marks are only for the isolated and final forms.
+lookup center_marks {
+	sub @dotcenter by @dotbelow;
+} center_marks;
+
 feature init {
+	lookup center_marks;
 	sub beh-ar.isol by beh-ar.init;
 	sub hah-ar.isol by hah-ar.init;
 	sub seen-ar.isol by seen-ar.init;
@@ -627,6 +683,7 @@ feature init {
 } init;
 
 feature medi {
+	lookup center_marks;
 	sub beh-ar.isol by beh-ar.medi;
 	#sub beh-ar.init.thin by beh-ar.medi.thin;
 	sub hah-ar.isol by hah-ar.medi;
@@ -977,7 +1034,7 @@ feature rlig {
 } rlig;
 
 # Letter marks, without the madda, the wasla and the small meem.
-@LetterMarks = [alefabove-ar.alt commaabove-ar dotabove-ar dotabove-ar.alt dotabove_threedotsupabove-ar dotbelow-ar dotbelow_threedotsdownbelow-ar doublestroke-ar fourabove-ar fourbelow-ar fourdotsabove-ar fourdotsbelow-ar gafsarkashabove-ar hamzaabove-ar hamzabelow-ar hamzabelow-ar.alt miniKeheh-ar noonabove-ar.alt ring-ar ring-ar.below stroke-ar tahabove-ar.alt tahbelow-ar tehabove-ar threeabove-ar threedotsdownabove-ar threedotsdownbelow-ar threedotshorizontalbelow-ar threedotsupabove-ar threedotsupbelow-ar twoabove-ar twodotshorizontalabove-ar twodotshorizontalbelow-ar twodotsverticalabove-ar twodotsverticalbelow-ar vabove-ar vbelow-ar vinvertedabove-ar vinvertedbelow-ar wavyhamzaabove-ar wavyhamzabelow-ar yeh.tail];
+@LetterMarks = [@dotcenter alefabove-ar.alt commaabove-ar dotabove-ar dotabove-ar.alt dotabove_threedotsupabove-ar dotbelow-ar dotbelow_threedotsdownbelow-ar doublestroke-ar fourabove-ar fourbelow-ar fourdotsabove-ar fourdotsbelow-ar gafsarkashabove-ar hamzaabove-ar hamzabelow-ar hamzabelow-ar.alt miniKeheh-ar noonabove-ar.alt ring-ar ring-ar.below stroke-ar tahabove-ar.alt tahbelow-ar tehabove-ar threeabove-ar threedotsdownabove-ar threedotsdownbelow-ar threedotshorizontalbelow-ar threedotsupabove-ar threedotsupbelow-ar twoabove-ar twodotshorizontalabove-ar twodotshorizontalbelow-ar twodotsverticalabove-ar twodotsverticalbelow-ar vabove-ar vbelow-ar vinvertedabove-ar vinvertedbelow-ar wavyhamzaabove-ar wavyhamzabelow-ar yeh.tail];
 
 feature rlig {
     lookupflag UseMarkFilteringSet @LetterMarks;
