@@ -8,15 +8,19 @@ name = TashkilTashkilAbove;
 pos = (0,732);
 },
 {
+name = "_#TashkilAboveDot";
+pos = (0,464);
+},
+{
 name = _MarkAbove;
 pos = (0,410);
 },
 {
-name = _TashkilAbove;
+name = _MarkDotAbove;
 pos = (0,464);
 },
 {
-name = _TashkilAboveDot;
+name = _TashkilAbove;
 pos = (0,464);
 },
 {
@@ -79,15 +83,19 @@ name = TashkilTashkilAbove;
 pos = (0,732);
 },
 {
+name = "_#TashkilAboveDot";
+pos = (0,464);
+},
+{
 name = _MarkAbove;
 pos = (0,410);
 },
 {
-name = _TashkilAbove;
+name = _MarkDotAbove;
 pos = (0,464);
 },
 {
-name = _TashkilAboveDot;
+name = _TashkilAbove;
 pos = (0,464);
 },
 {

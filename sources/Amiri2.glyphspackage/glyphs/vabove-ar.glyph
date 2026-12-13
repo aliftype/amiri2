@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*TashkilAboveDot";
+pos = (0,684);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotabove @mark_TashkilAboveDot]; [@NoRoom.above @LittleRoom.above @dotabove] * &";
+};
+},
+{
 name = TashkilTashkilAbove;
 pos = (0,732);
 },
@@ -74,6 +81,13 @@ width = 91;
 },
 {
 anchors = (
+{
+name = "*TashkilAboveDot";
+pos = (0,684);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotabove @mark_TashkilAboveDot]; [@NoRoom.above @LittleRoom.above @dotabove] * &";
+};
+},
 {
 name = TashkilTashkilAbove;
 pos = (0,732);

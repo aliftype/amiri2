@@ -4,11 +4,18 @@ layers = (
 {
 anchors = (
 {
-name = MarkDotAbove;
+name = "#TashkilAboveDot";
 pos = (-20,366);
 },
 {
-name = TashkilAboveDot;
+name = "*TashkilAboveDot";
+pos = (-20,317);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotabove @mark_TashkilAboveDot]; [@NoRoom.above @LittleRoom.above @dotabove beh-ar.init.BaaMemInit beh-ar.medi.BaaBaaHaaInit beh-ar.medi.LamBaaMemInit beh-ar.medi.SenBaaMemInit dal-ar.fina.LamDal dal-ar.isol hah-ar.fina.AboveHaaIsol hah-ar.init.HaaHaaInit hah-ar.init.HaaYaaIsol hah-ar.medi.2LamHaaHaaInit hah-ar.medi.BaaMemHaaInit hah-ar.medi.HaaHaaInit hah-ar.medi.LamLamHaaInit] * &";
+};
+},
+{
+name = MarkDotAbove;
 pos = (-20,366);
 },
 {
@@ -91,11 +98,18 @@ width = 136;
 {
 anchors = (
 {
-name = MarkDotAbove;
+name = "#TashkilAboveDot";
 pos = (-20,366);
 },
 {
-name = TashkilAboveDot;
+name = "*TashkilAboveDot";
+pos = (-20,317);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotabove @mark_TashkilAboveDot]; [@NoRoom.above @LittleRoom.above @dotabove beh-ar.init.BaaMemInit beh-ar.medi.BaaBaaHaaInit beh-ar.medi.LamBaaMemInit beh-ar.medi.SenBaaMemInit dal-ar.fina.LamDal dal-ar.isol hah-ar.fina.AboveHaaIsol hah-ar.init.HaaHaaInit hah-ar.init.HaaYaaIsol hah-ar.medi.2LamHaaHaaInit hah-ar.medi.BaaMemHaaInit hah-ar.medi.HaaHaaInit hah-ar.medi.LamLamHaaInit] * &";
+};
+},
+{
+name = MarkDotAbove;
 pos = (-20,366);
 },
 {

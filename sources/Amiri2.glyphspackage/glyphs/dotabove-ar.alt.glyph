@@ -4,7 +4,7 @@ layers = (
 {
 anchors = (
 {
-name = TashkilBelowDot;
+name = "#TashkilBelowDot";
 pos = (15,-68);
 },
 {
@@ -24,7 +24,7 @@ width = 65;
 {
 anchors = (
 {
-name = TashkilBelowDot;
+name = "#TashkilBelowDot";
 pos = (15,-68);
 },
 {

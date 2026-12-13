@@ -14,8 +14,8 @@ GPOS_Context = "* & twodotshorizontalcenter-ar";
 name = "*TashkilBelow";
 pos = (414,-556);
 userData = {
-GPOS_Context = "lookupflag UseMarkFilteringSet [@dotcenter @Marks.below]; * @dotcenter &;
-lookupflag UseMarkFilteringSet [@dotcenter @Marks.below]; * @dotcenter @dotcenter &";
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotcenter @mark_TashkilBelow]; * @dotcenter &;
+lookupflag UseMarkFilteringSet [@dotcenter @mark_TashkilBelow]; * @dotcenter @dotcenter &";
 };
 },
 {
@@ -108,8 +108,8 @@ GPOS_Context = "* & twodotshorizontalcenter-ar";
 name = "*TashkilBelow";
 pos = (414,-556);
 userData = {
-GPOS_Context = "lookupflag UseMarkFilteringSet [@dotcenter @Marks.below]; * @dotcenter &;
-lookupflag UseMarkFilteringSet [@dotcenter @Marks.below]; * @dotcenter @dotcenter &";
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotcenter @mark_TashkilBelow]; * @dotcenter &;
+lookupflag UseMarkFilteringSet [@dotcenter @mark_TashkilBelow]; * @dotcenter @dotcenter &";
 };
 },
 {

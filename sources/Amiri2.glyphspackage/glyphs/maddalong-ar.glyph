@@ -16,6 +16,10 @@ name = _TashkilAbove.alef;
 pos = (0,635);
 },
 {
+name = _TashkilAboveDot;
+pos = (0,810);
+},
+{
 name = _TashkilTashkilAbove;
 pos = (0,810);
 },
@@ -72,6 +76,10 @@ pos = (0,810);
 {
 name = _TashkilAbove.alef;
 pos = (0,635);
+},
+{
+name = _TashkilAboveDot;
+pos = (0,810);
 },
 {
 name = _TashkilTashkilAbove;
