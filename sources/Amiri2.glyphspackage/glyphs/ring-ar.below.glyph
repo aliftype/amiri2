@@ -5,8 +5,15 @@ layers = (
 {
 anchors = (
 {
-name = TashkilBelowDot;
+name = "#TashkilBelowDot";
 pos = (0,-195);
+},
+{
+name = "*TashkilBelowDot";
+pos = (0,-195);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; [noon-ar.fina reh-ar.fina.MemRaaIsol reh-ar.fina.PostTooth reh-ar.isol] * &";
+};
 },
 {
 name = _RingBelow;
@@ -69,8 +76,15 @@ width = 70;
 {
 anchors = (
 {
-name = TashkilBelowDot;
+name = "#TashkilBelowDot";
 pos = (0,-195);
+},
+{
+name = "*TashkilBelowDot";
+pos = (0,-195);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; [noon-ar.fina reh-ar.fina.MemRaaIsol reh-ar.fina.PostTooth reh-ar.isol] * &";
+};
 },
 {
 name = _RingBelow;

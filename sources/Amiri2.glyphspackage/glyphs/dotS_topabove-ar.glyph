@@ -16,6 +16,10 @@ name = _TashkilAbove;
 pos = (109,801);
 },
 {
+name = _TashkilAboveDot;
+pos = (109,801);
+},
+{
 name = _TashkilTashkilAbove;
 pos = (111,801);
 }
@@ -66,6 +70,10 @@ pos = (111,801);
 },
 {
 name = _TashkilAbove;
+pos = (109,801);
+},
+{
+name = _TashkilAboveDot;
 pos = (109,801);
 },
 {

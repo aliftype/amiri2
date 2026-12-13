@@ -28,6 +28,10 @@ name = _TashkilAbove.alef;
 pos = (193,801);
 },
 {
+name = _TashkilAboveDot;
+pos = (193,801);
+},
+{
 name = _TashkilTashkilAbove;
 pos = (195,867);
 }
@@ -85,6 +89,10 @@ pos = (193,801);
 },
 {
 name = _TashkilAbove.alef;
+pos = (193,801);
+},
+{
+name = _TashkilAboveDot;
 pos = (193,801);
 },
 {

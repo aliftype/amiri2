@@ -1,2 +1,3 @@
 fontmake
 alifTools[shaping,sample,filters]
+ufo2ft @ git+https://github.com/aliftype/ufo2ft@contextual-mkmk

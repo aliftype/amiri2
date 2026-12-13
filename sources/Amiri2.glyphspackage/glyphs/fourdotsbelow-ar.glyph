@@ -4,8 +4,16 @@ layers = (
 {
 anchors = (
 {
-name = TashkilBelowDot;
+name = "#TashkilBelowDot";
 pos = (0,-93);
+},
+{
+name = "*TashkilBelowDot";
+pos = (0,-44);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; [@NoRoom.below @LittleRoom.below] * &;
+lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; hah-ar.init * & beh-ar.medi.YaaBari";
+};
 },
 {
 name = _TwoDotsBelow;
@@ -28,8 +36,16 @@ width = 115;
 {
 anchors = (
 {
-name = TashkilBelowDot;
+name = "#TashkilBelowDot";
 pos = (0,-93);
+},
+{
+name = "*TashkilBelowDot";
+pos = (0,-44);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; [@NoRoom.below @LittleRoom.below] * &;
+lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; hah-ar.init * & beh-ar.medi.YaaBari";
+};
 },
 {
 name = _TwoDotsBelow;
