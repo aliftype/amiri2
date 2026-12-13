@@ -25,6 +25,13 @@ GPOS_Context = "lookupflag UseMarkFilteringSet @mark_TaaBelow; * & beh-ar.medi.Y
 };
 },
 {
+name = "*TashkilBelow.YaaBari";
+pos = (303,-493);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_DotBelow @mark_TwoDotsBelow @mark_TashkilBelow]; * [@mark_DotBelow @mark_TwoDotsBelow] & beh-ar.medi.YaaBari";
+};
+},
+{
 name = "*TwoDotsBelow.YaaBari";
 pos = (249,-381);
 userData = {
@@ -164,6 +171,13 @@ name = "*TaaBelow.YaaBari";
 pos = (302,-381);
 userData = {
 GPOS_Context = "lookupflag UseMarkFilteringSet @mark_TaaBelow; * & beh-ar.medi.YaaBari";
+};
+},
+{
+name = "*TashkilBelow.YaaBari";
+pos = (303,-493);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_DotBelow @mark_TwoDotsBelow @mark_TashkilBelow]; * [@mark_DotBelow @mark_TwoDotsBelow] & beh-ar.medi.YaaBari";
 };
 },
 {

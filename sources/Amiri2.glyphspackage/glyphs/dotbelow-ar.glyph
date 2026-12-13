@@ -11,8 +11,7 @@ pos = (15,-68);
 name = "*TashkilBelowDot";
 pos = (15,-19);
 userData = {
-GPOS_Context = "lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; @NoRoom.below * &;
-lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; hah-ar.init * & beh-ar.medi.YaaBari";
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; @NoRoom.below * &";
 };
 },
 {
@@ -39,8 +38,7 @@ pos = (15,-68);
 name = "*TashkilBelowDot";
 pos = (15,-19);
 userData = {
-GPOS_Context = "lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; @NoRoom.below * &;
-lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; hah-ar.init * & beh-ar.medi.YaaBari";
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; @NoRoom.below * &";
 };
 },
 {

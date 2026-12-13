@@ -4,8 +4,22 @@ layers = (
 {
 anchors = (
 {
+name = "*TashkilBelow";
+pos = (158,-327);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_DotBelow @mark_TashkilBelow]; * @mark_DotBelow &";
+};
+},
+{
+name = "*TashkilBelow.twodots";
+pos = (208,-327);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_TwoDotsBelow @mark_TashkilBelow]; * @mark_TwoDotsBelow &";
+};
+},
+{
 name = DigitBelow;
-pos = (78,-137);
+pos = (168,-137);
 },
 {
 name = DotAbove;
@@ -14,6 +28,10 @@ pos = (39,591);
 {
 name = DotBelow;
 pos = (158,-137);
+},
+{
+name = DotBelow.twodotsvertical;
+pos = (148,-137);
 },
 {
 name = HamzaAbove;
@@ -29,7 +47,7 @@ pos = (39,591);
 },
 {
 name = TaaBelow;
-pos = (78,59);
+pos = (208,58);
 },
 {
 name = TashkilAbove;
@@ -116,8 +134,22 @@ width = 69;
 {
 anchors = (
 {
+name = "*TashkilBelow";
+pos = (158,-327);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_DotBelow @mark_TashkilBelow]; * @mark_DotBelow &";
+};
+},
+{
+name = "*TashkilBelow.twodots";
+pos = (208,-327);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_TwoDotsBelow @mark_TashkilBelow]; * @mark_TwoDotsBelow &";
+};
+},
+{
 name = DigitBelow;
-pos = (78,-137);
+pos = (168,-137);
 },
 {
 name = DotAbove;
@@ -126,6 +158,10 @@ pos = (39,591);
 {
 name = DotBelow;
 pos = (158,-137);
+},
+{
+name = DotBelow.twodotsvertical;
+pos = (148,-137);
 },
 {
 name = HamzaAbove;
@@ -141,7 +177,7 @@ pos = (39,591);
 },
 {
 name = TaaBelow;
-pos = (78,59);
+pos = (208,58);
 },
 {
 name = TashkilAbove;
