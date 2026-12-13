@@ -4,8 +4,15 @@ layers = (
 {
 anchors = (
 {
-name = TashkilAboveDot;
+name = "#TashkilAboveDot";
 pos = (0,464);
+},
+{
+name = "*TashkilAboveDot";
+pos = (0,415);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotabove @mark_TashkilAboveDot]; [@NoRoom.above @LittleRoom.above] * &";
+};
 },
 {
 name = _DigitAbove;
@@ -26,8 +33,15 @@ width = 116;
 {
 anchors = (
 {
-name = TashkilAboveDot;
+name = "#TashkilAboveDot";
 pos = (0,464);
+},
+{
+name = "*TashkilAboveDot";
+pos = (0,415);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@dotabove @mark_TashkilAboveDot]; [@NoRoom.above @LittleRoom.above] * &";
+};
 },
 {
 name = _DigitAbove;
