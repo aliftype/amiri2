@@ -1,0 +1,97 @@
+{
+category = Letter;
+direction = RTL;
+glyphname = "loopedzain-math";
+layers = (
+{
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+closed = 1;
+nodes = (
+(376,679,ls),
+(378,682,o),
+(378,684,o),
+(375,687,cs),
+(354,706,o),
+(330,720,o),
+(304,729,cs),
+(300,730,o),
+(298,730,o),
+(296,727,cs),
+(247,654,ls),
+(245,652,o),
+(246,650,o),
+(249,648,cs),
+(291,623,o),
+(314,608,o),
+(319,604,cs),
+(324,600,o),
+(327,600,o),
+(329,603,cs)
+);
+},
+{
+alignment = -1;
+ref = "loopedreh-math";
+}
+);
+width = 556;
+},
+{
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+closed = 1;
+nodes = (
+(376,679,ls),
+(378,682,o),
+(378,684,o),
+(375,687,cs),
+(354,706,o),
+(330,720,o),
+(304,729,cs),
+(300,730,o),
+(298,730,o),
+(296,727,cs),
+(247,654,ls),
+(245,652,o),
+(246,650,o),
+(249,648,cs),
+(291,623,o),
+(314,608,o),
+(319,604,cs),
+(324,600,o),
+(327,600,o),
+(329,603,cs)
+);
+},
+{
+alignment = -1;
+ref = "loopedreh-math";
+}
+);
+width = 556;
+},
+{
+associatedMasterId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+layerId = "C42502E1-29DE-43D3-866A-4BA0B87E8207";
+name = "14 Dec 26 at 18:46";
+shapes = (
+{
+alignment = -1;
+pos = (312,600);
+ref = "dotabove-ar";
+},
+{
+alignment = -1;
+ref = "loopedreh-math";
+}
+);
+width = 556;
+}
+);
+script = arabic;
+subCategory = "Math, Looped";
+unicode = 126598;
+}
