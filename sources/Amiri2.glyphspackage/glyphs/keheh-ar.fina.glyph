@@ -4,6 +4,13 @@ layers = (
 {
 anchors = (
 {
+name = "*TashkilBelow";
+pos = (480,-327);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [twodotshorizontalbelow-ar twodotsverticalbelow-ar @mark_TashkilBelow]; * [twodotshorizontalbelow-ar twodotsverticalbelow-ar] &";
+};
+},
+{
 name = "*TwoDotsAbove";
 pos = (488,708);
 userData = {
@@ -143,6 +150,13 @@ width = 1132;
 },
 {
 anchors = (
+{
+name = "*TashkilBelow";
+pos = (480,-327);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [twodotshorizontalbelow-ar twodotsverticalbelow-ar @mark_TashkilBelow]; * [twodotshorizontalbelow-ar twodotsverticalbelow-ar] &";
+};
+},
 {
 name = "*TwoDotsAbove";
 pos = (488,708);
