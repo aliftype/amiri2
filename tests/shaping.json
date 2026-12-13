@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "a34432ba0d930fdd3d2d6a8dbc1e665a9081386b"
+    "Amiri2.ttf": "7f9d2b731a41f2f9bfe27e56c9c789c338ac5ae7"
   },
   "tests": [
     {
@@ -22189,6 +22189,64 @@
       "only": "Amiri2.ttf",
       "input": "ړِ",
       "expectation": "kasra-ar=0@-166,-41+0|ring-ar.below=0@95,-173+0|reh-ar.isol=0+399",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "گَے",
+      "expectation": "yehbarree-ar.fina.PostAscender=2+368|fatha-ar=0@-208,273+0|gafsarkashabove-ar.alt2=0@77,968+0|kaf-ar.init.YaaBari=0+791"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "گَے",
+      "expectation": "yehbarree-ar.fina.PostAscender=2+368|fatha-ar=0@-208,273+0|gafsarkashabove-ar.alt2=0@77,968+0|kaf-ar.init.YaaBari=0+791",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "گَے",
+      "expectation": "yehbarree-ar.fina.PostAscender=2+368|fatha-ar=0@-208,273+0|gafsarkashabove-ar.alt2=0@77,968+0|kaf-ar.init.YaaBari=0+791",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "گَے",
+      "expectation": "yehbarree-ar.fina.PostAscender=2+368|fatha-ar=0@-208,273+0|gafsarkashabove-ar.alt2=0@77,968+0|kaf-ar.init.YaaBari=0+791",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ڳِ",
+      "expectation": "kasra-ar=0@219,0+0|twodotsverticalbelow-ar=0@454,-202+0|gafsarkashabove-ar=0@923,664+0|keheh-ar.isol=0+1202"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ڳِ",
+      "expectation": "kasra-ar=0@219,0+0|twodotsverticalbelow-ar=0@454,-202+0|gafsarkashabove-ar=0@923,664+0|keheh-ar.isol=0+1202",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ڳِ",
+      "expectation": "kasra-ar=0@219,0+0|twodotsverticalbelow-ar=0@454,-202+0|gafsarkashabove-ar=0@923,664+0|keheh-ar.isol=0+1202",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ڳِ",
+      "expectation": "kasra-ar=0@219,0+0|twodotsverticalbelow-ar=0@454,-202+0|gafsarkashabove-ar=0@923,664+0|keheh-ar.isol=0+1202",
       "variations": {
         "wght": 700.0
       }
