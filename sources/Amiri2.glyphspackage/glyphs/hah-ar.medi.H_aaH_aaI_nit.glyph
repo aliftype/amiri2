@@ -4,6 +4,20 @@ layers = (
 {
 anchors = (
 {
+name = "*TashkilBelow";
+pos = (216,-327);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_DotBelow @mark_TashkilBelow]; * @mark_DotBelow &";
+};
+},
+{
+name = "*TashkilBelow.twodots";
+pos = (230,-327);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_TwoDotsBelow @mark_TashkilBelow]; * @mark_TwoDotsBelow &";
+};
+},
+{
 name = DigitBelow;
 pos = (201,-137);
 },
@@ -63,6 +77,20 @@ width = 55;
 },
 {
 anchors = (
+{
+name = "*TashkilBelow";
+pos = (216,-327);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_DotBelow @mark_TashkilBelow]; * @mark_DotBelow &";
+};
+},
+{
+name = "*TashkilBelow.twodots";
+pos = (230,-327);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_TwoDotsBelow @mark_TashkilBelow]; * @mark_TwoDotsBelow &";
+};
+},
 {
 name = DigitBelow;
 pos = (201,-137);
