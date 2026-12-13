@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "9ecbaeb4d6838545af44f4d2d87da025a947ac04"
+    "Amiri2.ttf": "c71be1c7ba56b2fdb7005def7845227be19dba14"
   },
   "tests": [
     {
@@ -22624,6 +22624,64 @@
       "only": "Amiri2.ttf",
       "input": "ݯِبے",
       "expectation": "yehbarree-ar.fina.PostToothFina=3+312|dotbelow-ar=2@24,-449+0|beh-ar.medi.YaaBari=2+205|kasra-ar=0@86,-641+0|twodotshorizontalbelow-ar=0@337,-875+0|tahbelow-ar=0@322,-747+0|hah-ar.init=0+655",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݽَ",
+      "expectation": "fatha-ar=0@461,0+0|fourabove-ar=0@748,351+0|seen-ar.isol=0+992"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݽَ",
+      "expectation": "fatha-ar=0@461,0+0|fourabove-ar=0@748,351+0|seen-ar.isol=0+992",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݽَ",
+      "expectation": "fatha-ar=0@461,0+0|fourabove-ar=0@748,351+0|seen-ar.isol=0+992",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݽَ",
+      "expectation": "fatha-ar=0@461,0+0|fourabove-ar=0@748,351+0|seen-ar.isol=0+992",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݽَح",
+      "expectation": "hah-ar.fina.AboveHaaIsol=2+104|fatha-ar=0@158,62+0|fourabove-ar=0@429,448+0|seen-ar.init.AboveHaa=0@0,2+671"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݽَح",
+      "expectation": "hah-ar.fina.AboveHaaIsol=2+104|fatha-ar=0@158,62+0|fourabove-ar=0@429,448+0|seen-ar.init.AboveHaa=0@0,2+671",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݽَح",
+      "expectation": "hah-ar.fina.AboveHaaIsol=2+104|fatha-ar=0@158,62+0|fourabove-ar=0@429,448+0|seen-ar.init.AboveHaa=0@0,2+671",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ݽَح",
+      "expectation": "hah-ar.fina.AboveHaaIsol=2+104|fatha-ar=0@158,62+0|fourabove-ar=0@429,448+0|seen-ar.init.AboveHaa=0@0,2+671",
       "variations": {
         "wght": 700.0
       }
