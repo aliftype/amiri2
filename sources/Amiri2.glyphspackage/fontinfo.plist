@@ -93,6 +93,9 @@ hahabove-ar
 meemStopabove-ar
 maddalong-ar
 noonabove-ar
+noonKasraabove-ar
+noonFathaabove-ar
+noonDammaabove-ar
 rhombusStopabove-ar
 dotStopabove-ar
 openfathatan-ar
@@ -113,6 +116,10 @@ kasra-ar
 dotvowelbelow-ar
 rhombusStopbelow-ar
 meembelow-ar
+noonKasrabelow-ar
+noonFathabelow-ar
+noonDammabelow-ar
+noonbelow-ar
 openkasratan-ar
 kasra-ar.small2";
 name = Tashkil.below;
@@ -2240,6 +2247,10 @@ lookup KasraAynFina {
     sub kasra-ar by kasra-ar kashida-ar.2;
     sub openkasratan-ar by openkasratan-ar kashida-ar.2;
     sub meembelow-ar by meembelow-ar kashida-ar.3;
+    sub noonKasrabelow-ar by noonKasrabelow-ar kashida-ar.3;
+    sub noonFathabelow-ar by noonFathabelow-ar kashida-ar.3;
+    sub noonDammabelow-ar by noonDammabelow-ar kashida-ar.3;
+    sub noonbelow-ar by noonbelow-ar kashida-ar.3;
 } KasraAynFina;
 
 # and final ح
@@ -2249,6 +2260,10 @@ lookup KasraHaaFina {
     sub kasra-ar by kasra-ar kashida-ar.1;
     sub openkasratan-ar by openkasratan-ar kashida-ar.1;
     sub meembelow-ar by meembelow-ar kashida-ar.2;
+    sub noonKasrabelow-ar by noonKasrabelow-ar kashida-ar.2;
+    sub noonFathabelow-ar by noonFathabelow-ar kashida-ar.2;
+    sub noonDammabelow-ar by noonDammabelow-ar kashida-ar.2;
+    sub noonbelow-ar by noonbelow-ar kashida-ar.2;
 } KasraHaaFina;
 
 feature rlig {
