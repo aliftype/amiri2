@@ -1,0 +1,68 @@
+{
+category = Mark;
+color = 0;
+glyphname = "sukunovalbelow-ar";
+layers = (
+{
+anchors = (
+{
+name = _MarkBelow;
+pos = (182,-312);
+},
+{
+name = _TashkilBelow;
+pos = (182,-327);
+},
+{
+name = _TashkilBelowDot;
+pos = (182,-327);
+},
+{
+name = _TashkilTashkilBelow;
+pos = (73,-196);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+alignment = -1;
+pos = (0,-1435);
+ref = "sukunoval-ar";
+}
+);
+width = 256;
+},
+{
+anchors = (
+{
+name = _MarkBelow;
+pos = (182,-312);
+},
+{
+name = _TashkilBelow;
+pos = (182,-327);
+},
+{
+name = _TashkilBelowDot;
+pos = (182,-327);
+},
+{
+name = _TashkilTashkilBelow;
+pos = (73,-196);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+alignment = -1;
+pos = (0,-1435);
+ref = "sukunoval-ar";
+}
+);
+width = 256;
+}
+);
+script = arabic;
+subCategory = Nonspacing;
+unicode = 69360;
+}

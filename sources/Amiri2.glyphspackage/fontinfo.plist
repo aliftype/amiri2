@@ -120,6 +120,10 @@ noonKasrabelow-ar
 noonFathabelow-ar
 noonDammabelow-ar
 noonbelow-ar
+dammaturnedbelow-ar
+sukunbelow-ar
+sukunovalbelow-ar
+wawBelow-ar
 openkasratan-ar
 kasra-ar.small2";
 name = Tashkil.below;
@@ -2251,6 +2255,10 @@ lookup KasraAynFina {
     sub noonFathabelow-ar by noonFathabelow-ar kashida-ar.3;
     sub noonDammabelow-ar by noonDammabelow-ar kashida-ar.3;
     sub noonbelow-ar by noonbelow-ar kashida-ar.3;
+    sub dammaturnedbelow-ar by dammaturnedbelow-ar kashida-ar.2;
+    sub sukunbelow-ar by sukunbelow-ar kashida-ar.2;
+    sub sukunovalbelow-ar by sukunovalbelow-ar kashida-ar.2;
+    sub wawBelow-ar by wawBelow-ar kashida-ar.2;
 } KasraAynFina;
 
 # and final ح
@@ -2264,6 +2272,10 @@ lookup KasraHaaFina {
     sub noonFathabelow-ar by noonFathabelow-ar kashida-ar.2;
     sub noonDammabelow-ar by noonDammabelow-ar kashida-ar.2;
     sub noonbelow-ar by noonbelow-ar kashida-ar.2;
+    sub dammaturnedbelow-ar by dammaturnedbelow-ar kashida-ar.1;
+    sub sukunbelow-ar by sukunbelow-ar kashida-ar.1;
+    sub sukunovalbelow-ar by sukunovalbelow-ar kashida-ar.1;
+    sub wawBelow-ar by wawBelow-ar kashida-ar.1;
 } KasraHaaFina;
 
 feature rlig {
