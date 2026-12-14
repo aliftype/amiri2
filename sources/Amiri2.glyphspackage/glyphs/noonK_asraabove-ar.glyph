@@ -1,0 +1,83 @@
+{
+color = 0;
+glyphname = "noonKasraabove-ar";
+layers = (
+{
+anchors = (
+{
+name = _MarkAbove;
+pos = (141,801);
+},
+{
+name = _TashkilAbove;
+pos = (142,801);
+},
+{
+name = _TashkilAboveDot;
+pos = (142,801);
+},
+{
+name = _TashkilTashkilAbove;
+pos = (295,914);
+},
+{
+name = _TashkilTashkilAbove2;
+pos = (295,914);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+alignment = -1;
+pos = (0,194);
+ref = "noonabove-ar";
+},
+{
+alignment = -1;
+pos = (127,1169);
+ref = "kasra-ar.small";
+}
+);
+width = 277;
+},
+{
+anchors = (
+{
+name = _MarkAbove;
+pos = (141,801);
+},
+{
+name = _TashkilAbove;
+pos = (142,801);
+},
+{
+name = _TashkilAboveDot;
+pos = (142,801);
+},
+{
+name = _TashkilTashkilAbove;
+pos = (295,914);
+},
+{
+name = _TashkilTashkilAbove2;
+pos = (295,914);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+alignment = -1;
+pos = (0,194);
+ref = "noonabove-ar";
+},
+{
+alignment = -1;
+pos = (127,1169);
+ref = "kasra-ar.small";
+}
+);
+width = 277;
+}
+);
+unicode = 2264;
+}
