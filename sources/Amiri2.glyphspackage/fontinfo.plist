@@ -629,6 +629,7 @@ feature ccmp {
 	sub dalFourdots-ar by dal-ar.isol fourdotsabove-ar;
 	sub dalVinvertedabove-ar by dal-ar.isol vinvertedabove-ar;
 	sub dalTwodotsverticalbelowTah-ar by dal-ar.isol tahabove-ar.alt twodotsverticalbelow-ar;
+	sub dalTwodotsverticalbelow-ar by dal-ar.isol twodotsverticalbelow-ar;
 	sub dalVinvertedbelow-ar by dal-ar.isol vinvertedbelow-ar;
 	sub dalThreedotsbelow-ar by dal-ar.isol threedotsdownbelow-ar;
 
@@ -680,6 +681,7 @@ feature ccmp {
 	sub tahTwodotsabove-ar by tah-ar.isol twodotshorizontalabove-ar;
 	sub tahDotbelow-ar by tah-ar.isol dotbelow-ar;
 	sub tahThreedotsbelow-ar by tah-ar.isol threedotsdownbelow-ar;
+	sub tahTwodotsverticalbelow-ar by tah-ar.isol twodotsverticalbelow-ar;
 
 	# Ain family
 	sub ain-ar by ain-ar.isol;
@@ -717,6 +719,7 @@ feature ccmp {
 	sub kafDotabove-ar by kaf-ar dotabove-ar;
 	sub kafTwodotshorizontalabove-ar by kaf-ar twodotshorizontalabove-ar;
 	sub kafDotbelow-ar by kaf-ar dotbelow-ar;
+	sub kafTwodotsverticalbelow-ar by kaf-ar twodotsverticalbelow-ar;
 	sub kafRing-ar by keheh-ar.isol ring-ar.below;
 	sub gaf-ar by keheh-ar.isol gafsarkashabove-ar;
 	sub keheh-ar by keheh-ar.isol;
@@ -803,6 +806,7 @@ feature ccmp {
 	sub yehFarsiFourbelow-ar by yeh-ar.isol fourbelow-ar;
 	sub e-ar by yeh-ar.isol twodotsverticalbelow-ar;
 	sub yehThreedotsbelow-ar by yeh-ar.isol threedotsdownbelow-ar;
+	sub yehFourdotsbelow-ar by yeh-ar.isol fourdotsbelow-ar;
 	sub yehTwodotsbelowHamzaabove-ar by yeh-ar.isol twodotshorizontalbelow-ar hamzaabove-ar;
 	sub yehTwodotsbelowDotabove-ar by yeh-ar.isol twodotshorizontalbelow-ar dotabove-ar;
 	sub yehTail-ar by yeh-ar.isol yeh.tail;
