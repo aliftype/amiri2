@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "d79b8a254a739ec69787716e416bd7fffecfe4da"
+    "Amiri2.ttf": "ae9d7dbd01b25e72275ba06dc68588297b49e427"
   },
   "tests": [
     {
@@ -23900,6 +23900,35 @@
       "only": "Amiri2.ttf",
       "input": "ط࣓ح",
       "expectation": "hah-ar.fina=2+639|kashida-ar.1=0+186|wawBelow-ar=0@88,0+0|tah-ar.init=0+567",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "بؚک",
+      "expectation": "keheh-ar.fina=2+1132|kasrasmall-ar=0@-178,0+0|dotbelow-ar=0@83,-239+0|beh-ar.init=0+190"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "بؚک",
+      "expectation": "keheh-ar.fina=2+1132|kasrasmall-ar=0@-178,0+0|dotbelow-ar=0@83,-239+0|beh-ar.init=0+190",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "بؚک",
+      "expectation": "keheh-ar.fina=2+1132|kasrasmall-ar=0@-178,0+0|dotbelow-ar=0@83,-239+0|beh-ar.init=0+190",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "بؚک",
+      "expectation": "keheh-ar.fina=2+1132|kasrasmall-ar=0@-178,0+0|dotbelow-ar=0@83,-239+0|beh-ar.init=0+190",
       "variations": {
         "wght": 700.0
       }
