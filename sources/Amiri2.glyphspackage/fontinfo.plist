@@ -73,7 +73,6 @@ name = Digits.medium;
 {
 code = "fathasmall-ar
 dammasmall-ar
-kasrasmall-ar
 fathatan-ar
 dammatan-ar
 fatha-ar
@@ -111,7 +110,8 @@ dammatan-ar.small";
 name = Tashkil.above;
 },
 {
-code = "kasratan-ar
+code = "kasrasmall-ar
+kasratan-ar
 kasra-ar
 dotvowelbelow-ar
 rhombusStopbelow-ar
