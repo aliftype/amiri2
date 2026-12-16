@@ -1,0 +1,51 @@
+{
+color = 0;
+glyphname = "rounddotbaseline-ar";
+layers = (
+{
+anchors = (
+{
+name = TashkilAbove;
+pos = (106,164);
+},
+{
+name = TashkilBelow;
+pos = (106,-61);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+alignment = -1;
+pos = (46,-442);
+ref = "dotStopabove-ar";
+scale = (0.55,0.55);
+}
+);
+width = 212;
+},
+{
+anchors = (
+{
+name = TashkilAbove;
+pos = (106,164);
+},
+{
+name = TashkilBelow;
+pos = (106,-61);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+alignment = -1;
+pos = (46,-442);
+ref = "dotStopabove-ar";
+scale = (0.55,0.55);
+}
+);
+width = 212;
+}
+);
+unicode = 2183;
+}
