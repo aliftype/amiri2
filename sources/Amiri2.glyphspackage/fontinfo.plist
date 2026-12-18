@@ -1438,15 +1438,20 @@ lookup HighBaa {
     sub beh-ar.medi by beh-ar.medi.high;
 } HighBaa;
 
+@BaaCrown = [behCrown-ar pehCrown-ar tehCrown-ar thehCrown-ar noonCrown-ar yehCrown-ar];
+@SenCrown = [seenCrown-ar sheenCrown-ar sadCrown-ar dadCrown-ar];
+
 feature rlig {
     lookupflag IgnoreMarks;
     # hack to prevent double high baa in سببس and likes
-    sub [seen-ar.init seen-ar.medi]' [beh-ar.medi]' [beh-ar.medi]' lookup HighBaa [seen-ar.medi seen-ar.fina]';
+    sub [seen-ar.init seen-ar.medi @SenCrown]' [beh-ar.medi]' [beh-ar.medi]' lookup HighBaa [seen-ar.medi seen-ar.fina]';
     # جرينتش
     sub [beh-ar.init]' lookup BaaBaa [beh-ar.medi]' lookup BaaBaa [beh-ar.medi]' lookup HighBaa [seen-ar.fina seen-ar.medi seen-ar.medi.PreYaa];
-    sub [beh-ar.medi sad-ar.init sad-ar.medi seen-ar.init seen-ar.medi beh-ar.medi.BaaBaaInit] [beh-ar.medi]' lookup HighBaa [beh-ar.fina beh-ar.medi seen-ar.fina beh-ar.medi.BaaHehMedi seen-ar.medi seen-ar.medi.PreYaa];
+    # The crown letters have no BaaBaa form.
+    sub @BaaCrown' [beh-ar.medi]' [beh-ar.medi]' lookup HighBaa [seen-ar.fina seen-ar.medi seen-ar.medi.PreYaa];
+    sub [beh-ar.medi sad-ar.init sad-ar.medi seen-ar.init seen-ar.medi beh-ar.medi.BaaBaaInit @SenCrown] [beh-ar.medi]' lookup HighBaa [beh-ar.fina beh-ar.medi seen-ar.fina beh-ar.medi.BaaHehMedi seen-ar.medi seen-ar.medi.PreYaa];
     sub [beh-ar.medi]' lookup HighBaa [seen-ar.fina seen-ar.medi seen-ar.medi.PreYaa];
-    sub [beh-ar.init]' lookup HighBaa [beh-ar.medi]' lookup HighBaa [beh-ar.medi beh-ar.fina seen-ar.medi seen-ar.fina];
+    sub [beh-ar.init @BaaCrown]' lookup HighBaa [beh-ar.medi]' lookup HighBaa [beh-ar.medi beh-ar.fina seen-ar.medi seen-ar.fina];
 } rlig;
 
 lookup BaaHeh {
