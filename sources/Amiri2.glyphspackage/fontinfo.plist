@@ -576,6 +576,9 @@ feature ccmp {
 	sub alefWasla-ar by alef-ar.isol wasla-ar;
 	sub alefTwoabove-ar by alef-ar.isol twoabove-ar;
 	sub alefThreeabove-ar by alef-ar.isol threeabove-ar;
+	sub alefDotabove-ar by alef-ar.isol dotabove-ar;
+	sub alefRightmiddlestroke-ar by alef-ar.isol stroke-ar.right;
+	sub alefLeftmiddlestroke-ar by alef-ar.isol stroke-ar.left;
 
 	# Beh family
 	sub behDotless-ar by beh-ar.isol;
@@ -805,7 +808,7 @@ feature ccmp {
 	sub ve-ar by waw-ar.isol threedotsupabove-ar;
 	sub wawTwoabove-ar by waw-ar.isol twoabove-ar;
 	sub wawThreeAbove-ar by waw-ar.isol threeabove-ar;
-	#sub wawDotcenter-ar by waw-ar.isol dotcenter-ar;
+	sub wawDotcenter-ar by waw-ar.isol dotcenter-ar;
 
 	# Yeh family
 	sub alefMaksura-ar by yeh-ar.isol;
@@ -1246,7 +1249,7 @@ feature rlig {
 } rlig;
 
 # Letter marks, without the madda, the wasla and the small meem.
-@LetterMarks = [@dotcenter alefabove-ar.alt commaabove-ar dotabove-ar dotabove-ar.alt dotabove_threedotsupabove-ar dotbelow-ar dotbelow_threedotsdownbelow-ar doublestroke-ar fourabove-ar fourbelow-ar fourdotsabove-ar fourdotsbelow-ar gafsarkashabove-ar hamzaabove-ar hamzabelow-ar hamzabelow-ar.alt miniKeheh-ar noonabove-ar.alt ring-ar ring-ar.below stroke-ar tahabove-ar.alt tahbelow-ar tehabove-ar threeabove-ar threedotsdownabove-ar threedotsdownbelow-ar threedotshorizontalbelow-ar threedotsupabove-ar threedotsupbelow-ar twoabove-ar twodotshorizontalabove-ar twodotshorizontalbelow-ar twodotsverticalabove-ar twodotsverticalbelow-ar vabove-ar vbelow-ar vinvertedabove-ar vinvertedbelow-ar wavyhamzaabove-ar wavyhamzabelow-ar yeh.tail];
+@LetterMarks = [@dotcenter alefabove-ar.alt commaabove-ar dotabove-ar dotabove-ar.alt dotabove_threedotsupabove-ar dotbelow-ar dotbelow_threedotsdownbelow-ar doublestroke-ar fourabove-ar fourbelow-ar fourdotsabove-ar fourdotsbelow-ar gafsarkashabove-ar hamzaabove-ar hamzabelow-ar hamzabelow-ar.alt miniKeheh-ar noonabove-ar.alt ring-ar ring-ar.below stroke-ar stroke-ar.left stroke-ar.right tahabove-ar.alt tahbelow-ar tehabove-ar threeabove-ar threedotsdownabove-ar threedotsdownbelow-ar threedotshorizontalbelow-ar threedotsupabove-ar threedotsupbelow-ar twoabove-ar twodotshorizontalabove-ar twodotshorizontalbelow-ar twodotsverticalabove-ar twodotsverticalbelow-ar vabove-ar vbelow-ar vinvertedabove-ar vinvertedbelow-ar wavyhamzaabove-ar wavyhamzabelow-ar yeh.tail];
 
 feature rlig {
     lookupflag UseMarkFilteringSet @LetterMarks;

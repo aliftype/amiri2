@@ -15,12 +15,20 @@ name = DigitAbove;
 pos = (-12,644);
 },
 {
+name = DotAbove;
+pos = (58,844);
+},
+{
 name = HamzaAbove;
 pos = (62,796);
 },
 {
 name = HamzaAbove.wasla;
 pos = (80,796);
+},
+{
+name = Stroke;
+pos = (62,615);
 },
 {
 name = TashkilAbove;
@@ -97,12 +105,20 @@ name = DigitAbove;
 pos = (-12,644);
 },
 {
+name = DotAbove;
+pos = (58,844);
+},
+{
 name = HamzaAbove;
 pos = (62,796);
 },
 {
 name = HamzaAbove.wasla;
 pos = (80,796);
+},
+{
+name = Stroke;
+pos = (62,615);
 },
 {
 name = TashkilAbove;

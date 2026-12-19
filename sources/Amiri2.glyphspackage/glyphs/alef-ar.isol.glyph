@@ -29,6 +29,10 @@ name = DigitAbove;
 pos = (13,625);
 },
 {
+name = DotAbove;
+pos = (103,795);
+},
+{
 name = HamzaAbove;
 pos = (106,796);
 },
@@ -39,6 +43,10 @@ pos = (110,796);
 {
 name = HamzaAbove.wavy;
 pos = (81,796);
+},
+{
+name = Stroke;
+pos = (111,403);
 },
 {
 name = TashkilAbove;
@@ -119,6 +127,10 @@ name = DigitAbove;
 pos = (13,625);
 },
 {
+name = DotAbove;
+pos = (103,795);
+},
+{
 name = HamzaAbove;
 pos = (106,796);
 },
@@ -129,6 +141,10 @@ pos = (110,796);
 {
 name = HamzaAbove.wavy;
 pos = (81,796);
+},
+{
+name = Stroke;
+pos = (111,403);
 },
 {
 name = TashkilAbove;

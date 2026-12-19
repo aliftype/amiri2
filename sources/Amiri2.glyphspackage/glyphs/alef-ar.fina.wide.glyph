@@ -11,8 +11,16 @@ GPOS_Context = "* hamzaabove-ar &";
 };
 },
 {
+name = DotAbove;
+pos = (79,826);
+},
+{
 name = HamzaAbove;
 pos = (92,796);
+},
+{
+name = Stroke;
+pos = (95,421);
 },
 {
 name = TashkilAbove;
@@ -83,8 +91,16 @@ GPOS_Context = "* hamzaabove-ar &";
 };
 },
 {
+name = DotAbove;
+pos = (79,826);
+},
+{
 name = HamzaAbove;
 pos = (92,796);
+},
+{
+name = Stroke;
+pos = (95,421);
 },
 {
 name = TashkilAbove;
