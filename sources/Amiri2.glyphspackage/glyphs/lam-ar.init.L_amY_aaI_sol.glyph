@@ -20,6 +20,10 @@ name = TashkilAbove;
 pos = (0,801);
 },
 {
+name = TashkilAbove.crown;
+pos = (16,801);
+},
+{
 name = TashkilBelow;
 pos = (117,-327);
 },
@@ -116,6 +120,10 @@ pos = (-6,766);
 {
 name = TashkilAbove;
 pos = (0,801);
+},
+{
+name = TashkilAbove.crown;
+pos = (16,801);
 },
 {
 name = TashkilBelow;

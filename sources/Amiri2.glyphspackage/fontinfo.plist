@@ -1,5 +1,5 @@
 {
-.appVersion = "3536";
+.appVersion = "3537";
 .formatVersion = 3;
 axes = (
 {
@@ -2128,6 +2128,17 @@ lookup LamKafInit {
     sub @LamKafInit by @LamKafInit kashida-ar.1;
     sub meem-ar.medi.LamMemInit by meem-ar.medi.LamMemInitTatweel;
 } LamKafInit;
+
+lookup LamKafInitWide {
+    sub lam-ar.init by lam-ar.init kashida-ar.2;
+} LamKafInitWide;
+
+# Crown mark on initial lam followed by kaf needs more room.
+feature rlig {
+    lookupflag UseMarkFilteringSet [crown-ar.alt];
+    sub lam-ar.init' lookup LamKafInitWide crown-ar.alt [kaf-ar.medi kaf-ar.medi.KafHeh kaf-ar.medi.KafMemFina kaf-ar.medi.KafRaaFina kaf-ar.medi.KafYaaFina kaf-ar.medi.KafMemAlf kaf-ar.medi.PreHeh keheh-ar.fina];
+    sub lam-ar.init' lookup LamKafInit crown-ar.alt [kaf-ar.medi.KafLam kaf-ar.medi.KafBaaMedi kaf-ar.medi.KafMemMedi];
+} rlig;
 
 feature rlig {
     lookupflag IgnoreMarks;
