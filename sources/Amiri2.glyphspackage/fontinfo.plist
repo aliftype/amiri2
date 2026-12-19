@@ -81,6 +81,7 @@ shadda-ar
 sukun-ar
 dammainverted-ar
 noonghunnaabove-ar
+marksidewaysnoonghunna-ar
 fathaHorizont-ar
 vabove-ar
 vinvertedabove-ar
@@ -2576,7 +2577,7 @@ tag = kern;
 {
 code = "# Automatic Code
 
-@CrownVowel = [fathasmall-ar dammasmall-ar fathatan-ar dammatan-ar fatha-ar damma-ar shadda-ar sukun-ar dammainverted-ar noonghunnaabove-ar fathaHorizont-ar vabove-ar vinvertedabove-ar dammareversed-ar fathatwodots-ar sukunround-ar sukunoval-ar smallcircleabove-ar hahabove-ar meemStopabove-ar maddalong-ar noonabove-ar noonKasraabove-ar noonFathaabove-ar noonDammaabove-ar rhombusStopabove-ar dotStopabove-ar largerounddotabove-ar openfathatan-ar opendammatan-ar];
+@CrownVowel = [fathasmall-ar dammasmall-ar fathatan-ar dammatan-ar fatha-ar damma-ar shadda-ar sukun-ar dammainverted-ar noonghunnaabove-ar marksidewaysnoonghunna-ar fathaHorizont-ar vabove-ar vinvertedabove-ar dammareversed-ar fathatwodots-ar sukunround-ar sukunoval-ar smallcircleabove-ar hahabove-ar meemStopabove-ar maddalong-ar noonabove-ar noonKasraabove-ar noonFathaabove-ar noonDammaabove-ar rhombusStopabove-ar dotStopabove-ar largerounddotabove-ar openfathatan-ar opendammatan-ar];
 lookup CrownVowel {
     lookupflag UseMarkFilteringSet [@CrownVowel crown-ar crown-ar.alt crown-ar.alt2];
     # These lam glyphs have an anchor for the crown mark.
