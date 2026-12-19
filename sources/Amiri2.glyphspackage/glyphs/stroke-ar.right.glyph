@@ -1,0 +1,42 @@
+{
+color = 0;
+glyphname = "stroke-ar.right";
+layers = (
+{
+anchors = (
+{
+name = _Stroke;
+pos = (13,49);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+angle = 18;
+pos = (13,0);
+ref = "stroke-ar";
+scale = (0.8,1);
+}
+);
+width = 193;
+},
+{
+anchors = (
+{
+name = _Stroke;
+pos = (13,49);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+angle = 18;
+pos = (13,0);
+ref = "stroke-ar";
+scale = (0.8,1);
+}
+);
+width = 193;
+}
+);
+}

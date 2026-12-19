@@ -19,6 +19,10 @@ name = DotAbove;
 pos = (201,439);
 },
 {
+name = DotBelow;
+pos = (142,-22);
+},
+{
 name = HamzaAbove;
 pos = (201,439);
 },
@@ -136,6 +140,10 @@ pos = (201,439);
 {
 name = DotAbove;
 pos = (201,439);
+},
+{
+name = DotBelow;
+pos = (142,-22);
 },
 {
 name = HamzaAbove;
