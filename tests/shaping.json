@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "6761c52c31b0a85d4c692994e1b230a538f3a46b"
+    "Amiri2.ttf": "953e062258fedb7f0c86256b4200472148ad3820"
   },
   "tests": [
     {
@@ -26365,6 +26365,64 @@
       "only": "Amiri2.ttf",
       "input": "ل𐻹َے",
       "expectation": "yehbarree-ar.fina.PostAscender=3+368|crown-ar.alt=0@-241,90+0|fatha-ar=0@-575,46+0|lam-ar.init.YaaBari=0+791",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "بࣿ",
+      "expectation": "marksidewaysnoonghunna-ar=0@315,0+0|dotbelow-ar=0@488,-263+0|beh-ar.isol=0+926"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "بࣿ",
+      "expectation": "marksidewaysnoonghunna-ar=0@315,0+0|dotbelow-ar=0@488,-263+0|beh-ar.isol=0+926",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "بࣿ",
+      "expectation": "marksidewaysnoonghunna-ar=0@315,0+0|dotbelow-ar=0@488,-263+0|beh-ar.isol=0+926",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "بࣿ",
+      "expectation": "marksidewaysnoonghunna-ar=0@315,0+0|dotbelow-ar=0@488,-263+0|beh-ar.isol=0+926",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "نࣿ",
+      "expectation": "marksidewaysnoonghunna-ar=0@123,0+0|dotabove-ar=0@269,484+0|noon-ar.isol=0+572"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "نࣿ",
+      "expectation": "marksidewaysnoonghunna-ar=0@123,0+0|dotabove-ar=0@269,484+0|noon-ar.isol=0+572",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "نࣿ",
+      "expectation": "marksidewaysnoonghunna-ar=0@123,0+0|dotabove-ar=0@269,484+0|noon-ar.isol=0+572",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "نࣿ",
+      "expectation": "marksidewaysnoonghunna-ar=0@123,0+0|dotabove-ar=0@269,484+0|noon-ar.isol=0+572",
       "variations": {
         "wght": 700.0
       }
