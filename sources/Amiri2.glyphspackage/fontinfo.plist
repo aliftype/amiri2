@@ -2574,7 +2574,34 @@ code = "# Automatic Code";
 tag = kern;
 },
 {
-code = "# Automatic Code";
+code = "# Automatic Code
+
+@CrownVowel = [fathasmall-ar dammasmall-ar fathatan-ar dammatan-ar fatha-ar damma-ar shadda-ar sukun-ar dammainverted-ar noonghunnaabove-ar fathaHorizont-ar vabove-ar vinvertedabove-ar dammareversed-ar fathatwodots-ar sukunround-ar sukunoval-ar smallcircleabove-ar hahabove-ar meemStopabove-ar maddalong-ar noonabove-ar noonKasraabove-ar noonFathaabove-ar noonDammaabove-ar rhombusStopabove-ar dotStopabove-ar largerounddotabove-ar openfathatan-ar opendammatan-ar];
+lookup CrownVowel {
+    lookupflag UseMarkFilteringSet [@CrownVowel crown-ar crown-ar.alt crown-ar.alt2];
+    # These lam glyphs have an anchor for the crown mark.
+    pos lam-ar.isol @CrownVowel' <-78 0 0 0> crown-ar.alt;
+    pos lam-ar.init.LamHaaHaaInit @CrownVowel' <-435 0 0 0> crown-ar.alt;
+    pos lam-ar.init.LamHaaInit @CrownVowel' <-361 0 0 0> crown-ar.alt;
+    pos lam-ar.init.LamHaaMemInit @CrownVowel' <-437 0 0 0> crown-ar.alt;
+    pos lam-ar.init.LamHeh @CrownVowel' <-215 0 0 0> crown-ar.alt;
+    pos lam-ar.init.LamHehInit @CrownVowel' <-415 0 0 0> crown-ar.alt;
+    pos lam-ar.init.LamLamHaaInit @CrownVowel' <-349 0 0 0> crown-ar.alt;
+    pos lam-ar.init.LamLamInit @CrownVowel' <-324 0 0 0> crown-ar.alt;
+    pos lam-ar.init.LamMemHaaInit @CrownVowel' <-376 0 0 0> crown-ar.alt;
+    pos lam-ar.init.LamMemInit @CrownVowel' <-391 0 0 0> crown-ar.alt;
+    pos lam-ar.init.LamMemIsol @CrownVowel' <-335 0 0 0> crown-ar.alt;
+    pos lam-ar.init.LamRaaIsol @CrownVowel' <-233 0 0 0> crown-ar.alt;
+    pos lam-ar.init.LamYaaIsol @CrownVowel' <-234 0 0 0> crown-ar.alt;
+    pos lam-ar.init.YaaBari @CrownVowel' <-377 0 0 0> crown-ar.alt;
+    pos @CrownVowel' <-210 0 0 0> crown-ar;
+    pos @CrownVowel' <-250 0 0 0> crown-ar.alt;
+    pos @CrownVowel' <-180 0 0 0> crown-ar.alt2;
+    pos crown-ar @CrownVowel' <-210 0 0 0>;
+    pos crown-ar.alt @CrownVowel' <-250 0 0 0>;
+    pos crown-ar.alt2 @CrownVowel' <-180 0 0 0>;
+} CrownVowel;
+";
 tag = mark;
 },
 {

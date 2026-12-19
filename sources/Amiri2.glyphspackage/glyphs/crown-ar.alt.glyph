@@ -6,16 +6,16 @@ layers = (
 {
 anchors = (
 {
+name = "_#TashkilTashkilAbove";
+pos = (178,757);
+},
+{
 name = _TashkilAbove;
 pos = (187,757);
 },
 {
 name = _TashkilAbove.crown;
 pos = (187,757);
-},
-{
-name = _TashkilTashkilAbove;
-pos = (178,757);
 }
 );
 backgroundImage = {
@@ -76,16 +76,16 @@ width = 370;
 {
 anchors = (
 {
+name = "_#TashkilTashkilAbove";
+pos = (178,757);
+},
+{
 name = _TashkilAbove;
 pos = (187,757);
 },
 {
 name = _TashkilAbove.crown;
 pos = (187,757);
-},
-{
-name = _TashkilTashkilAbove;
-pos = (178,757);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
