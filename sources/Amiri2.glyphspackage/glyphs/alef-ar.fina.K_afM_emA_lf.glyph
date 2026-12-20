@@ -11,6 +11,18 @@ GPOS_Context = "* [hamzaabove-ar wavyhamzaabove-ar] &";
 };
 },
 {
+name = AttachedFatha;
+pos = (80,751);
+},
+{
+name = AttachedKasra;
+pos = (75,0);
+},
+{
+name = BottomRightKasra;
+pos = (98,105);
+},
+{
 name = DigitAbove;
 pos = (-5,653);
 },
@@ -31,8 +43,40 @@ name = HamzaAbove.wasla;
 pos = (85,796);
 },
 {
-name = Stroke;
-pos = (78,615);
+name = LeftHamza;
+pos = (114,422);
+},
+{
+name = LeftMiddleStroke;
+pos = (98,430);
+},
+{
+name = LeftRing;
+pos = (94,417);
+},
+{
+name = LeftRoundDot;
+pos = (110,424);
+},
+{
+name = RightHamza;
+pos = (71,590);
+},
+{
+name = RightMiddleStroke;
+pos = (75,590);
+},
+{
+name = RightRoundDot;
+pos = (81,590);
+},
+{
+name = RoundDotAbove;
+pos = (80,751);
+},
+{
+name = RoundDotBelow;
+pos = (90,15);
 },
 {
 name = TashkilAbove;
@@ -49,6 +93,10 @@ pos = (0,-327);
 {
 name = TashkilBelow.hamza;
 pos = (127,-119);
+},
+{
+name = TopRightFatha;
+pos = (80,751);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -103,6 +151,18 @@ GPOS_Context = "* [hamzaabove-ar wavyhamzaabove-ar] &";
 };
 },
 {
+name = AttachedFatha;
+pos = (83,767);
+},
+{
+name = AttachedKasra;
+pos = (62,0);
+},
+{
+name = BottomRightKasra;
+pos = (98,105);
+},
+{
 name = DigitAbove;
 pos = (-5,653);
 },
@@ -112,7 +172,7 @@ pos = (-5,702);
 },
 {
 name = DotAbove;
-pos = (77,851);
+pos = (77,866);
 },
 {
 name = HamzaAbove;
@@ -123,8 +183,40 @@ name = HamzaAbove.wasla;
 pos = (85,796);
 },
 {
-name = Stroke;
-pos = (78,615);
+name = LeftHamza;
+pos = (114,422);
+},
+{
+name = LeftMiddleStroke;
+pos = (98,430);
+},
+{
+name = LeftRing;
+pos = (79,417);
+},
+{
+name = LeftRoundDot;
+pos = (95,424);
+},
+{
+name = RightHamza;
+pos = (71,590);
+},
+{
+name = RightMiddleStroke;
+pos = (75,590);
+},
+{
+name = RightRoundDot;
+pos = (81,590);
+},
+{
+name = RoundDotAbove;
+pos = (83,767);
+},
+{
+name = RoundDotBelow;
+pos = (73,14);
 },
 {
 name = TashkilAbove;
@@ -141,6 +233,10 @@ pos = (0,-327);
 {
 name = TashkilBelow.hamza;
 pos = (127,-119);
+},
+{
+name = TopRightFatha;
+pos = (83,767);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

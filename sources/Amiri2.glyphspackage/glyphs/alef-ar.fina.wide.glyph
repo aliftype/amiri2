@@ -11,6 +11,18 @@ GPOS_Context = "* hamzaabove-ar &";
 };
 },
 {
+name = AttachedFatha;
+pos = (82,726);
+},
+{
+name = AttachedKasra;
+pos = (125,53);
+},
+{
+name = BottomRightKasra;
+pos = (104,105);
+},
+{
 name = DotAbove;
 pos = (79,826);
 },
@@ -19,8 +31,40 @@ name = HamzaAbove;
 pos = (92,796);
 },
 {
-name = Stroke;
+name = LeftHamza;
+pos = (119,421);
+},
+{
+name = LeftMiddleStroke;
+pos = (100,421);
+},
+{
+name = LeftRing;
 pos = (95,421);
+},
+{
+name = LeftRoundDot;
+pos = (95,421);
+},
+{
+name = RightHamza;
+pos = (80,421);
+},
+{
+name = RightMiddleStroke;
+pos = (90,421);
+},
+{
+name = RightRoundDot;
+pos = (95,421);
+},
+{
+name = RoundDotAbove;
+pos = (82,726);
+},
+{
+name = RoundDotBelow;
+pos = (125,53);
 },
 {
 name = TashkilAbove;
@@ -29,6 +73,10 @@ pos = (73,801);
 {
 name = TashkilBelow;
 pos = (122,-327);
+},
+{
+name = TopRightFatha;
+pos = (82,726);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -91,16 +139,60 @@ GPOS_Context = "* hamzaabove-ar &";
 };
 },
 {
+name = AttachedFatha;
+pos = (82,743);
+},
+{
+name = AttachedKasra;
+pos = (113,50);
+},
+{
+name = BottomRightKasra;
+pos = (106,105);
+},
+{
 name = DotAbove;
-pos = (79,826);
+pos = (79,841);
 },
 {
 name = HamzaAbove;
 pos = (92,796);
 },
 {
-name = Stroke;
+name = LeftHamza;
+pos = (119,421);
+},
+{
+name = LeftMiddleStroke;
+pos = (100,421);
+},
+{
+name = LeftRing;
 pos = (95,421);
+},
+{
+name = LeftRoundDot;
+pos = (95,421);
+},
+{
+name = RightHamza;
+pos = (80,421);
+},
+{
+name = RightMiddleStroke;
+pos = (90,421);
+},
+{
+name = RightRoundDot;
+pos = (95,421);
+},
+{
+name = RoundDotAbove;
+pos = (82,743);
+},
+{
+name = RoundDotBelow;
+pos = (113,50);
 },
 {
 name = TashkilAbove;
@@ -109,6 +201,10 @@ pos = (73,801);
 {
 name = TashkilBelow;
 pos = (122,-327);
+},
+{
+name = TopRightFatha;
+pos = (82,743);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

@@ -25,6 +25,18 @@ GPOS_Context = "* wavyhamzaabove-ar &";
 };
 },
 {
+name = AttachedFatha;
+pos = (92,710);
+},
+{
+name = AttachedKasra;
+pos = (270,-30);
+},
+{
+name = BottomRightKasra;
+pos = (216,-150);
+},
+{
 name = DigitAbove;
 pos = (24,635);
 },
@@ -45,8 +57,40 @@ name = HamzaAbove.wavy;
 pos = (164,786);
 },
 {
-name = Stroke;
+name = LeftHamza;
 pos = (290,435);
+},
+{
+name = LeftMiddleStroke;
+pos = (290,435);
+},
+{
+name = LeftRing;
+pos = (290,435);
+},
+{
+name = LeftRoundDot;
+pos = (290,435);
+},
+{
+name = RightHamza;
+pos = (310,435);
+},
+{
+name = RightMiddleStroke;
+pos = (290,435);
+},
+{
+name = RightRoundDot;
+pos = (290,435);
+},
+{
+name = RoundDotAbove;
+pos = (92,710);
+},
+{
+name = RoundDotBelow;
+pos = (270,-30);
 },
 {
 name = TashkilAbove;
@@ -63,6 +107,10 @@ pos = (151,-327);
 {
 name = TashkilBelow.hamza;
 pos = (270,-137);
+},
+{
+name = TopRightFatha;
+pos = (92,710);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -144,12 +192,24 @@ GPOS_Context = "* wavyhamzaabove-ar &";
 };
 },
 {
+name = AttachedFatha;
+pos = (88,727);
+},
+{
+name = AttachedKasra;
+pos = (255,-42);
+},
+{
+name = BottomRightKasra;
+pos = (216,-164);
+},
+{
 name = DigitAbove;
 pos = (24,635);
 },
 {
 name = DotAbove;
-pos = (98,810);
+pos = (98,825);
 },
 {
 name = HamzaAbove;
@@ -164,8 +224,40 @@ name = HamzaAbove.wavy;
 pos = (164,786);
 },
 {
-name = Stroke;
+name = LeftHamza;
 pos = (290,435);
+},
+{
+name = LeftMiddleStroke;
+pos = (290,435);
+},
+{
+name = LeftRing;
+pos = (290,435);
+},
+{
+name = LeftRoundDot;
+pos = (290,435);
+},
+{
+name = RightHamza;
+pos = (310,435);
+},
+{
+name = RightMiddleStroke;
+pos = (290,435);
+},
+{
+name = RightRoundDot;
+pos = (290,435);
+},
+{
+name = RoundDotAbove;
+pos = (88,727);
+},
+{
+name = RoundDotBelow;
+pos = (255,-42);
 },
 {
 name = TashkilAbove;
@@ -182,6 +274,10 @@ pos = (151,-327);
 {
 name = TashkilBelow.hamza;
 pos = (270,-137);
+},
+{
+name = TopRightFatha;
+pos = (88,727);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

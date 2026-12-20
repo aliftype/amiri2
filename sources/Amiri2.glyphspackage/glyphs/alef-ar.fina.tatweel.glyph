@@ -4,6 +4,18 @@ layers = (
 {
 anchors = (
 {
+name = AttachedFatha;
+pos = (150,751);
+},
+{
+name = AttachedKasra;
+pos = (139,112);
+},
+{
+name = BottomRightKasra;
+pos = (130,160);
+},
+{
 name = DotAbove;
 pos = (140,851);
 },
@@ -12,8 +24,40 @@ name = HamzaAbove;
 pos = (593,244);
 },
 {
-name = Stroke;
+name = LeftHamza;
+pos = (107,436);
+},
+{
+name = LeftMiddleStroke;
 pos = (85,436);
+},
+{
+name = LeftRing;
+pos = (85,436);
+},
+{
+name = LeftRoundDot;
+pos = (85,436);
+},
+{
+name = RightHamza;
+pos = (73,436);
+},
+{
+name = RightMiddleStroke;
+pos = (85,436);
+},
+{
+name = RightRoundDot;
+pos = (85,436);
+},
+{
+name = RoundDotAbove;
+pos = (150,751);
+},
+{
+name = RoundDotBelow;
+pos = (139,112);
 },
 {
 name = TashkilAbove;
@@ -26,6 +70,10 @@ pos = (233,-327);
 {
 name = TashkilBelow.hamza;
 pos = (593,-92.773);
+},
+{
+name = TopRightFatha;
+pos = (150,751);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -93,16 +141,60 @@ width = 786;
 {
 anchors = (
 {
+name = AttachedFatha;
+pos = (158,768);
+},
+{
+name = AttachedKasra;
+pos = (150,89);
+},
+{
+name = BottomRightKasra;
+pos = (134,160);
+},
+{
 name = DotAbove;
-pos = (140,851);
+pos = (140,866);
 },
 {
 name = HamzaAbove;
 pos = (593,244);
 },
 {
-name = Stroke;
+name = LeftHamza;
+pos = (107,436);
+},
+{
+name = LeftMiddleStroke;
 pos = (85,436);
+},
+{
+name = LeftRing;
+pos = (85,436);
+},
+{
+name = LeftRoundDot;
+pos = (85,436);
+},
+{
+name = RightHamza;
+pos = (78,436);
+},
+{
+name = RightMiddleStroke;
+pos = (85,436);
+},
+{
+name = RightRoundDot;
+pos = (85,436);
+},
+{
+name = RoundDotAbove;
+pos = (158,768);
+},
+{
+name = RoundDotBelow;
+pos = (150,89);
 },
 {
 name = TashkilAbove;
@@ -115,6 +207,10 @@ pos = (233,-327);
 {
 name = TashkilBelow.hamza;
 pos = (593,-92.773);
+},
+{
+name = TopRightFatha;
+pos = (158,768);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
