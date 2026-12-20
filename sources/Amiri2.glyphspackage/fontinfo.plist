@@ -169,11 +169,21 @@ fourdotsabove-ar
 fourabove-ar
 tahabove-ar.alt
 vabove-ar
-ring-ar.above";
+ring-ar.above
+dotStopabove-ar.top";
 name = dotabove;
 },
 {
 code = "ain-ar.init.AynHaaInit
+alef-ar.fina
+alef-ar.fina.KafMemAlf
+alef-ar.fina.kaf
+alef-ar.fina.lam
+alef-ar.fina.lam.2
+alef-ar.fina.meem
+alef-ar.fina.tatweel
+alef-ar.fina.wide
+alef-ar.isol
 beh-ar.init.BaaHaaMemInit
 beh-ar.init.YaaBari
 kaf-ar.fina.KafKafFina
@@ -578,8 +588,24 @@ feature ccmp {
 	sub alefTwoabove-ar by alef-ar.isol twoabove-ar;
 	sub alefThreeabove-ar by alef-ar.isol threeabove-ar;
 	sub alefDotabove-ar by alef-ar.isol dotabove-ar;
-	sub alefRightmiddlestroke-ar by alef-ar.isol stroke-ar.right;
-	sub alefLeftmiddlestroke-ar by alef-ar.isol stroke-ar.left;
+	sub alefRightmiddlestroke-ar by alef-ar.isol fathasmall-ar.right;
+	sub alefLeftmiddlestroke-ar by alef-ar.isol kasrasmall-ar.left;
+	sub alefFathaattached-ar by alef-ar.isol fathasmall-ar.top;
+	sub alefToprightfathaattached-ar by alef-ar.isol fathasmall-ar.topright;
+	sub alefKasraattached-ar by alef-ar.isol kasrasmall-ar.bottom;
+	sub alefBottomrightkasraattached-ar by alef-ar.isol kasrasmall-ar.bottomright;
+	sub alefRounddotaboveattached-ar by alef-ar.isol dotStopabove-ar.top;
+	sub alefRightrounddotattached-ar by alef-ar.isol dotStopabove-ar.right;
+	sub alefLeftrounddotattached-ar by alef-ar.isol dotStopabove-ar.left;
+	sub alefRounddotbelowattached-ar by alef-ar.isol dotStopabove-ar.bottom;
+	sub alefToprightfathaattachedDotabove-ar by alef-ar.isol fathasmall-ar.topright dotabove-ar;
+	sub alefRightmiddlestrokeDotabove-ar by alef-ar.isol fathasmall-ar.right dotabove-ar;
+	sub alefBottomrightkasraattachedDotabove-ar by alef-ar.isol dotabove-ar kasrasmall-ar.bottomright;
+	sub alefToprightfathaattachedLeftring-ar by alef-ar.isol fathasmall-ar.topright ring-ar.left;
+	sub alefRightmiddlestrokeLeftring-ar by alef-ar.isol fathasmall-ar.right ring-ar.left;
+	sub alefBottomrightkasraattachedLeftring-ar by alef-ar.isol ring-ar.left kasrasmall-ar.bottomright;
+	sub alefRighthamzaattached-ar by alef-ar.isol hamzaabove-ar.right;
+	sub alefLefthamzaattached-ar by alef-ar.isol hamzaabove-ar.left;
 
 	# Beh family
 	sub behDotless-ar by beh-ar.isol;
@@ -1251,7 +1277,7 @@ feature rlig {
 } rlig;
 
 # Letter marks, without the madda, the wasla and the small meem.
-@LetterMarks = [@dotcenter alefabove-ar.alt commaabove-ar dotabove-ar dotabove-ar.alt dotabove_threedotsupabove-ar dotbelow-ar dotbelow_threedotsdownbelow-ar doublestroke-ar fourabove-ar fourbelow-ar fourdotsabove-ar fourdotsbelow-ar gafsarkashabove-ar hamzaabove-ar hamzabelow-ar hamzabelow-ar.alt miniKeheh-ar noonabove-ar.alt ring-ar ring-ar.above ring-ar.below stroke-ar stroke-ar.left stroke-ar.right tahabove-ar.alt tahbelow-ar tehabove-ar threeabove-ar threedotsdownabove-ar threedotsdownbelow-ar threedotshorizontalbelow-ar threedotsupabove-ar threedotsupbelow-ar twoabove-ar twodotshorizontalabove-ar twodotshorizontalbelow-ar twodotsverticalabove-ar twodotsverticalbelow-ar vabove-ar vbelow-ar vinvertedabove-ar vinvertedbelow-ar wavyhamzaabove-ar wavyhamzabelow-ar yeh.tail];
+@LetterMarks = [@dotcenter alefabove-ar.alt commaabove-ar dotStopabove-ar.bottom dotStopabove-ar.left dotStopabove-ar.right dotStopabove-ar.top dotabove-ar dotabove-ar.alt dotabove_threedotsupabove-ar dotbelow-ar dotbelow_threedotsdownbelow-ar doublestroke-ar fathasmall-ar.right fathasmall-ar.top fathasmall-ar.topright fourabove-ar fourbelow-ar fourdotsabove-ar fourdotsbelow-ar gafsarkashabove-ar hamzaabove-ar hamzaabove-ar.left hamzaabove-ar.right hamzabelow-ar hamzabelow-ar.alt kasrasmall-ar.bottom kasrasmall-ar.bottomright kasrasmall-ar.left miniKeheh-ar noonabove-ar.alt ring-ar ring-ar.above ring-ar.below ring-ar.left stroke-ar tahabove-ar.alt tahbelow-ar tehabove-ar threeabove-ar threedotsdownabove-ar threedotsdownbelow-ar threedotshorizontalbelow-ar threedotsupabove-ar threedotsupbelow-ar twoabove-ar twodotshorizontalabove-ar twodotshorizontalbelow-ar twodotsverticalabove-ar twodotsverticalbelow-ar vabove-ar vbelow-ar vinvertedabove-ar vinvertedbelow-ar wavyhamzaabove-ar wavyhamzabelow-ar yeh.tail];
 
 feature rlig {
     lookupflag UseMarkFilteringSet @LetterMarks;

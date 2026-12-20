@@ -11,6 +11,18 @@ GPOS_Context = "* [hamzaabove-ar wavyhamzaabove-ar] &";
 };
 },
 {
+name = AttachedFatha;
+pos = (62,744);
+},
+{
+name = AttachedKasra;
+pos = (80,22);
+},
+{
+name = BottomRightKasra;
+pos = (82,105);
+},
+{
 name = DigitAbove;
 pos = (-12,644);
 },
@@ -27,8 +39,40 @@ name = HamzaAbove.wasla;
 pos = (80,796);
 },
 {
-name = Stroke;
-pos = (62,615);
+name = LeftHamza;
+pos = (100,422);
+},
+{
+name = LeftMiddleStroke;
+pos = (54,430);
+},
+{
+name = LeftRing;
+pos = (83,417);
+},
+{
+name = LeftRoundDot;
+pos = (99,424);
+},
+{
+name = RightHamza;
+pos = (55,590);
+},
+{
+name = RightMiddleStroke;
+pos = (60,590);
+},
+{
+name = RightRoundDot;
+pos = (66,590);
+},
+{
+name = RoundDotAbove;
+pos = (62,744);
+},
+{
+name = RoundDotBelow;
+pos = (115,22);
 },
 {
 name = TashkilAbove;
@@ -45,6 +89,10 @@ pos = (0,-327);
 {
 name = TashkilBelow.hamza;
 pos = (171,-39);
+},
+{
+name = TopRightFatha;
+pos = (62,744);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -101,12 +149,24 @@ GPOS_Context = "* [hamzaabove-ar wavyhamzaabove-ar] &";
 };
 },
 {
+name = AttachedFatha;
+pos = (62,760);
+},
+{
+name = AttachedKasra;
+pos = (69,14);
+},
+{
+name = BottomRightKasra;
+pos = (82,105);
+},
+{
 name = DigitAbove;
 pos = (-12,644);
 },
 {
 name = DotAbove;
-pos = (58,844);
+pos = (58,859);
 },
 {
 name = HamzaAbove;
@@ -117,8 +177,40 @@ name = HamzaAbove.wasla;
 pos = (80,796);
 },
 {
-name = Stroke;
-pos = (62,615);
+name = LeftHamza;
+pos = (84,422);
+},
+{
+name = LeftMiddleStroke;
+pos = (38,430);
+},
+{
+name = LeftRing;
+pos = (67,417);
+},
+{
+name = LeftRoundDot;
+pos = (83,424);
+},
+{
+name = RightHamza;
+pos = (55,590);
+},
+{
+name = RightMiddleStroke;
+pos = (60,590);
+},
+{
+name = RightRoundDot;
+pos = (66,590);
+},
+{
+name = RoundDotAbove;
+pos = (62,760);
+},
+{
+name = RoundDotBelow;
+pos = (104,14);
 },
 {
 name = TashkilAbove;
@@ -135,6 +227,10 @@ pos = (0,-327);
 {
 name = TashkilBelow.hamza;
 pos = (171,-39);
+},
+{
+name = TopRightFatha;
+pos = (62,760);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";

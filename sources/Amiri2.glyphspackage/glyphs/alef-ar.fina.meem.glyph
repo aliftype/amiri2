@@ -11,6 +11,18 @@ GPOS_Context = "* [hamzaabove-ar wavyhamzaabove-ar] &";
 };
 },
 {
+name = AttachedFatha;
+pos = (74,710);
+},
+{
+name = AttachedKasra;
+pos = (145,-103);
+},
+{
+name = BottomRightKasra;
+pos = (112,105);
+},
+{
 name = DigitAbove;
 pos = (-10,620);
 },
@@ -31,8 +43,40 @@ name = HamzaAbove.wasla;
 pos = (85,796);
 },
 {
-name = Stroke;
+name = LeftHamza;
+pos = (128,412);
+},
+{
+name = LeftMiddleStroke;
 pos = (102,412);
+},
+{
+name = LeftRing;
+pos = (102,412);
+},
+{
+name = LeftRoundDot;
+pos = (102,412);
+},
+{
+name = RightHamza;
+pos = (91,412);
+},
+{
+name = RightMiddleStroke;
+pos = (97,412);
+},
+{
+name = RightRoundDot;
+pos = (102,412);
+},
+{
+name = RoundDotAbove;
+pos = (74,710);
+},
+{
+name = RoundDotBelow;
+pos = (145,-103);
 },
 {
 name = TashkilAbove;
@@ -49,6 +93,10 @@ pos = (132,-327);
 {
 name = TashkilBelow.hamza;
 pos = (132,-188);
+},
+{
+name = TopRightFatha;
+pos = (74,710);
 },
 {
 name = entry;
@@ -106,6 +154,18 @@ GPOS_Context = "* [hamzaabove-ar wavyhamzaabove-ar] &";
 };
 },
 {
+name = AttachedFatha;
+pos = (74,725);
+},
+{
+name = AttachedKasra;
+pos = (130,-108);
+},
+{
+name = BottomRightKasra;
+pos = (111,105);
+},
+{
 name = DigitAbove;
 pos = (-10,620);
 },
@@ -115,7 +175,7 @@ pos = (-10,659);
 },
 {
 name = DotAbove;
-pos = (72,810);
+pos = (72,825);
 },
 {
 name = HamzaAbove;
@@ -126,8 +186,40 @@ name = HamzaAbove.wasla;
 pos = (90,796);
 },
 {
-name = Stroke;
+name = LeftHamza;
+pos = (128,412);
+},
+{
+name = LeftMiddleStroke;
 pos = (102,412);
+},
+{
+name = LeftRing;
+pos = (102,412);
+},
+{
+name = LeftRoundDot;
+pos = (102,412);
+},
+{
+name = RightHamza;
+pos = (91,412);
+},
+{
+name = RightMiddleStroke;
+pos = (97,412);
+},
+{
+name = RightRoundDot;
+pos = (102,412);
+},
+{
+name = RoundDotAbove;
+pos = (74,725);
+},
+{
+name = RoundDotBelow;
+pos = (130,-108);
 },
 {
 name = TashkilAbove;
@@ -144,6 +236,10 @@ pos = (132,-327);
 {
 name = TashkilBelow.hamza;
 pos = (132,-188);
+},
+{
+name = TopRightFatha;
+pos = (74,725);
 },
 {
 name = entry;
