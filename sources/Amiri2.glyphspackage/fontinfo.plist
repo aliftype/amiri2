@@ -1378,7 +1378,7 @@ lookup SamallTashkil {
 } SamallTashkil;
 
 feature rlig {
-    sub [shadda-ar dotStopabove-ar] @ShaddaTashkil' lookup SamallTashkil;
+    sub [shadda-ar dotStopabove-ar yehFarsiabove-ar] @ShaddaTashkil' lookup SamallTashkil;
     sub @ShaddaTashkil.small @ShaddaTashkil' lookup SamallTashkil;
     sub @ShaddaTashkil' lookup SamallTashkil @ShaddaTashkil' lookup SamallTashkil;
 } rlig;

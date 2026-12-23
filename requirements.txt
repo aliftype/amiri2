@@ -36,8 +36,10 @@ fonttools[lxml,ufo,unicode]==4.69.1
     #   glyphslib
     #   ufo2ft
     #   ufolib2
-glyphslib==6.17.2
-    # via fontmake
+glyphslib @ git+https://github.com/aliftype/glyphsLib@smart-component-font-masters
+    # via
+    #   -r requirements.in
+    #   fontmake
 lxml==6.2.0
     # via fonttools
 openstep-plist==0.5.2
