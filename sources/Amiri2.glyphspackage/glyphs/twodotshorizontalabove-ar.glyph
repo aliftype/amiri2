@@ -11,7 +11,7 @@ pos = (-10,220);
 name = "*MarkDotAbove";
 pos = (-10,171);
 userData = {
-GPOS_Context = "seen-ar.init.SenBaaMemInit * &";
+GPOS_Context = "[seen-ar.init.SenBaaMemInit seen-ar.init.SenHaaInit seen-ar.init.SenMemInit] * &";
 };
 },
 {
@@ -91,7 +91,7 @@ pos = (-10,220);
 name = "*MarkDotAbove";
 pos = (-10,171);
 userData = {
-GPOS_Context = "seen-ar.init.SenBaaMemInit * &";
+GPOS_Context = "[seen-ar.init.SenBaaMemInit seen-ar.init.SenHaaInit seen-ar.init.SenMemInit] * &";
 };
 },
 {
