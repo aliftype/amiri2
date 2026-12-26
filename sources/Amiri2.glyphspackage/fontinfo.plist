@@ -2977,7 +2977,7 @@ key = copyrights;
 values = (
 {
 language = ENG;
-value = "Copyright 2010-2025 The Amiri Project Authors (https://github.com/aliftype/amiri-next).";
+value = "Copyright 2010-2025 The Amiri Project Authors (https://github.com/aliftype/amiri2).";
 }
 );
 },

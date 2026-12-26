@@ -1,4 +1,4 @@
-[![Build](https://github.com/aliftype/amiri-next/actions/workflows/build.yml/badge.svg)](https://github.com/aliftype/amiri-next/actions/workflows/build.yml)
+[![Build](https://github.com/aliftype/amiri2/actions/workflows/build.yml/badge.svg)](https://github.com/aliftype/amiri2/actions/workflows/build.yml)
 
 Amiri 2
 =======
