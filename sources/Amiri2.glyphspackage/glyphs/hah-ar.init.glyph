@@ -19,7 +19,7 @@ GPOS_Context = "lookupflag UseMarkFilteringSet @mark_DotBelow; * & beh-ar.medi.Y
 },
 {
 name = "*TaaBelow.YaaBari";
-pos = (302,-381);
+pos = (302,-256);
 userData = {
 GPOS_Context = "lookupflag UseMarkFilteringSet @mark_TaaBelow; * & beh-ar.medi.YaaBari";
 };
@@ -168,7 +168,7 @@ GPOS_Context = "lookupflag UseMarkFilteringSet @mark_DotBelow; * & beh-ar.medi.Y
 },
 {
 name = "*TaaBelow.YaaBari";
-pos = (302,-381);
+pos = (302,-256);
 userData = {
 GPOS_Context = "lookupflag UseMarkFilteringSet @mark_TaaBelow; * & beh-ar.medi.YaaBari";
 };
