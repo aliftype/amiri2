@@ -11,7 +11,7 @@ GPOS_Context = "lookupflag UseMarkFilteringSet [@dotabove @mark_TashkilAboveDot]
 };
 },
 {
-name = TashkilTashkilAbove;
+name = "#TashkilTashkilAbove";
 pos = (0,732);
 },
 {
@@ -89,7 +89,7 @@ GPOS_Context = "lookupflag UseMarkFilteringSet [@dotabove @mark_TashkilAboveDot]
 };
 },
 {
-name = TashkilTashkilAbove;
+name = "#TashkilTashkilAbove";
 pos = (0,732);
 },
 {
