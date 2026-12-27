@@ -14,7 +14,7 @@ nodes = (
 );
 }
 );
-width = 123;
+width = 225;
 },
 {
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -29,7 +29,7 @@ nodes = (
 );
 }
 );
-width = 123;
+width = 225;
 }
 );
 unicode = (8260,8725);

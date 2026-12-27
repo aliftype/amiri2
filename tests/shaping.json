@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "c6677c747e7401b6df6f39afdd2f5d94cd3ddd9c"
+    "Amiri2.ttf": "f9fdbfea95dfcc8ae7d12a4a351914aaf5c67cf5"
   },
   "tests": [
     {
@@ -28953,13 +28953,13 @@
     {
       "only": "Amiri2.ttf",
       "input": "١⁄٢",
-      "expectation": "one-ar.numr=0+292|fraction=1+123|two-ar.dnom=2+292",
+      "expectation": "one-ar.numr=0+292|fraction=1+225|two-ar.dnom=2+292",
       "direction": "ltr"
     },
     {
       "only": "Amiri2.ttf",
       "input": "١⁄٢",
-      "expectation": "one-ar.numr=0+292|fraction=1+123|two-ar.dnom=2+292",
+      "expectation": "one-ar.numr=0+292|fraction=1+225|two-ar.dnom=2+292",
       "direction": "ltr",
       "variations": {
         "wght": 500.0
@@ -28968,7 +28968,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "١⁄٢",
-      "expectation": "one-ar.numr=0+292|fraction=1+123|two-ar.dnom=2+292",
+      "expectation": "one-ar.numr=0+292|fraction=1+225|two-ar.dnom=2+292",
       "direction": "ltr",
       "variations": {
         "wght": 600.0
@@ -28977,7 +28977,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "١⁄٢",
-      "expectation": "one-ar.numr=0+292|fraction=1+123|two-ar.dnom=2+292",
+      "expectation": "one-ar.numr=0+292|fraction=1+225|two-ar.dnom=2+292",
       "direction": "ltr",
       "variations": {
         "wght": 700.0
@@ -28986,13 +28986,13 @@
     {
       "only": "Amiri2.ttf",
       "input": "١⁄٢٣ ١⁄٢٣",
-      "expectation": "one-ar.numr=0+292|fraction=1+123|two-ar.dnom=2+292|three-ar.dnom=3+292|space=4+292|one-ar.numr=5+292|fraction=6+123|two-ar.dnom=7+292|three-ar.dnom=8+292",
+      "expectation": "one-ar.numr=0+292|fraction=1+225|two-ar.dnom=2+292|three-ar.dnom=3+292|space=4+292|one-ar.numr=5+292|fraction=6+225|two-ar.dnom=7+292|three-ar.dnom=8+292",
       "direction": "ltr"
     },
     {
       "only": "Amiri2.ttf",
       "input": "١⁄٢٣ ١⁄٢٣",
-      "expectation": "one-ar.numr=0+292|fraction=1+123|two-ar.dnom=2+292|three-ar.dnom=3+292|space=4+292|one-ar.numr=5+292|fraction=6+123|two-ar.dnom=7+292|three-ar.dnom=8+292",
+      "expectation": "one-ar.numr=0+292|fraction=1+225|two-ar.dnom=2+292|three-ar.dnom=3+292|space=4+292|one-ar.numr=5+292|fraction=6+225|two-ar.dnom=7+292|three-ar.dnom=8+292",
       "direction": "ltr",
       "variations": {
         "wght": 500.0
@@ -29001,7 +29001,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "١⁄٢٣ ١⁄٢٣",
-      "expectation": "one-ar.numr=0+292|fraction=1+123|two-ar.dnom=2+292|three-ar.dnom=3+292|space=4+292|one-ar.numr=5+292|fraction=6+123|two-ar.dnom=7+292|three-ar.dnom=8+292",
+      "expectation": "one-ar.numr=0+292|fraction=1+225|two-ar.dnom=2+292|three-ar.dnom=3+292|space=4+292|one-ar.numr=5+292|fraction=6+225|two-ar.dnom=7+292|three-ar.dnom=8+292",
       "direction": "ltr",
       "variations": {
         "wght": 600.0
@@ -29010,7 +29010,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "١⁄٢٣ ١⁄٢٣",
-      "expectation": "one-ar.numr=0+292|fraction=1+123|two-ar.dnom=2+292|three-ar.dnom=3+292|space=4+292|one-ar.numr=5+292|fraction=6+123|two-ar.dnom=7+292|three-ar.dnom=8+292",
+      "expectation": "one-ar.numr=0+292|fraction=1+225|two-ar.dnom=2+292|three-ar.dnom=3+292|space=4+292|one-ar.numr=5+292|fraction=6+225|two-ar.dnom=7+292|three-ar.dnom=8+292",
       "direction": "ltr",
       "variations": {
         "wght": 700.0
