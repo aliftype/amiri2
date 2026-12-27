@@ -123,6 +123,7 @@ width = 430;
 }
 );
 script = arabic;
+sortName = arM1488;
 subCategory = Nonspacing;
 unicode = 69369;
 }

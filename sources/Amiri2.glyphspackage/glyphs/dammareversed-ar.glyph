@@ -52,5 +52,6 @@ scale = (-1,1);
 width = 370;
 }
 );
+sortName = arM2120;
 unicode = 1629;
 }

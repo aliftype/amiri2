@@ -60,5 +60,6 @@ ref = "yehFarsiSmall-ar";
 width = 330;
 }
 );
+sortName = arM2372;
 unicode = 2250;
 }

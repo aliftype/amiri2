@@ -68,5 +68,6 @@ ref = "openfathatan-ar";
 width = 439;
 }
 );
+sortName = arM3112;
 unicode = 2290;
 }

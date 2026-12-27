@@ -52,5 +52,6 @@ ref = "fathasmall-ar";
 width = 360;
 }
 );
+sortName = arM3120;
 unicode = 1562;
 }

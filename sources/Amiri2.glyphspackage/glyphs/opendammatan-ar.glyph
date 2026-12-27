@@ -70,5 +70,6 @@ ref = "damma-ar.small";
 width = 408;
 }
 );
+sortName = arM2136;
 unicode = 2289;
 }

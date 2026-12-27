@@ -158,5 +158,6 @@ nodes = (
 width = 256;
 }
 );
+sortName = arM2304;
 unicode = 1760;
 }

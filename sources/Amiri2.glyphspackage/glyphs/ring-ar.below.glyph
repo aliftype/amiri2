@@ -145,5 +145,6 @@ nodes = (
 width = 70;
 }
 );
+sortName = arM1261;
 subCategory = Nonspacing;
 }

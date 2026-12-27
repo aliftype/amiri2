@@ -52,4 +52,5 @@ ref = "fathatan-ar.small";
 width = 123;
 }
 );
+sortName = arM3109;
 }

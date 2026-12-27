@@ -36,4 +36,5 @@ ref = "alefabove-ar";
 width = 55;
 }
 );
+sortName = arM2353;
 }

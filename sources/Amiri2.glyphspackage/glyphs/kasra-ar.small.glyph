@@ -52,4 +52,5 @@ ref = "fatha-ar.small";
 width = 121;
 }
 );
+sortName = arM3105;
 }

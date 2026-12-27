@@ -68,5 +68,6 @@ ref = "toneloopabove-ar";
 width = 277;
 }
 );
+sortName = arM3204;
 unicode = 2287;
 }

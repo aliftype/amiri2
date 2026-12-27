@@ -44,5 +44,6 @@ ref = "seenabove-ar";
 width = 500;
 }
 );
+sortName = arM3356;
 unicode = 1763;
 }

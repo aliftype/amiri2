@@ -38,5 +38,7 @@ ref = "dammainverted-ar.urd";
 width = 400;
 }
 );
+script = arabic;
+sortName = arM1164;
 subCategory = Nonspacing;
 }

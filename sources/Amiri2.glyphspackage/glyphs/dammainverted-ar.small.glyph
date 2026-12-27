@@ -62,4 +62,5 @@ ref = "damma-ar.small";
 width = 114;
 }
 );
+sortName = arM2117;
 }

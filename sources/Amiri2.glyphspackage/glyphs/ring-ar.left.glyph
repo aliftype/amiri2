@@ -35,5 +35,6 @@ ref = "ring-ar";
 width = 70;
 }
 );
+sortName = arM1444;
 subCategory = Nonspacing;
 }
