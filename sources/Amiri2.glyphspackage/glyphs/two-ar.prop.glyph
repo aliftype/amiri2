@@ -24,4 +24,5 @@ ref = "two-ar";
 width = 460;
 }
 );
+sortName = arprop.ar3132;
 }

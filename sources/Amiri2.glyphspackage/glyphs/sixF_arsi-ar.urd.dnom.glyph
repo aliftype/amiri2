@@ -22,4 +22,5 @@ ref = "sixFarsi-ar.urd.small";
 width = 292;
 }
 );
+sortName = dnom.ar3175;
 }

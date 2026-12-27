@@ -51,7 +51,7 @@ scale = (0.6,0.6);
 width = 292;
 }
 );
-sortName = ar3135.small;
+sortName = zsmall.ar3135;
 sortNameKeep = ar3135.small;
 subCategory = Nonspacing;
 }

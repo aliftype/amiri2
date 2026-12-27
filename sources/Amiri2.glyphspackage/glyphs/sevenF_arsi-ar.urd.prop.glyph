@@ -24,4 +24,5 @@ ref = "sevenFarsi-ar.urd";
 width = 480;
 }
 );
+sortName = arprop.ar3178;
 }

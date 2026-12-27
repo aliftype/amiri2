@@ -45,7 +45,7 @@ scale = (0.8,0.8);
 width = 439;
 }
 );
-sortName = ar3138.2um;
+sortName = zmedium.ar3138;
 sortNameKeep = ar3138.2um;
 subCategory = Nonspacing;
 }
