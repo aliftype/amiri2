@@ -208,4 +208,11 @@ nodes = (
 width = 399;
 }
 );
+partsSettings = (
+{
+bottomValue = 400;
+name = Weight;
+topValue = 700;
+}
+);
 }
