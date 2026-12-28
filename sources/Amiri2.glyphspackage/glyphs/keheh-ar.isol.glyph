@@ -30,6 +30,10 @@ name = Gaf;
 pos = (848,687);
 },
 {
+name = GafCenter;
+pos = (948,591);
+},
+{
 name = RingBelow;
 pos = (846,604);
 },
@@ -163,6 +167,10 @@ pos = (454,-134);
 {
 name = Gaf;
 pos = (848,687);
+},
+{
+name = GafCenter;
+pos = (948,591);
 },
 {
 name = RingBelow;
