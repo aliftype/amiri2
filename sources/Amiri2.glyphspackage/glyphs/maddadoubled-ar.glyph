@@ -1,0 +1,129 @@
+{
+glyphname = "maddadoubled-ar";
+layers = (
+{
+anchors = (
+{
+name = _MarkAbove;
+pos = (0,781);
+},
+{
+name = _TashkilAbove;
+pos = (0,810);
+},
+{
+name = _TashkilAbove.alef;
+pos = (0,635);
+},
+{
+name = _TashkilAboveDot;
+pos = (0,810);
+},
+{
+name = _TashkilTashkilAbove;
+pos = (0,810);
+},
+{
+name = _TashkilTashkilAbove2;
+pos = (0,810);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+alignment = -1;
+ref = "maddalong-ar";
+},
+{
+closed = 1;
+nodes = (
+(-153,899,ls),
+(-149,903,o),
+(-145,906,o),
+(-139,905,cs),
+(-27,886,o),
+(72,893,o),
+(163,915,cs),
+(178,919,o),
+(172,940,o),
+(157,936,cs),
+(68,914,o),
+(-28,907,o),
+(-148,927,cs),
+(-154,928,o),
+(-158,925,o),
+(-162,921,cs),
+(-199,875,ls),
+(-208,861,o),
+(-190,851,o),
+(-183,862,cs)
+);
+}
+);
+width = 177;
+},
+{
+anchors = (
+{
+name = _MarkAbove;
+pos = (0,781);
+},
+{
+name = _TashkilAbove;
+pos = (0,810);
+},
+{
+name = _TashkilAbove.alef;
+pos = (0,635);
+},
+{
+name = _TashkilAboveDot;
+pos = (0,810);
+},
+{
+name = _TashkilTashkilAbove;
+pos = (0,810);
+},
+{
+name = _TashkilTashkilAbove2;
+pos = (0,810);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+alignment = -1;
+ref = "maddalong-ar";
+},
+{
+closed = 1;
+nodes = (
+(-158,905,ls),
+(-154,911,o),
+(-149,912,o),
+(-142,911,cs),
+(-27,893,o),
+(70,900,o),
+(159,922,cs),
+(177,926,o),
+(170,952,o),
+(152,948,cs),
+(66,926,o),
+(-29,919,o),
+(-153,940,cs),
+(-160,941,o),
+(-165,940,o),
+(-169,934,cs),
+(-207,885,ls),
+(-217,872,o),
+(-197,856,o),
+(-186,869,cs)
+);
+}
+);
+width = 177;
+}
+);
+sortName = arM2338;
+unicode = 2206;
+}

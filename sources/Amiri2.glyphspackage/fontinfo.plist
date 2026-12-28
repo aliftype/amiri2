@@ -98,6 +98,9 @@ smallcircleabove-ar
 hahabove-ar
 meemStopabove-ar
 maddalong-ar
+maddawaajib-ar
+maddadoubled-ar
+halfmaddaovermadda-ar
 noonabove-ar
 noonKasraabove-ar
 noonFathaabove-ar
@@ -139,6 +142,13 @@ wawBelow-ar
 openkasratan-ar
 kasra-ar.small2";
 name = Tashkil.below;
+},
+{
+code = "maddalong-ar
+maddawaajib-ar
+maddadoubled-ar
+halfmaddaovermadda-ar";
+name = Madda.long;
 },
 {
 code = "dotcenter-ar
@@ -1145,12 +1155,12 @@ lookup rlig_small_waw {
 # width on fly.
 lookup mark_alef {
 	# small waw
-	pos [wawSmall-ar.low] [maddalong-ar] <24 0 122 0>;
+	pos [wawSmall-ar.low] [@Madda.long] <24 0 122 0>;
 
 	# alef
-	pos [alef-ar.fina alef-ar.fina.wide alef-ar.fina.KafMemAlf alef-ar.fina.meem] [maddalong-ar] <122 0 122 0>;
+	pos [alef-ar.fina alef-ar.fina.wide alef-ar.fina.KafMemAlf alef-ar.fina.meem] [@Madda.long] <122 0 122 0>;
 	pos [alef-ar.fina.wide] [madda-ar] <171 0 171 0>;
-	pos [alef-ar.isol] [maddalong-ar] <73 0 146 0>;
+	pos [alef-ar.isol] [@Madda.long] <73 0 146 0>;
 
 	# Wider alef with marks
 	pos alef-ar.fina madda-ar <98 0 98 0>;
@@ -3113,7 +3123,7 @@ lookup rlig_heh_tooth {
 lookup rlig_wide_alef_1 {
 	sub	 @Tashkil.above
 		 alef-ar.fina'
-		 maddalong-ar
+		 @Madda.long
 	by	 alef-ar.fina.wide
 	;
 } rlig_wide_alef_1;
@@ -3941,14 +3951,14 @@ lookup kern_6 {
 	pos	 @Raa_1' <98 0 98 0>
 		 fatha-ar
 		 alefabove-ar.isol
-		[madda-ar maddalong-ar]
+		[madda-ar @Madda.long]
 	;
 
 	pos	 @Raa_1' <98 0 98 0>
 		 @RaaDalMarks
 		 fatha-ar
 		 alefabove-ar.isol
-		[madda-ar maddalong-ar]
+		[madda-ar @Madda.long]
 	;
 
 	pos	 @Raa_1' <98 0 98 0>
@@ -3956,7 +3966,7 @@ lookup kern_6 {
 		 @RaaDalMarks
 		 fatha-ar
 		 alefabove-ar.isol
-		[madda-ar maddalong-ar]
+		[madda-ar @Madda.long]
 	;
 
 	pos	 hamza-ar.isol' <98 0 98 0>
@@ -4009,7 +4019,7 @@ lookup mark_beh_2;
 			   shadda-ar sukun-ar dammainverted-ar noonghunnaabove-ar
 			   marksidewaysnoonghunna-ar fathaHorizont-ar vabove-ar vinvertedabove-ar
 			   dammareversed-ar fathatwodots-ar sukunround-ar sukunoval-ar
-			   smallcircleabove-ar hahabove-ar meemStopabove-ar maddalong-ar noonabove-ar
+			   smallcircleabove-ar hahabove-ar meemStopabove-ar @Madda.long noonabove-ar
 			   noonKasraabove-ar noonFathaabove-ar noonDammaabove-ar rhombusStopabove-ar
 			   dotStopabove-ar largerounddotabove-ar openfathatan-ar opendammatan-ar];
 lookup CrownVowel {
@@ -4209,7 +4219,7 @@ pos = -634;
 );
 name = Regular;
 userData = {
-GSCornerRadius = 15;
+GSCornerRadius = 11;
 };
 visible = 1;
 },
@@ -4256,7 +4266,7 @@ pos = -634;
 );
 name = Bold;
 userData = {
-GSCornerRadius = 4;
+GSCornerRadius = 13;
 GSOffsetHorizontal = 5;
 GSOffsetKeepCompatible = 1;
 GSOffsetVertical = 10;
