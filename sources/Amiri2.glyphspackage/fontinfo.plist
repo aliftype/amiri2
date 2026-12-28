@@ -790,7 +790,7 @@ lookup ccmp_1 {
 	sub ngoeh-ar by keheh-ar.isol gafsarkashabove-ar twodotshorizontalabove-ar;
 	sub gueh-ar by keheh-ar.isol gafsarkashabove-ar twodotsverticalbelow-ar;
 	#sub gafInvertedstroke-ar by keheh-ar.isol gafsarkashcenter-ar;
-	#sub graf-ar by keheh-ar.isol grafsarkashabove-ar;
+	sub graf-ar by keheh-ar.isol grafsarkashabove-ar;
 
 	sub kafswash-ar by kafswash-ar.isol;
 
@@ -1375,7 +1375,7 @@ lookup rlig_lellah_2 {
 				dotbelow_threedotsdownbelow-ar doublestroke-ar
 				fathasmall-ar.right fathasmall-ar.top fathasmall-ar.topright fourabove-ar
 				fourbelow-ar fourdotsabove-ar fourdotsbelow-ar gafsarkashabove-ar
-				hamzaabove-ar hamzaabove-ar.left hamzaabove-ar.right
+				grafsarkashabove-ar hamzaabove-ar hamzaabove-ar.left hamzaabove-ar.right
 				hamzabelow-ar hamzabelow-ar.alt
 				kasrasmall-ar.bottom kasrasmall-ar.bottomright kasrasmall-ar.left
 				miniKeheh-ar noonabove-ar.alt
@@ -3412,20 +3412,20 @@ lookup rlig_kasra {
 	;
 } rlig_kasra;
 
-# The gaf stroke has three shapes. The shape depends on the kaf form.
+# The gaf and graf strokes have three shapes. The shape depends on the kaf form.
 lookup rlig_gaf_stroke {
 	sub	[keheh-ar.fina kaf-ar.medi kaf-ar.medi.KafBaaMedi kaf-ar.medi.KafLam
 		 kaf-ar.medi.KafMemAlf kaf-ar.medi.PreHeh kaf-ar.init.KafBaaInit kaf-ar.init.KafLam
 		 kaf-ar.init.KafMemAlf kaf-ar.init.KafYaaIsol kaf-ar.init.YaaBari]
-		 gafsarkashabove-ar'
-	by	 gafsarkashabove-ar.alt2
+		[gafsarkashabove-ar grafsarkashabove-ar]'
+	by	[gafsarkashabove-ar.alt2 grafsarkashabove-ar.alt2]
 	;
 
 	sub	[kaf-ar.medi.KafHeh kaf-ar.medi.KafMemFina kaf-ar.medi.KafMemMedi
 		 kaf-ar.medi.KafRaaFina kaf-ar.medi.KafYaaFina
 		 kaf-ar.init.AboveHaa kaf-ar.init.KafMemInit kaf-ar.init.KafMemIsol]
-		 gafsarkashabove-ar'
-	by	 gafsarkashabove-ar.alt1
+		[gafsarkashabove-ar grafsarkashabove-ar]'
+	by	[gafsarkashabove-ar.alt1 grafsarkashabove-ar.alt1]
 	;
 } rlig_gaf_stroke;
 ";
