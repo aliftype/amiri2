@@ -1,0 +1,191 @@
+{
+glyphname = "tasheel-ar";
+layers = (
+{
+anchors = (
+{
+name = _MarkBelow;
+pos = (352,-312);
+},
+{
+name = _TashkilBelow;
+pos = (352,-327);
+},
+{
+name = _TashkilBelowDot;
+pos = (352,-327);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (-26,-620);
+ref = "lam-ar.fina";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (269,-705);
+ref = "twodotshorizontalabove-ar";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (232,-620);
+ref = "beh-ar.medi";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (388,-620);
+ref = "beh-ar.medi.BaaHehMedi";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (329,-620);
+ref = "heh-ar.medi.BaaHehMedi";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (513,-620);
+ref = "seen-ar.medi.beh.alt";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (653,-401);
+ref = "twodotshorizontalabove-ar";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (630,-647);
+ref = "beh-ar.init.seen";
+scale = (0.4,0.4);
+}
+);
+width = 703;
+},
+{
+anchors = (
+{
+name = _MarkBelow;
+pos = (352,-312);
+},
+{
+name = _TashkilBelow;
+pos = (352,-327);
+},
+{
+name = _TashkilBelowDot;
+pos = (352,-327);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (-26,-620);
+ref = "lam-ar.fina";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (269,-705);
+ref = "twodotshorizontalabove-ar";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (232,-620);
+ref = "beh-ar.medi";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (388,-620);
+ref = "beh-ar.medi.BaaHehMedi";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (329,-620);
+ref = "heh-ar.medi.BaaHehMedi";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (513,-620);
+ref = "seen-ar.medi.beh.alt";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (653,-401);
+ref = "twodotshorizontalabove-ar";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (630,-647);
+ref = "beh-ar.init.seen";
+scale = (0.4,0.4);
+}
+);
+width = 703;
+}
+);
+sortName = arM4212;
+unicode = 2203;
+}

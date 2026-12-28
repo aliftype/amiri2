@@ -1,0 +1,103 @@
+{
+glyphname = "qifabove-ar";
+layers = (
+{
+anchors = (
+{
+name = _MarkAbove;
+pos = (236,1270);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (249,1525);
+ref = "dotabove-ar";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (-25,1357);
+ref = "feh-ar.fina";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (422,1554);
+ref = "twodotshorizontalabove-ar";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (377,1357);
+ref = "feh-ar.init";
+scale = (0.4,0.4);
+}
+);
+width = 473;
+},
+{
+anchors = (
+{
+name = _MarkAbove;
+pos = (236,1270);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (249,1525);
+ref = "dotabove-ar";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (-25,1357);
+ref = "feh-ar.fina";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (422,1562);
+ref = "twodotshorizontalabove-ar";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (377,1357);
+ref = "feh-ar.init";
+scale = (0.4,0.4);
+}
+);
+width = 473;
+}
+);
+sortName = arM4168;
+unicode = 2270;
+}

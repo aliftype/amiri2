@@ -130,6 +130,13 @@ nodes = (
 width = 208;
 }
 );
+partsSettings = (
+{
+bottomValue = 400;
+name = Weight;
+topValue = 700;
+}
+);
 sortName = arM2352;
 unicode = 1648;
 }

@@ -1,0 +1,175 @@
+{
+glyphname = "assajdaabove-ar";
+layers = (
+{
+anchors = (
+{
+name = _MarkAbove;
+pos = (446,1270);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (52,1578);
+ref = "twodotshorizontalabove-ar";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (-19,1393);
+ref = "heh-ar.isol";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (128,1393);
+ref = "dal-ar.fina";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (428,1316);
+ref = "dotabove-ar";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (317,1393);
+ref = "hah-ar.medi.Finjani";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (530,1393);
+ref = "seen-ar.medi";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (757,1393);
+ref = "lam-ar.init";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (827,1393);
+ref = "alef-ar.isol";
+scale = (0.4,0.4);
+}
+);
+width = 893;
+},
+{
+anchors = (
+{
+name = _MarkAbove;
+pos = (446,1270);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (52,1578);
+ref = "twodotshorizontalabove-ar";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (-19,1393);
+ref = "heh-ar.isol";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (128,1393);
+ref = "dal-ar.fina";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (428,1316);
+ref = "dotabove-ar";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (317,1393);
+ref = "hah-ar.medi.Finjani";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (530,1393);
+ref = "seen-ar.medi";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (757,1393);
+ref = "lam-ar.init";
+scale = (0.4,0.4);
+},
+{
+alignment = -1;
+piece = {
+Weight = 1000;
+};
+pos = (827,1393);
+ref = "alef-ar.isol";
+scale = (0.4,0.4);
+}
+);
+width = 893;
+}
+);
+sortName = arM4152;
+unicode = 2267;
+}

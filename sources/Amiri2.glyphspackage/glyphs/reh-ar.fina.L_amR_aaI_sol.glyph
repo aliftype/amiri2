@@ -217,4 +217,11 @@ width = 292;
 }
 );
 metricLeft = "=reh-ar";
+partsSettings = (
+{
+bottomValue = 400;
+name = Weight;
+topValue = 700;
+}
+);
 }

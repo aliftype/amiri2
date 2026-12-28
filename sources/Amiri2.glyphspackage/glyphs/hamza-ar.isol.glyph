@@ -142,6 +142,13 @@ nodes = (
 width = 381;
 }
 );
+partsSettings = (
+{
+bottomValue = 400;
+name = Weight;
+topValue = 700;
+}
+);
 sortName = ar0000.0;
 sortNameKeep = ar0006;
 }
