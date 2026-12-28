@@ -18,16 +18,16 @@ GPOS_Context = "* gafsarkashabove-ar.alt2 &";
 };
 },
 {
-name = Dash;
-pos = (829,771);
-},
-{
 name = DotAbove;
 pos = (648,708);
 },
 {
 name = DotBelow;
 pos = (454,-134);
+},
+{
+name = Gaf;
+pos = (829,771);
 },
 {
 name = RingBelow;
@@ -165,16 +165,16 @@ GPOS_Context = "* gafsarkashabove-ar.alt2 &";
 };
 },
 {
-name = Dash;
-pos = (829,771);
-},
-{
 name = DotAbove;
 pos = (648,708);
 },
 {
 name = DotBelow;
 pos = (454,-134);
+},
+{
+name = Gaf;
+pos = (829,771);
 },
 {
 name = RingBelow;

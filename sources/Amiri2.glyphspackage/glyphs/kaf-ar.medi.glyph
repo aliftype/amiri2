@@ -4,10 +4,17 @@ layers = (
 {
 anchors = (
 {
-name = "*Dash";
+name = "*Gaf";
 pos = (339,795);
 userData = {
 GPOS_Context = "* & [twodotshorizontalabove-ar threedotsupabove-ar]";
+};
+},
+{
+name = "*TashkilAbove";
+pos = (193,801);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_Gaf @mark_TashkilAboveDot]; * @mark_Gaf &";
 };
 },
 {
@@ -18,16 +25,16 @@ GPOS_Context = "* gafsarkashabove-ar.alt2 &";
 };
 },
 {
-name = Dash;
-pos = (286,771);
-},
-{
 name = DotAbove;
 pos = (105,708);
 },
 {
 name = DotBelow;
 pos = (371,-98);
+},
+{
+name = Gaf;
+pos = (286,771);
 },
 {
 name = RingBelow;
@@ -127,10 +134,17 @@ width = 588;
 {
 anchors = (
 {
-name = "*Dash";
+name = "*Gaf";
 pos = (339,795);
 userData = {
 GPOS_Context = "* & [twodotshorizontalabove-ar threedotsupabove-ar]";
+};
+},
+{
+name = "*TashkilAbove";
+pos = (193,801);
+userData = {
+GPOS_Context = "lookupflag UseMarkFilteringSet [@mark_Gaf @mark_TashkilAboveDot]; * @mark_Gaf &";
 };
 },
 {
@@ -141,16 +155,16 @@ GPOS_Context = "* gafsarkashabove-ar.alt2 &";
 };
 },
 {
-name = Dash;
-pos = (286,771);
-},
-{
 name = DotAbove;
 pos = (105,708);
 },
 {
 name = DotBelow;
 pos = (371,-98);
+},
+{
+name = Gaf;
+pos = (286,771);
 },
 {
 name = RingBelow;

@@ -4,16 +4,16 @@ layers = (
 {
 anchors = (
 {
-name = Dash;
-pos = (184,815);
-},
-{
 name = DotAbove;
 pos = (-94,767);
 },
 {
 name = DotBelow;
 pos = (171,146);
+},
+{
+name = Gaf;
+pos = (184,815);
 },
 {
 name = RingBelow;
@@ -113,16 +113,16 @@ width = 541;
 {
 anchors = (
 {
-name = Dash;
-pos = (184,815);
-},
-{
 name = DotAbove;
 pos = (-94,767);
 },
 {
 name = DotBelow;
 pos = (171,146);
+},
+{
+name = Gaf;
+pos = (184,815);
 },
 {
 name = RingBelow;
