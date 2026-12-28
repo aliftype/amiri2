@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "e7e7c8bf9195a1edf45992babca516c1975ed3f3"
+    "Amiri2.ttf": "426a95bade9ef6e1f715f00f28f5f5325bd35773"
   },
   "tests": [
     {
@@ -30135,6 +30135,35 @@
       "only": "Amiri2.ttf",
       "input": "اللَّ𐻲ه",
       "expectation": "heh-ar.fina.Lellah=6+352|squarefilledbelow-ar=2@0,127+0|fatha-ar.small=2@65,-164+0|shadda-ar=2@-135,-215+0|lam-ar.medi.Lellah=2+230|lam-ar.init.Lellah=1+155|alef-ar.isol=0+217",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "𐻐",
+      "expectation": "biblicalendofverse-ar=0+844"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "𐻐",
+      "expectation": "biblicalendofverse-ar=0+844",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "𐻐",
+      "expectation": "biblicalendofverse-ar=0+844",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "𐻐",
+      "expectation": "biblicalendofverse-ar=0+844",
       "variations": {
         "wght": 700.0
       }
