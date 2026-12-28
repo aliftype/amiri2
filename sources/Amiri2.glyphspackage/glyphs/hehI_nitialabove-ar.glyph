@@ -1,0 +1,53 @@
+{
+category = Mark;
+direction = RTL;
+glyphname = "hehInitialabove-ar";
+layers = (
+{
+anchors = (
+{
+name = _MarkAbove;
+pos = (149,1270);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+alignment = -1;
+piece = {
+Weight = 600;
+};
+pos = (-38,1313);
+ref = "heh-ar.isol2";
+scale = (0.578,0.578);
+}
+);
+width = 298;
+},
+{
+anchors = (
+{
+name = _MarkAbove;
+pos = (149,1270);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (-38,1313);
+ref = "heh-ar.isol2";
+scale = (0.578,0.578);
+}
+);
+width = 298;
+}
+);
+script = arabic;
+sortName = arM4142;
+subCategory = Nonspacing;
+unicode = 69367;
+}

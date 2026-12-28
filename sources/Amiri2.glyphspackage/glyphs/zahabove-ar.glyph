@@ -1,0 +1,83 @@
+{
+glyphname = "zahabove-ar";
+layers = (
+{
+anchors = (
+{
+name = TashkilTashkilAbove;
+pos = (197,1823);
+},
+{
+name = _MarkAbove;
+pos = (197,1270);
+},
+{
+name = _ZahAbove;
+pos = (197,1312);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+alignment = -1;
+piece = {
+Weight = 600;
+};
+pos = (-28,1334);
+ref = "tah-ar.isol";
+scale = (0.578,0.578);
+},
+{
+alignment = -1;
+piece = {
+Weight = 600;
+};
+pos = (299,1577);
+ref = "dotabove-ar";
+scale = (0.578,0.578);
+}
+);
+width = 395;
+},
+{
+anchors = (
+{
+name = TashkilTashkilAbove;
+pos = (197,1823);
+},
+{
+name = _MarkAbove;
+pos = (197,1270);
+},
+{
+name = _ZahAbove;
+pos = (197,1312);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (-28,1334);
+ref = "tah-ar.isol";
+scale = (0.578,0.578);
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (299,1577);
+ref = "dotabove-ar";
+scale = (0.578,0.578);
+}
+);
+width = 395;
+}
+);
+sortName = arM2360;
+unicode = 2253;
+}

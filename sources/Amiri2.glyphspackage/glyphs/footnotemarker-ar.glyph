@@ -176,6 +176,13 @@ nodes = (
 width = 812;
 }
 );
+partsSettings = (
+{
+bottomValue = 400;
+name = Weight;
+topValue = 700;
+}
+);
 subCategory = Format;
 unicode = 1538;
 }

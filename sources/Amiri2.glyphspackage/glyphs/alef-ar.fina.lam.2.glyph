@@ -101,6 +101,10 @@ name = TashkilAbove.madda;
 pos = (134,786);
 },
 {
+name = TashkilAbove.yehbarree;
+pos = (115,740);
+},
+{
 name = TashkilBelow;
 pos = (151,-327);
 },
@@ -266,6 +270,10 @@ pos = (49,801);
 {
 name = TashkilAbove.madda;
 pos = (134,786);
+},
+{
+name = TashkilAbove.yehbarree;
+pos = (110,755);
 },
 {
 name = TashkilBelow;

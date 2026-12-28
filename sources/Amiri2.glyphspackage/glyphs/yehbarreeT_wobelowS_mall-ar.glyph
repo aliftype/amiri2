@@ -1,0 +1,61 @@
+{
+category = Letter;
+direction = RTL;
+glyphname = "yehbarreeTwobelowSmall-ar";
+layers = (
+{
+anchors = (
+{
+name = TashkilAbove;
+pos = (205,417);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+alignment = -1;
+ref = "yehSmall-ar";
+},
+{
+alignment = -1;
+piece = {
+Weight = 600;
+};
+pos = (207,-132);
+ref = "twodotshorizontalabove-ar";
+scale = (0.578,0.578);
+}
+);
+width = 407;
+},
+{
+anchors = (
+{
+name = TashkilAbove;
+pos = (205,417);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+alignment = -1;
+ref = "yehSmall-ar";
+},
+{
+alignment = -1;
+piece = {
+Weight = 800;
+};
+pos = (207,-132);
+ref = "twodotshorizontalabove-ar";
+scale = (0.578,0.578);
+}
+);
+width = 407;
+}
+);
+script = arabic;
+sortName = ar1318;
+subCategory = Modifier;
+unicode = 69317;
+}

@@ -244,4 +244,11 @@ width = 634;
 );
 metricLeft = "=meem-ar.fina.KafMemFinaExtended";
 metricRight = "=heh-ar.init";
+partsSettings = (
+{
+bottomValue = 400;
+name = Weight;
+topValue = 700;
+}
+);
 }

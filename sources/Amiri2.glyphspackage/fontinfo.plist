@@ -1872,7 +1872,7 @@ lookup SmallTashkil {
 } SmallTashkil;
 
 lookup rlig_shadda {
-	sub	[shadda-ar dotStopabove-ar yehFarsiabove-ar]
+	sub	[shadda-ar dotStopabove-ar zahabove-ar yehFarsiabove-ar yehbarreeTwobelowabove-ar]
 		 @ShaddaTashkil' lookup SmallTashkil
 	;
 
