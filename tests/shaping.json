@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "d7821fda04ce64c455e1ac6c4b308da63ecee12c"
+    "Amiri2.ttf": "016a888b0de3b9eea79e7c3eca44d8d353a6c329"
   },
   "tests": [
     {
@@ -29932,6 +29932,64 @@
       "only": "Amiri2.ttf",
       "input": "ࢰمب",
       "expectation": "dotbelow-ar=2@439,-288+0|beh-ar.fina=2+883|meem-ar.medi.KafMemMedi=1+216|gafsarkashcenter-ar.alt1=0@188,490+0|kaf-ar.init.KafMemInit=0+541",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ࢆ ࢆ‍ ‍ࢆ‍ ‍ࢆ",
+      "expectation": "twodotshorizontalbelow-ar.small=10@182,-173+0|beh-ar.medi.thin=10+371|space=8+0|space=8+292|space=6+0|twodotshorizontalbelow-ar.small=6@182,-173+0|beh-ar.medi.thin=6+371|space=4+0|space=4+292|space=2+0|twodotshorizontalbelow-ar.small=2@140,-222+0|beh-ar.init.thin=2+285|space=1+292|twodotshorizontalbelow-ar.small=0@140,-222+0|beh-ar.init.thin=0+285"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ࢆ ࢆ‍ ‍ࢆ‍ ‍ࢆ",
+      "expectation": "twodotshorizontalbelow-ar.small=10@182,-173+0|beh-ar.medi.thin=10+371|space=8+0|space=8+292|space=6+0|twodotshorizontalbelow-ar.small=6@182,-173+0|beh-ar.medi.thin=6+371|space=4+0|space=4+292|space=2+0|twodotshorizontalbelow-ar.small=2@140,-222+0|beh-ar.init.thin=2+285|space=1+292|twodotshorizontalbelow-ar.small=0@140,-222+0|beh-ar.init.thin=0+285",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ࢆ ࢆ‍ ‍ࢆ‍ ‍ࢆ",
+      "expectation": "twodotshorizontalbelow-ar.small=10@182,-173+0|beh-ar.medi.thin=10+371|space=8+0|space=8+292|space=6+0|twodotshorizontalbelow-ar.small=6@182,-173+0|beh-ar.medi.thin=6+371|space=4+0|space=4+292|space=2+0|twodotshorizontalbelow-ar.small=2@140,-222+0|beh-ar.init.thin=2+285|space=1+292|twodotshorizontalbelow-ar.small=0@140,-222+0|beh-ar.init.thin=0+285",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ࢆ ࢆ‍ ‍ࢆ‍ ‍ࢆ",
+      "expectation": "twodotshorizontalbelow-ar.small=10@182,-173+0|beh-ar.medi.thin=10+371|space=8+0|space=8+292|space=6+0|twodotshorizontalbelow-ar.small=6@182,-173+0|beh-ar.medi.thin=6+371|space=4+0|space=4+292|space=2+0|twodotshorizontalbelow-ar.small=2@140,-222+0|beh-ar.init.thin=2+285|space=1+292|twodotshorizontalbelow-ar.small=0@140,-222+0|beh-ar.init.thin=0+285",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "𐻆 𐻆‍ ‍𐻆‍ ‍𐻆",
+      "expectation": "dotabove-ar.small=10@189,374+0|beh-ar.medi.thin=10+371|space=8+0|space=8+292|space=6+0|dotabove-ar.small=6@189,374+0|beh-ar.medi.thin=6+371|space=4+0|space=4+292|space=2+0|dotabove-ar.small=2@115,449+0|beh-ar.init.thin=2+285|space=1+292|dotabove-ar.small=0@115,449+0|beh-ar.init.thin=0+285"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "𐻆 𐻆‍ ‍𐻆‍ ‍𐻆",
+      "expectation": "dotabove-ar.small=10@190,374+0|beh-ar.medi.thin=10+371|space=8+0|space=8+292|space=6+0|dotabove-ar.small=6@190,374+0|beh-ar.medi.thin=6+371|space=4+0|space=4+292|space=2+0|dotabove-ar.small=2@115,449+0|beh-ar.init.thin=2+285|space=1+292|dotabove-ar.small=0@115,449+0|beh-ar.init.thin=0+285",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "𐻆 𐻆‍ ‍𐻆‍ ‍𐻆",
+      "expectation": "dotabove-ar.small=10@190,374+0|beh-ar.medi.thin=10+371|space=8+0|space=8+292|space=6+0|dotabove-ar.small=6@190,374+0|beh-ar.medi.thin=6+371|space=4+0|space=4+292|space=2+0|dotabove-ar.small=2@115,449+0|beh-ar.init.thin=2+285|space=1+292|dotabove-ar.small=0@115,449+0|beh-ar.init.thin=0+285",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "𐻆 𐻆‍ ‍𐻆‍ ‍𐻆",
+      "expectation": "dotabove-ar.small=10@191,374+0|beh-ar.medi.thin=10+371|space=8+0|space=8+292|space=6+0|dotabove-ar.small=6@191,374+0|beh-ar.medi.thin=6+371|space=4+0|space=4+292|space=2+0|dotabove-ar.small=2@115,449+0|beh-ar.init.thin=2+285|space=1+292|dotabove-ar.small=0@115,449+0|beh-ar.init.thin=0+285",
       "variations": {
         "wght": 700.0
       }

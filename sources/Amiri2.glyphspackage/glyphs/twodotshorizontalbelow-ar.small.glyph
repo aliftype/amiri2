@@ -1,0 +1,50 @@
+{
+glyphname = "twodotshorizontalbelow-ar.small";
+layers = (
+{
+anchors = (
+{
+name = _TwoDotsBelow;
+pos = (-40,51);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+alignment = -1;
+pos = (-113,-848);
+ref = "toneonedotabove-ar";
+},
+{
+alignment = -1;
+pos = (-181,-862);
+ref = "toneonedotabove-ar";
+}
+);
+width = 76;
+},
+{
+anchors = (
+{
+name = _TwoDotsBelow;
+pos = (-40,51);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+alignment = -1;
+pos = (-113,-848);
+ref = "toneonedotabove-ar";
+},
+{
+alignment = -1;
+pos = (-181,-862);
+ref = "toneonedotabove-ar";
+}
+);
+width = 76;
+}
+);
+sortName = arM1210;
+}

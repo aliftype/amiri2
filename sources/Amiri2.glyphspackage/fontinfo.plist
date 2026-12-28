@@ -821,6 +821,7 @@ lookup ccmp_1 {
 	sub noonRingabove-ar by noon-ar.isol ring-ar.above;
 	sub noonVabove-ar by noon-ar.isol dotabove-ar vabove-ar;
 	sub noonVinvertedabove-ar by noon-ar.isol vinvertedabove-ar;
+	sub noonThin-ar by beh-ar.init.thin dotabove-ar.small;
 
 	# Heh family
 	sub heh-ar by heh-ar.isol;
@@ -867,7 +868,7 @@ lookup ccmp_1 {
 	sub yehTail-ar by yeh-ar.isol yeh.tail;
 	sub yehTwodotsbelowNoonabove-ar by yeh-ar.isol twodotshorizontalbelow-ar noonabove-ar.alt;
 	sub yehRohingya-ar by yehRohingya-ar.isol;
-	#sub yehthin-ar.init by beh-ar.init.thin twodotshorizontalbelow-ar.small;
+	sub yehThin-ar by beh-ar.init.thin twodotshorizontalbelow-ar.small;
 
 	# Bari Ye family
 	sub yehbarree-ar by yehbarree-ar.isol;
@@ -945,7 +946,7 @@ lookup init {
 
 lookup medi {
 	sub beh-ar.isol by beh-ar.medi;
-	#sub beh-ar.init.thin by beh-ar.medi.thin;
+	sub beh-ar.init.thin by beh-ar.medi.thin;
 	sub hah-ar.isol by hah-ar.medi;
 	sub seen-ar.isol by seen-ar.medi;
 	sub sad-ar.isol by sad-ar.medi;
@@ -975,6 +976,7 @@ lookup medi {
 lookup fina {
 	sub alef-ar.isol by alef-ar.fina;
 	sub beh-ar.isol by beh-ar.fina;
+	sub beh-ar.init.thin by beh-ar.medi.thin;
 	sub hah-ar.isol by hah-ar.fina;
 	sub dal-ar.isol by dal-ar.fina;
 	sub reh-ar.isol by reh-ar.fina;
@@ -1371,7 +1373,8 @@ lookup rlig_lellah_2 {
 # Letter marks, without the madda, the wasla and the small meem.
 @LetterMarks = [@dotcenter alefabove-ar.alt commaabove-ar dotStopabove-ar.bottom
 				dotStopabove-ar.left dotStopabove-ar.right dotStopabove-ar.top
-				dotabove-ar dotabove-ar.alt dotabove_threedotsupabove-ar dotbelow-ar
+				dotabove-ar dotabove-ar.alt dotabove-ar.small
+				dotabove_threedotsupabove-ar dotbelow-ar
 				dotbelow_threedotsdownbelow-ar doublestroke-ar
 				fathasmall-ar.right fathasmall-ar.top fathasmall-ar.topright fourabove-ar
 				fourbelow-ar fourdotsabove-ar fourdotsbelow-ar gafsarkashabove-ar
@@ -1384,7 +1387,8 @@ lookup rlig_lellah_2 {
 				tahbelow-ar tehabove-ar threeabove-ar threedotsdownabove-ar
 				threedotsdownbelow-ar threedotshorizontalbelow-ar threedotsupabove-ar
 				threedotsupbelow-ar twoabove-ar twodotshorizontalabove-ar
-				twodotshorizontalbelow-ar twodotsverticalabove-ar twodotsverticalbelow-ar
+				twodotshorizontalbelow-ar twodotshorizontalbelow-ar.small
+				twodotsverticalabove-ar twodotsverticalbelow-ar
 				vabove-ar vbelow-ar vinvertedabove-ar vinvertedbelow-ar wavyhamzaabove-ar
 				wavyhamzabelow-ar yeh.tail];
 

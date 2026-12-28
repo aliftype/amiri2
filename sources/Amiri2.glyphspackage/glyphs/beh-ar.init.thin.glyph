@@ -1,0 +1,317 @@
+{
+glyphname = "beh-ar.init.thin";
+layers = (
+{
+anchors = (
+{
+name = "*AlefAbove";
+pos = (166,479);
+userData = {
+GPOS_Context = "* &";
+};
+},
+{
+name = "*TashkilAbove";
+pos = (90,801);
+userData = {
+GPOS_Context = "* hamzaabove-ar &";
+};
+},
+{
+name = "*TwoDotsBelow";
+pos = (164,-171);
+userData = {
+GPOS_Context = "* twodotshorizontalabove-ar &";
+};
+},
+{
+name = DigitAbove;
+pos = (115,500);
+},
+{
+name = DigitBelow;
+pos = (129,-171);
+},
+{
+name = DotAbove;
+pos = (115,500);
+},
+{
+name = DotAbove.twodotsvertical;
+pos = (120,402);
+},
+{
+name = DotBelow;
+pos = (129,-171);
+},
+{
+name = DotBelow.v;
+pos = (203,-171);
+},
+{
+name = DotBelow.vinverted;
+pos = (154,-171);
+},
+{
+name = DotBelowAlt;
+pos = (162,-366);
+},
+{
+name = HamzaAbove;
+pos = (115,500);
+},
+{
+name = HamzaBelow;
+pos = (203,-171);
+},
+{
+name = RingBelow;
+pos = (134,55);
+},
+{
+name = TaaAbove;
+pos = (115,403);
+},
+{
+name = TashkilAbove;
+pos = (146,801);
+},
+{
+name = TashkilBelow;
+pos = (105,-327);
+},
+{
+name = TwoDotsAbove;
+pos = (83,500);
+},
+{
+name = TwoDotsAbove.fourdots;
+pos = (83,378);
+},
+{
+name = TwoDotsAbove.threedots;
+pos = (83,378);
+},
+{
+name = TwoDotsAbove.threedotsdown;
+pos = (83,402);
+},
+{
+name = TwoDotsBelow;
+pos = (100,-171);
+},
+{
+name = TwoDotsBelow.threedots;
+pos = (93,-171);
+},
+{
+name = TwoDotsBelow.threedotshorizontal;
+pos = (164,-171);
+},
+{
+name = TwoDotsBelow.threedotsup;
+pos = (105,-171);
+},
+{
+name = TwoDotsBelowAlt;
+pos = (108,-366);
+},
+{
+name = VAbove;
+pos = (116,403);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+closed = 1;
+nodes = (
+(128,-6,o),
+(165,6,o),
+(198,50,cs),
+(237,101,o),
+(225,211,o),
+(202,260,cs),
+(196,272,o),
+(188,273,o),
+(183,260,cs),
+(174,239,ls),
+(170,230,o),
+(174,222,o),
+(177,214,cs),
+(194,168,o),
+(201,128,o),
+(204,93,c),
+(211,101,l),
+(140,88,o),
+(72,80,o),
+(0,90,cs),
+(-21,93,o),
+(-30,86,o),
+(-27,67,c),
+(-21,23,o),
+(-12,1,o),
+(0,0,cs)
+);
+}
+);
+width = 285;
+},
+{
+anchors = (
+{
+name = "*AlefAbove";
+pos = (166,479);
+userData = {
+GPOS_Context = "* &";
+};
+},
+{
+name = "*TashkilAbove";
+pos = (90,801);
+userData = {
+GPOS_Context = "* hamzaabove-ar &";
+};
+},
+{
+name = "*TwoDotsBelow";
+pos = (164,-171);
+userData = {
+GPOS_Context = "* twodotshorizontalabove-ar &";
+};
+},
+{
+name = DigitAbove;
+pos = (115,500);
+},
+{
+name = DigitBelow;
+pos = (129,-171);
+},
+{
+name = DotAbove;
+pos = (115,500);
+},
+{
+name = DotAbove.twodotsvertical;
+pos = (120,402);
+},
+{
+name = DotBelow;
+pos = (129,-171);
+},
+{
+name = DotBelow.v;
+pos = (203,-171);
+},
+{
+name = DotBelow.vinverted;
+pos = (154,-171);
+},
+{
+name = DotBelowAlt;
+pos = (162,-366);
+},
+{
+name = HamzaAbove;
+pos = (115,500);
+},
+{
+name = HamzaBelow;
+pos = (203,-171);
+},
+{
+name = RingBelow;
+pos = (134,55);
+},
+{
+name = TaaAbove;
+pos = (115,403);
+},
+{
+name = TashkilAbove;
+pos = (146,801);
+},
+{
+name = TashkilBelow;
+pos = (105,-327);
+},
+{
+name = TwoDotsAbove;
+pos = (83,500);
+},
+{
+name = TwoDotsAbove.fourdots;
+pos = (83,378);
+},
+{
+name = TwoDotsAbove.threedots;
+pos = (83,378);
+},
+{
+name = TwoDotsAbove.threedotsdown;
+pos = (83,402);
+},
+{
+name = TwoDotsBelow;
+pos = (100,-171);
+},
+{
+name = TwoDotsBelow.threedots;
+pos = (93,-171);
+},
+{
+name = TwoDotsBelow.threedotshorizontal;
+pos = (164,-171);
+},
+{
+name = TwoDotsBelow.threedotsup;
+pos = (105,-171);
+},
+{
+name = TwoDotsBelowAlt;
+pos = (108,-366);
+},
+{
+name = VAbove;
+pos = (115,402);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+closed = 1;
+nodes = (
+(128,-21,o),
+(166,1,o),
+(202,49,cs),
+(247,107,o),
+(232,222,o),
+(209,280,cs),
+(202,298,o),
+(189,300,o),
+(182,285,cs),
+(165,250,ls),
+(158,236,o),
+(165,229,o),
+(170,217,cs),
+(192,163,o),
+(201,123,o),
+(201,89,c),
+(213,113,l),
+(149,98,o),
+(60,91,o),
+(-2,105,cs),
+(-24,109,o),
+(-38,101,o),
+(-42,80,cs),
+(-44,64,o),
+(-35,-13,o),
+(-1,-15,cs)
+);
+}
+);
+width = 285;
+}
+);
+}
