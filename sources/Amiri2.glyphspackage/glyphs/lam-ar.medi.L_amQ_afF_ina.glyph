@@ -24,6 +24,10 @@ name = TashkilBelow;
 pos = (0,-327);
 },
 {
+name = TashkilBelow.square;
+pos = (175,-327);
+},
+{
 name = TwoDotsAbove;
 pos = (75,829);
 },
@@ -116,6 +120,10 @@ pos = (68,801);
 {
 name = TashkilBelow;
 pos = (0,-327);
+},
+{
+name = TashkilBelow.square;
+pos = (175,-327);
 },
 {
 name = TwoDotsAbove;

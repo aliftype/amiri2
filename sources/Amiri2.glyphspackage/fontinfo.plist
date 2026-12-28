@@ -124,6 +124,8 @@ kasra-ar
 dotvowelbelow-ar
 doubleverticalbarbelow-ar
 largerounddotbelow-ar
+squarebelow-ar
+squarefilledbelow-ar
 rhombusStopbelow-ar
 meembelow-ar
 noonKasrabelow-ar
@@ -1526,6 +1528,13 @@ lookup rlig_lellah_4 {
 		 lam-ar.medi' lookup LamMediLellah
 		 shadda-ar'
 		 @xF'
+		 @Hf' lookup HehFinaLellah
+	;
+	sub	 lam-ar.init' lookup LamInitLellah
+		 lam-ar.medi' lookup LamMediLellah
+		 shadda-ar'
+		 @xF'
+		 squarefilledbelow-ar'
 		 @Hf' lookup HehFinaLellah
 	;
 
@@ -3387,6 +3396,7 @@ lookup KasraAynFina {
 	sub sukunovalbelow-ar			by sukunovalbelow-ar kashida-ar.2;
 	sub wawBelow-ar					by wawBelow-ar kashida-ar.2;
 	sub doubleverticalbarbelow-ar	by doubleverticalbarbelow-ar kashida-ar.2;
+	sub squarefilledbelow-ar		by squarefilledbelow-ar kashida-ar.2;
 } KasraAynFina;
 
 # and final ح
@@ -3405,6 +3415,7 @@ lookup KasraHaaFina {
 	sub sukunovalbelow-ar			by sukunovalbelow-ar kashida-ar.1;
 	sub wawBelow-ar					by wawBelow-ar kashida-ar.1;
 	sub doubleverticalbarbelow-ar	by doubleverticalbarbelow-ar kashida-ar.1;
+	sub squarefilledbelow-ar		by squarefilledbelow-ar kashida-ar.1;
 } KasraHaaFina;
 
 lookup rlig_kasra {
