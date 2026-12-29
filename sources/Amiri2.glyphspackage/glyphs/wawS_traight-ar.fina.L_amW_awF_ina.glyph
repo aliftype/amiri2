@@ -1,0 +1,193 @@
+{
+glyphname = "wawStraight-ar.fina.LamWawFina";
+layers = (
+{
+anchors = (
+{
+name = "*TashkilAbove";
+pos = (69,801);
+userData = {
+GPOS_Context = "* hamzaabove-ar &";
+};
+},
+{
+name = DigitAbove;
+pos = (118,400);
+},
+{
+name = DotAbove;
+pos = (118,400);
+},
+{
+name = HamzaAbove;
+pos = (118,400);
+},
+{
+name = TashkilAbove;
+pos = (69,801);
+},
+{
+name = TashkilAbove.alef;
+pos = (115,317);
+},
+{
+name = TashkilBelow;
+pos = (135,-327);
+},
+{
+name = TwoDotsAbove;
+pos = (64,400);
+},
+{
+name = VAbove;
+pos = (160,372);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+closed = 1;
+nodes = (
+(137,105,o),
+(113,110,o),
+(107,123,c),
+(112,139,o),
+(122,147,o),
+(138,146,cs),
+(154,145,o),
+(168,133,o),
+(180,110,c)
+);
+},
+{
+closed = 1;
+nodes = (
+(208,-123,o),
+(212,-203,o),
+(212,-237,cs),
+(212,-259,o),
+(217,-265,o),
+(227,-265,cs),
+(237,-265,o),
+(241,-259,o),
+(242,-237,cs),
+(243,-190,o),
+(249,-5,o),
+(254,30,cs),
+(263,93,o),
+(253,154,o),
+(222,212,cs),
+(206,242,o),
+(189,255,o),
+(170,252,cs),
+(124,245,o),
+(92,208,o),
+(74,142,cs),
+(56,76,o),
+(62,37,o),
+(91,25,cs),
+(120,13,o),
+(159,12,o),
+(209,21,c)
+);
+}
+);
+width = 240;
+},
+{
+anchors = (
+{
+name = "*TashkilAbove";
+pos = (71,801);
+userData = {
+GPOS_Context = "* hamzaabove-ar &";
+};
+},
+{
+name = DigitAbove;
+pos = (120,400);
+},
+{
+name = DotAbove;
+pos = (120,400);
+},
+{
+name = HamzaAbove;
+pos = (120,400);
+},
+{
+name = TashkilAbove;
+pos = (71,801);
+},
+{
+name = TashkilAbove.alef;
+pos = (117,317);
+},
+{
+name = TashkilBelow;
+pos = (137,-327);
+},
+{
+name = TwoDotsAbove;
+pos = (66,400);
+},
+{
+name = VAbove;
+pos = (162,372);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+closed = 1;
+nodes = (
+(139,105,o),
+(115,110,o),
+(109,123,c),
+(114,139,o),
+(124,147,o),
+(140,146,cs),
+(156,145,o),
+(170,133,o),
+(182,110,c)
+);
+},
+{
+closed = 1;
+nodes = (
+(201,-116,o),
+(205,-191,o),
+(205,-217,cs),
+(205,-246,o),
+(208,-266,o),
+(226,-266,cs),
+(244,-266,o),
+(247,-246,o),
+(247,-217,cs),
+(247,-170,o),
+(256,-8,o),
+(261,30,cs),
+(271,101,o),
+(262,164,o),
+(236,219,cs),
+(220,251,o),
+(199,267,o),
+(170,267,cs),
+(126,266,o),
+(92,227,o),
+(71,150,cs),
+(50,73,o),
+(55,27,o),
+(87,12,cs),
+(112,1,o),
+(150,-3,o),
+(199,3,c)
+);
+}
+);
+width = 240;
+}
+);
+metricLeft = "=heh-ar.isol";
+sortName = ar1074;
+}
