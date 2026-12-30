@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "34854bd18ee26178634943273da7cbd838452b85"
+    "Amiri2.ttf": "0652febd25010be204e3f52b597c02ccee4fd3a9"
   },
   "tests": [
     {
@@ -30750,6 +30750,35 @@
     },
     {
       "only": "Amiri2.ttf",
+      "input": "ه࣡",
+      "expectation": "safhaabove-ar=0+0|heh-ar.isol2=0+634"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ه࣡",
+      "expectation": "safhaabove-ar=0+0|heh-ar.isol2=0+634",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ه࣡",
+      "expectation": "safhaabove-ar=0+0|heh-ar.isol2=0+634",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "ه࣡",
+      "expectation": "safhaabove-ar=0+0|heh-ar.isol2=0+634",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
       "input": "◌̅",
       "expectation": "overlinecomb=0+0|dottedCircle=0+679"
     },
@@ -33151,6 +33180,35 @@
       "only": "Amiri2.ttf",
       "input": "◌࣠",
       "expectation": "footnotemarkerabove-ar=0@123,-679+0|dottedCircle=0+679",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "◌࣡",
+      "expectation": "safhaabove-ar=0@82,-679+0|dottedCircle=0+679"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "◌࣡",
+      "expectation": "safhaabove-ar=0@82,-679+0|dottedCircle=0+679",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "◌࣡",
+      "expectation": "safhaabove-ar=0@82,-679+0|dottedCircle=0+679",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "◌࣡",
+      "expectation": "safhaabove-ar=0@82,-679+0|dottedCircle=0+679",
       "variations": {
         "wght": 700.0
       }
