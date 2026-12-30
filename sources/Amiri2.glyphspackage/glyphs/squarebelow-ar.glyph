@@ -6,7 +6,7 @@ layers = (
 anchors = (
 {
 name = _MarkBelow;
-pos = (212,-273);
+pos = (125,-273);
 },
 {
 name = _TashkilBelow;
@@ -33,7 +33,7 @@ width = 242;
 anchors = (
 {
 name = _MarkBelow;
-pos = (218,-273);
+pos = (125,-273);
 },
 {
 name = _TashkilBelow;

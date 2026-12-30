@@ -47,19 +47,19 @@ pos = (119,1159);
 },
 {
 name = _MarkAbove;
-pos = (278,844);
+pos = (278,804);
 },
 {
 name = _TashkilAbove;
-pos = (278,844);
+pos = (278,804);
 },
 {
 name = _TashkilAboveDot;
-pos = (278,844);
+pos = (278,804);
 },
 {
 name = _TashkilTashkilAbove;
-pos = (278,844);
+pos = (278,804);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
