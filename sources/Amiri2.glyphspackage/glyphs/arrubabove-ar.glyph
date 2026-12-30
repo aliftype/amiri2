@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "arrubabove-ar";
 layers = (
 {
@@ -134,6 +135,6 @@ scale = (0.4,0.4);
 width = 552;
 }
 );
-sortName = arM4164;
+sortName = arM6164;
 unicode = 2260;
 }

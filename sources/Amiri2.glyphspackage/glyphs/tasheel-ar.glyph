@@ -1,4 +1,5 @@
 {
+color = (252,174,213,255);
 glyphname = "tasheel-ar";
 layers = (
 {
@@ -186,6 +187,6 @@ scale = (0.4,0.4);
 width = 723;
 }
 );
-sortName = arM4212;
+sortName = arM6212;
 unicode = 2203;
 }

@@ -1,4 +1,5 @@
 {
+color = 8;
 glyphname = "halfmaddaovermadda-ar";
 layers = (
 {
@@ -126,6 +127,6 @@ nodes = (
 width = 398;
 }
 );
-sortName = arM2339;
+sortName = arM4139;
 unicode = 2207;
 }

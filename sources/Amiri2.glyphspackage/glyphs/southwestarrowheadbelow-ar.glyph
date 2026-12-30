@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = (213,248,176,255);
 glyphname = "southwestarrowheadbelow-ar";
 layers = (
 {
@@ -54,7 +55,7 @@ width = 253;
 }
 );
 script = arabic;
-sortName = arM3220;
+sortName = arM2420;
 subCategory = Nonspacing;
 unicode = 69325;
 }

@@ -1,4 +1,5 @@
 {
+color = (213,248,176,255);
 glyphname = "dammaturnedbelow-ar";
 layers = (
 {
@@ -52,6 +53,6 @@ ref = "dammainverted-ar";
 width = 261;
 }
 );
-sortName = arM3132;
+sortName = arM2332;
 unicode = 2275;
 }

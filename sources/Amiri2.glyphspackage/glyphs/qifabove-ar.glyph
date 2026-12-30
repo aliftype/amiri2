@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "qifabove-ar";
 layers = (
 {
@@ -98,6 +99,6 @@ scale = (0.4,0.4);
 width = 473;
 }
 );
-sortName = arM4168;
+sortName = arM6168;
 unicode = 2270;
 }

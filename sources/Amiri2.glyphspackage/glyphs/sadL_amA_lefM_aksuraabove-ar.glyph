@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "sadLamAlefMaksuraabove-ar";
 layers = (
 {
@@ -254,6 +255,6 @@ nodes = (
 width = 490;
 }
 );
-sortName = arM4180;
+sortName = arM6180;
 unicode = 1750;
 }

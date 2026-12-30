@@ -1,4 +1,5 @@
 {
+color = 8;
 glyphname = "meemStopabove-ar";
 layers = (
 {
@@ -162,6 +163,6 @@ nodes = (
 width = 183;
 }
 );
-sortName = arM2364;
+sortName = arM4164;
 unicode = 1762;
 }

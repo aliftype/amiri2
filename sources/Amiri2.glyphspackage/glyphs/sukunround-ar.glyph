@@ -1,4 +1,5 @@
 {
+color = 8;
 glyphname = "sukunround-ar";
 layers = (
 {
@@ -128,6 +129,6 @@ nodes = (
 width = 176;
 }
 );
-sortName = arM2308;
+sortName = arM4108;
 unicode = 1759;
 }

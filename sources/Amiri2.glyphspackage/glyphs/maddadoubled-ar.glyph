@@ -1,4 +1,5 @@
 {
+color = 8;
 glyphname = "maddadoubled-ar";
 layers = (
 {
@@ -126,6 +127,6 @@ nodes = (
 width = 398;
 }
 );
-sortName = arM2338;
+sortName = arM4138;
 unicode = 2206;
 }

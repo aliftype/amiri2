@@ -1,4 +1,5 @@
 {
+color = 3;
 glyphname = "alayheAssallamcomb-ar";
 layers = (
 {
@@ -44,6 +45,6 @@ scale = (0.54,0.54);
 width = 289;
 }
 );
-sortName = arM2416;
+sortName = arM5116;
 unicode = 1553;
 }

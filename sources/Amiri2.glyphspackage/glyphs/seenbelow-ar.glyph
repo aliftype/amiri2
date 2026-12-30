@@ -1,4 +1,5 @@
 {
+color = (192,139,228,255);
 glyphname = "seenbelow-ar";
 layers = (
 {
@@ -44,6 +45,6 @@ ref = "seenabove-ar";
 width = 522;
 }
 );
-sortName = arM3356;
+sortName = arM4256;
 unicode = 1763;
 }

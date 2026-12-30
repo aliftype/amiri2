@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = 8;
 glyphname = "smallcircleabove-ar";
 layers = (
 {
@@ -136,7 +137,7 @@ width = 140;
 }
 );
 script = arabic;
-sortName = arM2312;
+sortName = arM4112;
 subCategory = Nonspacing;
 unicode = 69326;
 }

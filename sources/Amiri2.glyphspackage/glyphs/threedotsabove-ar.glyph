@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "threedotsabove-ar";
 layers = (
 {
@@ -176,6 +177,6 @@ nodes = (
 width = 305;
 }
 );
-sortName = arM4104;
+sortName = arM6104;
 unicode = 1755;
 }

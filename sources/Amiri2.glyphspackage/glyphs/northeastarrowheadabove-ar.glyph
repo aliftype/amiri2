@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = 4;
 glyphname = "northeastarrowheadabove-ar";
 layers = (
 {

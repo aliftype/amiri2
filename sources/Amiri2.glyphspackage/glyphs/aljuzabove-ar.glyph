@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "aljuzabove-ar";
 layers = (
 {
@@ -152,6 +153,6 @@ scale = (0.4,0.4);
 width = 586;
 }
 );
-sortName = arM4192;
+sortName = arM6192;
 unicode = 2200;
 }

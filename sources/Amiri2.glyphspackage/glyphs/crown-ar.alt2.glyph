@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = (6,61,100,255);
 direction = RTL;
 glyphname = "crown-ar.alt2";
 layers = (

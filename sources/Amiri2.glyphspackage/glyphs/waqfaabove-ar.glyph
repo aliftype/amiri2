@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "waqfaabove-ar";
 layers = (
 {
@@ -152,6 +153,6 @@ scale = (0.4,0.4);
 width = 549;
 }
 );
-sortName = arM4176;
+sortName = arM6176;
 unicode = 2271;
 }

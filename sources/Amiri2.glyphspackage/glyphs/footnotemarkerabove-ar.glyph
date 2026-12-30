@@ -1,4 +1,5 @@
 {
+color = 3;
 glyphname = "footnotemarkerabove-ar";
 layers = (
 {
@@ -52,6 +53,6 @@ scale = (0.578,0.578);
 width = 434;
 }
 );
-sortName = arM2424;
+sortName = arM5124;
 unicode = 2272;
 }

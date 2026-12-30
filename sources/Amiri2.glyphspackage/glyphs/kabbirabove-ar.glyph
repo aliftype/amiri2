@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = 9;
 direction = RTL;
 glyphname = "kabbirabove-ar";
 layers = (
@@ -101,7 +102,7 @@ width = 884;
 }
 );
 script = arabic;
-sortName = arM4196;
+sortName = arM6196;
 subCategory = Nonspacing;
 unicode = 69368;
 }

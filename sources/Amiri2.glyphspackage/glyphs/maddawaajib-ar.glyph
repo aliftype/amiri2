@@ -1,4 +1,5 @@
 {
+color = 8;
 glyphname = "maddawaajib-ar";
 layers = (
 {
@@ -126,6 +127,6 @@ nodes = (
 width = 370;
 }
 );
-sortName = arM2337;
+sortName = arM4137;
 unicode = 2204;
 }

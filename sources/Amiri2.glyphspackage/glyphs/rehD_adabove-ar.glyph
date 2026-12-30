@@ -1,4 +1,5 @@
 {
+color = 3;
 glyphname = "rehDadabove-ar";
 layers = (
 {
@@ -70,6 +71,6 @@ scale = (0.5,0.5);
 width = 426;
 }
 );
-sortName = arM2408;
+sortName = arM5108;
 unicode = 1555;
 }

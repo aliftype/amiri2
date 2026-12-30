@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = (252,174,213,255);
 direction = RTL;
 glyphname = "maddabelow-ar";
 layers = (
@@ -81,7 +82,7 @@ width = 319;
 }
 );
 script = arabic;
-sortName = arM4224;
+sortName = arM6224;
 subCategory = Nonspacing;
 unicode = 69375;
 }

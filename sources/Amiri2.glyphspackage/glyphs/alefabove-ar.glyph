@@ -1,4 +1,5 @@
 {
+color = 8;
 glyphname = "alefabove-ar";
 layers = (
 {
@@ -137,6 +138,6 @@ name = Weight;
 topValue = 700;
 }
 );
-sortName = arM2352;
+sortName = arM4152;
 unicode = 1648;
 }

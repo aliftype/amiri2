@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = (10,107,175,255);
 glyphname = "vinvertedcenter-ar";
 layers = (
 {

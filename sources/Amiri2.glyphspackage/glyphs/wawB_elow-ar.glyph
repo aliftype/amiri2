@@ -1,4 +1,5 @@
 {
+color = (192,139,228,255);
 glyphname = "wawBelow-ar";
 layers = (
 {
@@ -52,6 +53,6 @@ ref = "wawSmall-ar";
 width = 265;
 }
 );
-sortName = arM3336;
+sortName = arM4236;
 unicode = 2259;
 }

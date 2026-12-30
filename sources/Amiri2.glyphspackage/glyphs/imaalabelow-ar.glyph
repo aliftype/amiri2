@@ -1,4 +1,5 @@
 {
+color = (252,174,213,255);
 glyphname = "imaalabelow-ar";
 layers = (
 {
@@ -150,6 +151,6 @@ scale = (0.4,0.4);
 width = 570;
 }
 );
-sortName = arM4208;
+sortName = arM6208;
 unicode = 2202;
 }

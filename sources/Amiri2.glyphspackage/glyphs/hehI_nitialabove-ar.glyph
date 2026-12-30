@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = 9;
 direction = RTL;
 glyphname = "hehInitialabove-ar";
 layers = (
@@ -47,7 +48,7 @@ width = 298;
 }
 );
 script = arabic;
-sortName = arM4142;
+sortName = arM6142;
 subCategory = Nonspacing;
 unicode = 69367;
 }

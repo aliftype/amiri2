@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = 6;
 glyphname = "ring-ar.above";
 layers = (
 {

@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "annisfabove-ar";
 layers = (
 {
@@ -152,6 +153,6 @@ scale = (0.4,0.4);
 width = 899;
 }
 );
-sortName = arM4156;
+sortName = arM6156;
 unicode = 2268;
 }

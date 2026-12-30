@@ -1,4 +1,5 @@
 {
+color = (213,248,176,255);
 glyphname = "leftarrowheadbelow-ar";
 layers = (
 {
@@ -68,6 +69,6 @@ ref = "leftarrowheadabove-ar";
 width = 227;
 }
 );
-sortName = arM3208;
+sortName = arM2408;
 unicode = 2297;
 }

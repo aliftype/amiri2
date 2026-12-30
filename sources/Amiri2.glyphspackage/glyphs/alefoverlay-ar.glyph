@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = 8;
 glyphname = "alefoverlay-ar";
 layers = (
 {
@@ -70,7 +71,7 @@ width = 278;
 }
 );
 script = arabic;
-sortName = arM2354;
+sortName = arM4154;
 subCategory = Nonspacing;
 unicode = 69372;
 }

@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "alefLamYehabove-ar";
 layers = (
 {
@@ -194,6 +195,6 @@ nodes = (
 width = 403;
 }
 );
-sortName = arM4188;
+sortName = arM6188;
 unicode = 1558;
 }

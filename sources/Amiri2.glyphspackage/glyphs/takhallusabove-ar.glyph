@@ -1,4 +1,5 @@
 {
+color = 3;
 glyphname = "takhallusabove-ar";
 layers = (
 {
@@ -118,6 +119,6 @@ nodes = (
 width = 425;
 }
 );
-sortName = arM2420;
+sortName = arM5120;
 unicode = 1556;
 }

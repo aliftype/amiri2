@@ -1,4 +1,5 @@
 {
+color = (213,248,176,255);
 glyphname = "toneloopbelow-ar";
 layers = (
 {
@@ -68,6 +69,6 @@ ref = "toneloopabove-ar";
 width = 231;
 }
 );
-sortName = arM3204;
+sortName = arM2404;
 unicode = 2287;
 }

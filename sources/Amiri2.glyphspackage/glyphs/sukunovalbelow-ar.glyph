@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = (192,139,228,255);
 glyphname = "sukunovalbelow-ar";
 layers = (
 {
@@ -62,7 +63,7 @@ width = 175;
 }
 );
 script = arabic;
-sortName = arM3304;
+sortName = arM4204;
 subCategory = Nonspacing;
 unicode = 69360;
 }

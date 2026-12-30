@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = 6;
 direction = RTL;
 glyphname = "gafsarkashcenter-ar";
 layers = (

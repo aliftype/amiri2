@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "meemabove-ar";
 layers = (
 {
@@ -86,6 +87,6 @@ nodes = (
 width = 310;
 }
 );
-sortName = arM4136;
+sortName = arM6136;
 unicode = 1752;
 }

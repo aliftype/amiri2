@@ -1,4 +1,5 @@
 {
+color = 8;
 glyphname = "yehFarsiabove-ar";
 layers = (
 {
@@ -60,6 +61,6 @@ ref = "yehFarsiSmall-ar";
 width = 344;
 }
 );
-sortName = arM2372;
+sortName = arM4172;
 unicode = 2250;
 }

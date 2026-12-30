@@ -1,4 +1,5 @@
 {
+color = 3;
 glyphname = "safhaabove-ar";
 layers = (
 {
@@ -46,6 +47,6 @@ scale = (0.578,0.578);
 width = 516;
 }
 );
-sortName = arM2428;
+sortName = arM5128;
 unicode = 2273;
 }

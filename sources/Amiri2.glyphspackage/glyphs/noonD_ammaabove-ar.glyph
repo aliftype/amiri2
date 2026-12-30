@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = 8;
 glyphname = "noonDammaabove-ar";
 layers = (
 {
@@ -80,7 +81,7 @@ width = 279;
 }
 );
 script = arabic;
-sortName = arM2388;
+sortName = arM4188;
 subCategory = Nonspacing;
 unicode = 69365;
 }

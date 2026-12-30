@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "ainabove-ar";
 layers = (
 {
@@ -44,6 +45,6 @@ scale = (0.578,0.578);
 width = 386;
 }
 );
-sortName = arM4128;
+sortName = arM6128;
 unicode = 2262;
 }

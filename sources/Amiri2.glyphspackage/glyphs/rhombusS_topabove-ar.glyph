@@ -1,4 +1,5 @@
 {
+color = 8;
 glyphname = "rhombusStopabove-ar";
 layers = (
 {
@@ -60,6 +61,6 @@ ref = "rhombusStopbelow-ar";
 width = 266;
 }
 );
-sortName = arM2324;
+sortName = arM4124;
 unicode = 1771;
 }

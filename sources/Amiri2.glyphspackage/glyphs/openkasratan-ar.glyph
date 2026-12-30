@@ -1,4 +1,5 @@
 {
+color = (213,248,176,255);
 glyphname = "openkasratan-ar";
 layers = (
 {
@@ -68,6 +69,6 @@ ref = "openfathatan-ar";
 width = 319;
 }
 );
-sortName = arM3112;
+sortName = arM2312;
 unicode = 2290;
 }

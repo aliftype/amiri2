@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "jeemabove-ar";
 layers = (
 {
@@ -62,6 +63,6 @@ scale = (0.578,0.578);
 width = 401;
 }
 );
-sortName = arM4108;
+sortName = arM6108;
 unicode = 1754;
 }

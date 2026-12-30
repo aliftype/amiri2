@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = (128,153,240,255);
 glyphname = "sixFarsi-ar.small";
 layers = (
 {

@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "noonabove-ar";
 layers = (
 {
@@ -78,6 +79,6 @@ scale = (0.578,0.578);
 width = 277;
 }
 );
-sortName = arM4140;
+sortName = arM6140;
 unicode = 1768;
 }

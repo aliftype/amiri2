@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "aththalathaabove-ar";
 layers = (
 {
@@ -242,6 +243,6 @@ scale = (0.4,0.4);
 width = 550;
 }
 );
-sortName = arM4160;
+sortName = arM6160;
 unicode = 2266;
 }

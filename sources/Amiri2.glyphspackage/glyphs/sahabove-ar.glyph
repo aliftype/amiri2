@@ -1,4 +1,5 @@
 {
+color = 9;
 glyphname = "sahabove-ar";
 layers = (
 {
@@ -138,6 +139,6 @@ nodes = (
 width = 413;
 }
 );
-sortName = arM4148;
+sortName = arM6148;
 unicode = 2252;
 }

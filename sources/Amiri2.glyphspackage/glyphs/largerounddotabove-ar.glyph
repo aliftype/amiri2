@@ -1,4 +1,5 @@
 {
+color = 8;
 glyphname = "largerounddotabove-ar";
 layers = (
 {
@@ -54,6 +55,6 @@ scale = (1.07,1.07);
 width = 255;
 }
 );
-sortName = arM2332;
+sortName = arM4132;
 unicode = 2254;
 }

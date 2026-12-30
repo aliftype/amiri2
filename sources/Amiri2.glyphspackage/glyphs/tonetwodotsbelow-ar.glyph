@@ -1,4 +1,5 @@
 {
+color = (213,248,176,255);
 glyphname = "tonetwodotsbelow-ar";
 layers = (
 {
@@ -68,6 +69,6 @@ ref = "tonetwodotsabove-ar";
 width = 225;
 }
 );
-sortName = arM3228;
+sortName = arM2428;
 unicode = 2286;
 }

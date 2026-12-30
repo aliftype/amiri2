@@ -1,5 +1,6 @@
 {
 category = Mark;
+color = 7;
 glyphname = "four-ar.medium";
 layers = (
 {

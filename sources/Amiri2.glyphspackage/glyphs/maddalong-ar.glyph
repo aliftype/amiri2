@@ -1,4 +1,5 @@
 {
+color = 8;
 glyphname = "maddalong-ar";
 layers = (
 {
@@ -126,6 +127,6 @@ nodes = (
 width = 372;
 }
 );
-sortName = arM2336;
+sortName = arM4136;
 unicode = 1764;
 }

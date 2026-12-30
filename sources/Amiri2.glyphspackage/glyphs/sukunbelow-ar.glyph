@@ -1,4 +1,5 @@
 {
+color = (213,248,176,255);
 glyphname = "sukunbelow-ar";
 layers = (
 {
@@ -52,6 +53,6 @@ ref = "sukun-ar";
 width = 185;
 }
 );
-sortName = arM3136;
+sortName = arM2336;
 unicode = 2256;
 }
