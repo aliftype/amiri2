@@ -4,7 +4,7 @@
 #
 #    pip-compile
 #
-aliftools[filters,sample,shaping]==0.1.12
+aliftools[filters,sample,shaping]==0.1.13
     # via -r requirements.in
 attrs==26.1.0
     # via ufolib2

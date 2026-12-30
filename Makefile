@@ -72,6 +72,7 @@ ${SVG}: ${FONT}
 	${PYTHON} -m alifTools.sample $< \
 				      --foreground=1F2328 \
 				      --dark-foreground=D1D7E0 \
+				      --line-spacing=1.3 \
 				      -o $@
 
 dist: ${FONT}
