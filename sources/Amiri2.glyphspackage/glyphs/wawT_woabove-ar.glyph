@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 3;
 direction = RTL;
 glyphname = "wawTwoabove-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "twoabove-ar";
 width = 400;
 }
 );
+sortName = arP80168;
 unicode = 1912;
 }

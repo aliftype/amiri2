@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 7;
 direction = RTL;
 glyphname = "rehVinvertedabove-ar";
 layers = (
@@ -34,5 +35,6 @@ ref = "vinvertedabove-ar";
 width = 399;
 }
 );
+sortName = arP20152;
 unicode = 1775;
 }

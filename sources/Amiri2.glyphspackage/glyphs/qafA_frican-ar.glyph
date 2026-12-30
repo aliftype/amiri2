@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 4;
 direction = RTL;
 glyphname = "qafAfrican-ar";
 layers = (
@@ -24,5 +25,6 @@ ref = "qafDotless-ar";
 width = 687;
 }
 );
+sortName = arP44050;
 unicode = 2236;
 }

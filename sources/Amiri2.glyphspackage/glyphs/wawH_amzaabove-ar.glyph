@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 3;
 direction = RTL;
 glyphname = "wawHamzaabove-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "hamzaabove-ar";
 width = 400;
 }
 );
+sortName = arP80001;
 unicode = 1572;
 }

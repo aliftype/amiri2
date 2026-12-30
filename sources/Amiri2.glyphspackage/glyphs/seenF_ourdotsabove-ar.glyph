@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 1;
 direction = RTL;
 glyphname = "seenFourdotsabove-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "fourdotsabove-ar";
 width = 992;
 }
 );
+sortName = arP24128;
 unicode = 1884;
 }

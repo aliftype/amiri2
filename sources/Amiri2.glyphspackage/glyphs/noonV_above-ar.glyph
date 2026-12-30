@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 6;
 direction = RTL;
 glyphname = "noonVabove-ar";
 layers = (
@@ -40,5 +41,6 @@ ref = "vabove-ar";
 width = 572;
 }
 );
+sortName = arP6840448;
 unicode = 1897;
 }

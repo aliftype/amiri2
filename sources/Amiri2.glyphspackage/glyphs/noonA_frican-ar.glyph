@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 6;
 direction = RTL;
 glyphname = "noonAfrican-ar";
 layers = (
@@ -24,5 +25,6 @@ ref = "noonghunna-ar";
 width = 572;
 }
 );
+sortName = arP68050;
 unicode = 2237;
 }

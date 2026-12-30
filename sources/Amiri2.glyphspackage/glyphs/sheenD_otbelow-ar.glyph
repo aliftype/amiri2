@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 1;
 direction = RTL;
 glyphname = "sheenDotbelow-ar";
 layers = (
@@ -40,5 +41,6 @@ ref = "dotbelow-ar";
 width = 992;
 }
 );
+sortName = arP2452004;
 unicode = 1786;
 }

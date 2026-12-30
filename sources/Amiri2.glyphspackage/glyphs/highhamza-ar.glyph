@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 6;
 glyphname = "highhamza-ar";
 layers = (
 {
@@ -21,5 +22,6 @@ ref = "highhamza-ar.isol";
 width = 381;
 }
 );
+sortName = arP01050;
 unicode = 1652;
 }

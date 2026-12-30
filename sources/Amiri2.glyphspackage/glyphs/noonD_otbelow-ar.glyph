@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 6;
 direction = RTL;
 glyphname = "noonDotbelow-ar";
 layers = (
@@ -40,5 +41,6 @@ ref = "dotbelow-ar";
 width = 572;
 }
 );
+sortName = arP6850404;
 unicode = 1721;
 }

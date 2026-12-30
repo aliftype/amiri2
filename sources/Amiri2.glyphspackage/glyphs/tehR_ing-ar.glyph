@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 4;
 direction = RTL;
 glyphname = "tehRing-ar";
 layers = (
@@ -40,5 +41,6 @@ ref = "ring-ar.below";
 width = 926;
 }
 );
+sortName = arP0850860;
 unicode = 1660;
 }

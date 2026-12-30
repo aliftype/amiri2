@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 2;
 direction = RTL;
 glyphname = "alefToprightfathaattached-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "fathasmall-ar.topright";
 width = 217;
 }
 );
+sortName = arP04332;
 unicode = 2161;
 }

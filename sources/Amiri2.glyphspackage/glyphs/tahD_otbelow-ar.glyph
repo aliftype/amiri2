@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 9;
 direction = RTL;
 glyphname = "tahDotbelow-ar";
 layers = (
@@ -33,5 +34,6 @@ width = 792;
 }
 );
 script = arabic;
+sortName = arP32204;
 unicode = 2187;
 }

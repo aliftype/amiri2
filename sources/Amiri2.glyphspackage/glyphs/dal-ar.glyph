@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 3;
 glyphname = "dal-ar";
 layers = (
 {
@@ -21,5 +22,6 @@ ref = "dal-ar.isol";
 width = 450;
 }
 );
+sortName = arP16000;
 unicode = 1583;
 }

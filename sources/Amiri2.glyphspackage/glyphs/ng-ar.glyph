@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 8;
 direction = RTL;
 glyphname = "ng-ar";
 layers = (
@@ -38,5 +39,6 @@ ref = "threedotsupabove-ar";
 width = 657;
 }
 );
+sortName = arP48120;
 unicode = 1709;
 }

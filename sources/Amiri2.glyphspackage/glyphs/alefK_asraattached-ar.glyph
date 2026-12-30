@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 2;
 direction = RTL;
 glyphname = "alefKasraattached-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "kasrasmall-ar.bottom";
 width = 217;
 }
 );
+sortName = arP04336;
 unicode = 2164;
 }

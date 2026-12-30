@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 2;
 direction = RTL;
 glyphname = "tehMarbuta-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "twodotshorizontalabove-ar";
 width = 369;
 }
 );
+sortName = arP72001;
 unicode = 1577;
 }

@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 3;
 direction = RTL;
 glyphname = "wawDotabove-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "dotabove-ar";
 width = 400;
 }
 );
+sortName = arP80104;
 unicode = 1743;
 }

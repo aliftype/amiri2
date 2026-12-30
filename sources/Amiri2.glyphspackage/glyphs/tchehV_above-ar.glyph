@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 8;
 direction = RTL;
 glyphname = "tchehVabove-ar";
 layers = (
@@ -42,5 +43,6 @@ ref = "vabove-ar";
 width = 661;
 }
 );
+sortName = arP1254824;
 unicode = 2241;
 }

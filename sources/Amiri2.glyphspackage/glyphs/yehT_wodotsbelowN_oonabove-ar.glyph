@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 7;
 direction = RTL;
 glyphname = "yehTwodotsbelowNoonabove-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "noonabove-ar.alt";
 width = 764;
 }
 );
+sortName = arP8459208;
 unicode = 2234;
 }

@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 3;
 direction = RTL;
 glyphname = "u-ar";
 layers = (
@@ -34,5 +35,6 @@ ref = "commaabove-ar";
 width = 400;
 }
 );
+sortName = arP80164;
 unicode = 1735;
 }

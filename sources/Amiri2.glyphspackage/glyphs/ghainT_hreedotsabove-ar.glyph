@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 6;
 direction = RTL;
 glyphname = "ghainThreedotsabove-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "dotabove_threedotsupabove-ar";
 width = 540;
 }
 );
+sortName = arP3640420;
 unicode = 2243;
 }

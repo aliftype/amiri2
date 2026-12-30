@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 6;
 direction = RTL;
 glyphname = "noonRing-ar";
 layers = (
@@ -40,5 +41,6 @@ ref = "ring-ar.below";
 width = 572;
 }
 );
+sortName = arP6850460;
 unicode = 1724;
 }

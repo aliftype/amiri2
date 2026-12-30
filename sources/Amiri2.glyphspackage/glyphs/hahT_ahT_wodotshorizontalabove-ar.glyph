@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 8;
 direction = RTL;
 glyphname = "hahTahTwodotshorizontalabove-ar";
 layers = (
@@ -40,5 +41,6 @@ ref = "twodotshorizontalbelow-ar";
 width = 661;
 }
 );
+sortName = arP1260884;
 unicode = 1903;
 }

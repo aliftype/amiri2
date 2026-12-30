@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 2;
 direction = RTL;
 glyphname = "alefToprightfathaattachedLeftring-ar";
 layers = (
@@ -40,5 +41,6 @@ ref = "ring-ar.left";
 width = 217;
 }
 );
+sortName = arP0473244;
 unicode = 2174;
 }

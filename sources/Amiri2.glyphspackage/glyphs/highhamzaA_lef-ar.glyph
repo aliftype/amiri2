@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 10;
 direction = RTL;
 glyphname = "highhamzaAlef-ar";
 layers = (
@@ -34,5 +35,6 @@ ref = "alef-ar";
 width = 598;
 }
 );
+sortName = arP99000;
 unicode = 1653;
 }

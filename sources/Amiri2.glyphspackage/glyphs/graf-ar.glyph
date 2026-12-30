@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 7;
 direction = RTL;
 glyphname = "graf-ar";
 layers = (
@@ -33,6 +34,6 @@ width = 1202;
 }
 );
 script = arabic;
-sortName = ar0817;
+sortName = arP54901;
 unicode = 2248;
 }

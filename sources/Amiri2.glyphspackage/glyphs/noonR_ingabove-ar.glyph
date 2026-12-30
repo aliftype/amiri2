@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 6;
 direction = RTL;
 glyphname = "noonRingabove-ar";
 layers = (
@@ -33,6 +34,6 @@ width = 572;
 }
 );
 script = arabic;
-sortName = ar1353.1;
+sortName = arP68160;
 unicode = 2191;
 }

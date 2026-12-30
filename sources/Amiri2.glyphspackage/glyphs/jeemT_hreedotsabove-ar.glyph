@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 8;
 direction = RTL;
 glyphname = "jeemThreedotsabove-ar";
 layers = (
@@ -40,5 +41,6 @@ ref = "threedotsupabove-ar";
 width = 661;
 }
 );
+sortName = arP1252004;
 unicode = 2245;
 }

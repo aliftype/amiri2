@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 7;
 direction = RTL;
 glyphname = "rehRing-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "ring-ar.below";
 width = 399;
 }
 );
+sortName = arP20260;
 unicode = 1683;
 }

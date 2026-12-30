@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 7;
 direction = RTL;
 glyphname = "gaf-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "gafsarkashabove-ar";
 width = 1202;
 }
 );
+sortName = arP54000;
 unicode = 1711;
 }

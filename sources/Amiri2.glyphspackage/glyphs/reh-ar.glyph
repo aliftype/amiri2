@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 7;
 glyphname = "reh-ar";
 layers = (
 {
@@ -21,5 +22,6 @@ ref = "reh-ar.isol";
 width = 399;
 }
 );
+sortName = arP20000;
 unicode = 1585;
 }

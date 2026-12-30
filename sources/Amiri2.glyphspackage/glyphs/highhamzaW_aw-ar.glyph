@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 10;
 direction = RTL;
 glyphname = "highhamzaWaw-ar";
 layers = (
@@ -34,5 +35,6 @@ ref = "waw-ar";
 width = 781;
 }
 );
+sortName = arP99001;
 unicode = 1654;
 }

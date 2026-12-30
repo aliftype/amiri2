@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 8;
 direction = RTL;
 glyphname = "kafDotabove-ar";
 layers = (
@@ -40,5 +41,6 @@ ref = "dotabove-ar";
 width = 657;
 }
 );
+sortName = arP48104;
 unicode = 1708;
 }

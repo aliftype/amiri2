@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 4;
 direction = RTL;
 glyphname = "hehgoalHamzaabove-ar";
 layers = (
@@ -33,5 +34,6 @@ ref = "hamzaabove-ar";
 width = 369;
 }
 );
+sortName = arP74132;
 unicode = 1730;
 }

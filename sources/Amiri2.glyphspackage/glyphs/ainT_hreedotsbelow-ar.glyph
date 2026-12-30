@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 6;
 direction = RTL;
 glyphname = "ainThreedotsbelow-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "threedotsdownbelow-ar";
 width = 540;
 }
 );
+sortName = arP36224;
 unicode = 2227;
 }

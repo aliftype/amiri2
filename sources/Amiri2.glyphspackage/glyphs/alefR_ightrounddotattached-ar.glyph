@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 2;
 direction = RTL;
 glyphname = "alefRightrounddotattached-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "dotStopabove-ar.right";
 width = 217;
 }
 );
+sortName = arP04316;
 unicode = 2167;
 }

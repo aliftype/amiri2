@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 2;
 direction = RTL;
 glyphname = "alefHamzabelow-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "hamzabelow-ar";
 width = 217;
 }
 );
+sortName = arP04002;
 unicode = 1573;
 }

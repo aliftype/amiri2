@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 2;
 direction = RTL;
 glyphname = "peheh-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "fourdotsabove-ar";
 width = 983;
 }
 );
+sortName = arP40128;
 unicode = 1702;
 }

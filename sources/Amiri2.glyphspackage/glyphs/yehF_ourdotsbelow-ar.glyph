@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 7;
 direction = RTL;
 glyphname = "yehFourdotsbelow-ar";
 layers = (
@@ -33,6 +34,6 @@ width = 764;
 }
 );
 script = arabic;
-sortName = ar1263.1;
+sortName = arP84228;
 unicode = 69319;
 }

@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 6;
 glyphname = "verticaltail-ar";
 layers = (
 {
@@ -21,6 +22,6 @@ ref = "verticaltail-ar.fina";
 width = 187;
 }
 );
-sortName = ar1276;
+sortName = arP92000;
 unicode = 2190;
 }

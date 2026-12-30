@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 2;
 direction = RTL;
 glyphname = "fehDotbelow-ar";
 layers = (
@@ -34,5 +35,6 @@ ref = "dotabove-ar";
 width = 983;
 }
 );
+sortName = arP4050404;
 unicode = 1699;
 }

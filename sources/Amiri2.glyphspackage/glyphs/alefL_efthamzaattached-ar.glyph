@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 2;
 direction = RTL;
 glyphname = "alefLefthamzaattached-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "hamzaabove-ar.left";
 width = 217;
 }
 );
+sortName = arP04320;
 unicode = 2178;
 }

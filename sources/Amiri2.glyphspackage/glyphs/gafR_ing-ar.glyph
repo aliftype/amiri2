@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 7;
 direction = RTL;
 glyphname = "gafRing-ar";
 layers = (
@@ -40,5 +41,6 @@ ref = "ring-ar.below";
 width = 1202;
 }
 );
+sortName = arP54260;
 unicode = 1712;
 }

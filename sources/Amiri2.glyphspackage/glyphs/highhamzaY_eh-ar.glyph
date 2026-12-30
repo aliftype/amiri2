@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 10;
 direction = RTL;
 glyphname = "highhamzaYeh-ar";
 layers = (
@@ -30,5 +31,6 @@ ref = "yeh-ar.isol";
 width = 1145;
 }
 );
+sortName = arP99003;
 unicode = 1656;
 }

@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 8;
 direction = RTL;
 glyphname = "kafRing-ar.alt";
 layers = (
@@ -32,4 +33,5 @@ ref = "ring-ar.below";
 width = 657;
 }
 );
+sortName = arP48260;
 }

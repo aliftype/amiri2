@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 4;
 glyphname = "hehgoal-ar";
 layers = (
 {
@@ -21,5 +22,6 @@ ref = "heh-ar.isol";
 width = 369;
 }
 );
+sortName = arP74000;
 unicode = 1729;
 }

@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 2;
 direction = RTL;
 glyphname = "alefRightmiddlestrokeDotabove-ar";
 layers = (
@@ -40,5 +41,6 @@ ref = "dotabove-ar";
 width = 217;
 }
 );
+sortName = arP0475204;
 unicode = 2172;
 }

@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 2;
 direction = RTL;
 glyphname = "fehAfrican-ar";
 layers = (
@@ -24,5 +25,6 @@ ref = "fehDotless-ar";
 width = 983;
 }
 );
+sortName = arP40050;
 unicode = 2235;
 }

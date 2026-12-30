@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 8;
 direction = RTL;
 glyphname = "hahVinvertedbelow-ar";
 layers = (
@@ -33,5 +34,6 @@ width = 661;
 }
 );
 script = arabic;
+sortName = arP12252;
 unicode = 2186;
 }

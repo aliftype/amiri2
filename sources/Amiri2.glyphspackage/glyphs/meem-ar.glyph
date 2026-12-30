@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 9;
 glyphname = "meem-ar";
 layers = (
 {
@@ -21,5 +22,6 @@ ref = "meem-ar.isol";
 width = 452;
 }
 );
+sortName = arP64000;
 unicode = 1605;
 }

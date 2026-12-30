@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 5;
 glyphname = "yehRohingya-ar";
 layers = (
 {
@@ -21,5 +22,6 @@ ref = "yehRohingya-ar.isol";
 width = 654;
 }
 );
+sortName = arP90000;
 unicode = 2220;
 }

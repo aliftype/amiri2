@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 3;
 direction = RTL;
 glyphname = "wawring-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "ring-ar.below";
 width = 400;
 }
 );
+sortName = arP80901;
 unicode = 1732;
 }

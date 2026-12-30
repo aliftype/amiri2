@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 6;
 direction = RTL;
 glyphname = "noonVinvertedabove-ar";
 layers = (
@@ -35,5 +36,6 @@ width = 572;
 }
 );
 script = arabic;
+sortName = arP68152;
 unicode = 2185;
 }

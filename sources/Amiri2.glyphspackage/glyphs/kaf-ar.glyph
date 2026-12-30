@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 8;
 direction = RTL;
 glyphname = "kaf-ar";
 layers = (
@@ -30,5 +31,6 @@ ref = "miniKeheh-ar";
 width = 657;
 }
 );
+sortName = arP48000;
 unicode = 1603;
 }

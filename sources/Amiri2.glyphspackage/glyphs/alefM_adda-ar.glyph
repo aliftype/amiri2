@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 2;
 direction = RTL;
 glyphname = "alefMadda-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "madda-ar";
 width = 217;
 }
 );
+sortName = arP04003;
 unicode = 1570;
 }

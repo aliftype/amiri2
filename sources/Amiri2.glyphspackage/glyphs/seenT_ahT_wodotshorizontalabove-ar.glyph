@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 1;
 direction = RTL;
 glyphname = "seenTahTwodotshorizontalabove-ar";
 layers = (
@@ -40,5 +41,6 @@ ref = "tahabove-ar.alt";
 width = 992;
 }
 );
+sortName = arP2440884;
 unicode = 1904;
 }

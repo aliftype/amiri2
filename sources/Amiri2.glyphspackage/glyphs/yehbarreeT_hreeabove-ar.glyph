@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 1;
 direction = RTL;
 glyphname = "yehbarreeThreeabove-ar";
 layers = (
@@ -52,5 +53,6 @@ ref = "threeabove-ar";
 width = 1159;
 }
 );
+sortName = arP88172;
 unicode = 1915;
 }

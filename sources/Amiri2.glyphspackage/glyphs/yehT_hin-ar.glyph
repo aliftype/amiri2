@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 9;
 direction = RTL;
 glyphname = "yehThin-ar";
 layers = (
@@ -33,6 +34,6 @@ width = 285;
 }
 );
 script = arabic;
-sortName = ar1263.2;
+sortName = arP91000;
 unicode = 2182;
 }

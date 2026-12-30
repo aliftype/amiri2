@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 7;
 direction = RTL;
 glyphname = "yehTail-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = yeh.tail;
 width = 764;
 }
 );
+sortName = arP84901;
 unicode = 1741;
 }

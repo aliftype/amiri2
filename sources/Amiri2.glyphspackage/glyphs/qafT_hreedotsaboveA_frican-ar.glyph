@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 4;
 glyphname = "qafThreedotsaboveAfrican-ar";
 layers = (
 {
@@ -31,5 +32,6 @@ ref = "threedotsupabove-ar";
 width = 687;
 }
 );
+sortName = arP44121;
 unicode = 2244;
 }

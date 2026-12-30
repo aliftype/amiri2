@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 3;
 direction = RTL;
 glyphname = "thal-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "dotabove-ar";
 width = 450;
 }
 );
+sortName = arP16001;
 unicode = 1584;
 }

@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 7;
 glyphname = "alefMaksura-ar";
 layers = (
 {
@@ -21,5 +22,6 @@ ref = "yeh-ar.isol";
 width = 764;
 }
 );
+sortName = arP84000;
 unicode = 1609;
 }

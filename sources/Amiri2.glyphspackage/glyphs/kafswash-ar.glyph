@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 1;
 glyphname = "kafswash-ar";
 layers = (
 {
@@ -21,5 +22,6 @@ ref = "kafswash-ar.isol";
 width = 1899;
 }
 );
+sortName = arP56000;
 unicode = 1706;
 }

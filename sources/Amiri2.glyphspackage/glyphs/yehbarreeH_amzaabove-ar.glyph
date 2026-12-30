@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 1;
 glyphname = "yehbarreeHamzaabove-ar";
 layers = (
 {
@@ -29,5 +30,6 @@ ref = "hamzaabove-ar";
 width = 1159;
 }
 );
+sortName = arP88132;
 unicode = 1747;
 }

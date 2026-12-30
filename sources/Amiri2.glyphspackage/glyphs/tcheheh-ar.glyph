@@ -1,5 +1,6 @@
 {
 category = Placeholder;
+color = 8;
 direction = RTL;
 glyphname = "tcheheh-ar";
 layers = (
@@ -32,5 +33,6 @@ ref = "fourdotsbelow-ar";
 width = 661;
 }
 );
+sortName = arP12228;
 unicode = 1671;
 }
