@@ -1,0 +1,76 @@
+{
+category = Mark;
+glyphname = "alefoverlay-ar";
+layers = (
+{
+anchors = (
+{
+name = _AlefOverlay;
+pos = (155,499);
+}
+);
+layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
+shapes = (
+{
+closed = 1;
+nodes = (
+(292,650,ls),
+(300,661,o),
+(304,672,o),
+(303,681,cs),
+(299,714,ls),
+(297,732,o),
+(291,732,o),
+(279,716,cs),
+(54,398,ls),
+(46,387,o),
+(44,376,o),
+(46,370,cs),
+(53,354,ls),
+(58,342,o),
+(65,342,o),
+(73,353,cs)
+);
+}
+);
+width = 275;
+},
+{
+anchors = (
+{
+name = _AlefOverlay;
+pos = (155,499);
+}
+);
+layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
+shapes = (
+{
+closed = 1;
+nodes = (
+(299,647,ls),
+(308,659,o),
+(312,672,o),
+(311,683,cs),
+(307,715,ls),
+(303,748,o),
+(283,737,o),
+(273,723,cs),
+(48,402,l),
+(39,389,o),
+(37,377,o),
+(40,367,c),
+(46,352,l),
+(56,335,o),
+(68,334,o),
+(79,348,cs)
+);
+}
+);
+width = 275;
+}
+);
+script = arabic;
+sortName = arM2354;
+subCategory = Nonspacing;
+unicode = 69372;
+}

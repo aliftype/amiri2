@@ -4,6 +4,10 @@ layers = (
 {
 anchors = (
 {
+name = AlefOverlay;
+pos = (110,450);
+},
+{
 name = DotAbove;
 pos = (67,876);
 },
@@ -112,6 +116,10 @@ width = 216;
 },
 {
 anchors = (
+{
+name = AlefOverlay;
+pos = (110,450);
+},
 {
 name = DotAbove;
 pos = (67,876);
