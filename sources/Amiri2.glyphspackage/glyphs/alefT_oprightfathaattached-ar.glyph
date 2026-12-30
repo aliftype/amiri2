@@ -11,7 +11,7 @@ alignment = 1;
 ref = "alef-ar";
 },
 {
-pos = (-35,-194);
+pos = (87,-194);
 ref = "fathasmall-ar.topright";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "alef-ar";
 },
 {
-pos = (-28,-180);
+pos = (94,-180);
 ref = "fathasmall-ar.topright";
 }
 );

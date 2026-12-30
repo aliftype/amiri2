@@ -5,23 +5,23 @@ layers = (
 anchors = (
 {
 name = TashkilTashkilAbove;
-pos = (300,1203);
+pos = (180,1203);
 },
 {
 name = _MarkAbove;
-pos = (271,801);
+pos = (151,801);
 },
 {
 name = _TashkilAbove;
-pos = (271,801);
+pos = (151,801);
 },
 {
 name = _TashkilAboveDot;
-pos = (271,801);
+pos = (151,801);
 },
 {
 name = _TashkilTashkilAbove;
-pos = (271,801);
+pos = (151,801);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -29,33 +29,33 @@ shapes = (
 {
 alignment = -1;
 angle = 180;
-pos = (501,1985);
+pos = (261,1985);
 ref = "damma-ar";
 }
 );
-width = 371;
+width = 261;
 },
 {
 anchors = (
 {
 name = TashkilTashkilAbove;
-pos = (300,1203);
+pos = (180,1203);
 },
 {
 name = _MarkAbove;
-pos = (271,801);
+pos = (151,801);
 },
 {
 name = _TashkilAbove;
-pos = (271,801);
+pos = (151,801);
 },
 {
 name = _TashkilAboveDot;
-pos = (271,801);
+pos = (151,801);
 },
 {
 name = _TashkilTashkilAbove;
-pos = (271,801);
+pos = (151,801);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -63,11 +63,11 @@ shapes = (
 {
 alignment = -1;
 angle = 180;
-pos = (501,1985);
+pos = (261,1985);
 ref = "damma-ar";
 }
 );
-width = 371;
+width = 261;
 }
 );
 sortName = arM2116;

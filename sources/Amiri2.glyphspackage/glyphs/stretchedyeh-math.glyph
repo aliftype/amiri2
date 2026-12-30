@@ -108,7 +108,7 @@ name = "14 Dec 26 at 18:46";
 shapes = (
 {
 alignment = -1;
-pos = (240,-239);
+pos = (112,-239);
 ref = "twodotshorizontalbelow-ar";
 },
 {

@@ -5,79 +5,79 @@ layers = (
 anchors = (
 {
 name = "#TashkilBelowDot";
-pos = (20,-161);
+pos = (95,-161);
 },
 {
 name = "*TashkilBelowDot";
-pos = (20,-112);
+pos = (95,-112);
 userData = {
 GPOS_Context = "lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; [@NoRoom.below @LittleRoom.below beh-ar.init.BaaHaaInit beh-ar.init.BaaHehInit beh-ar.init.BaaMemIsol beh-ar.init.high beh-ar.medi beh-ar.medi.KafBaaInit beh-ar.medi.KafBaaMedi] * &";
 };
 },
 {
 name = "*TashkilBelowDot.YaaBari";
-pos = (20,-161);
+pos = (95,-161);
 userData = {
 GPOS_Context = "lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; hah-ar.init * & beh-ar.medi.YaaBari";
 };
 },
 {
 name = _DotBelow;
-pos = (0,68);
+pos = (75,68);
 },
 {
 name = _DotBelow.twodotsvertical;
-pos = (0,68);
+pos = (75,68);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
 alignment = -1;
-pos = (20,-93);
+pos = (0,-93);
 ref = "twodotsverticalabove-ar";
 }
 );
-width = 85;
+width = 170;
 },
 {
 anchors = (
 {
 name = "#TashkilBelowDot";
-pos = (20,-161);
+pos = (95,-161);
 },
 {
 name = "*TashkilBelowDot";
-pos = (20,-112);
+pos = (95,-112);
 userData = {
 GPOS_Context = "lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; [@NoRoom.below @LittleRoom.below beh-ar.init.BaaHaaInit beh-ar.init.BaaHehInit beh-ar.init.BaaMemIsol beh-ar.init.high beh-ar.medi beh-ar.medi.KafBaaInit beh-ar.medi.KafBaaMedi] * &";
 };
 },
 {
 name = "*TashkilBelowDot.YaaBari";
-pos = (20,-161);
+pos = (95,-161);
 userData = {
 GPOS_Context = "lookupflag UseMarkFilteringSet [@dotbelow ring-ar.below @mark_TashkilBelow]; hah-ar.init * & beh-ar.medi.YaaBari";
 };
 },
 {
 name = _DotBelow;
-pos = (0,68);
+pos = (75,68);
 },
 {
 name = _DotBelow.twodotsvertical;
-pos = (0,68);
+pos = (75,68);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
 alignment = -1;
-pos = (20,-93);
+pos = (0,-93);
 ref = "twodotsverticalabove-ar";
 }
 );
-width = 85;
+width = 170;
 }
 );
 sortName = arM1212;

@@ -5,51 +5,51 @@ layers = (
 anchors = (
 {
 name = _MarkAbove;
-pos = (278,801);
+pos = (159,801);
 },
 {
 name = _TashkilAbove;
-pos = (278,801);
+pos = (159,801);
 },
 {
 name = _TashkilAboveDot;
-pos = (278,801);
+pos = (159,801);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
-pos = (500,0);
+pos = (261,0);
 ref = "damma-ar";
 scale = (-1,1);
 }
 );
-width = 370;
+width = 261;
 },
 {
 anchors = (
 {
 name = _MarkAbove;
-pos = (278,801);
+pos = (159,801);
 },
 {
 name = _TashkilAbove;
-pos = (278,801);
+pos = (159,801);
 },
 {
 name = _TashkilAboveDot;
-pos = (278,801);
+pos = (159,801);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
-pos = (500,0);
+pos = (261,0);
 ref = "damma-ar";
 scale = (-1,1);
 }
 );
-width = 370;
+width = 261;
 }
 );
 sortName = arM2120;

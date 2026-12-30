@@ -11,7 +11,7 @@ alignment = 1;
 ref = "reh-ar";
 },
 {
-pos = (160,463);
+pos = (65,463);
 ref = "twodotsverticalabove-ar";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "reh-ar";
 },
 {
-pos = (160,463);
+pos = (65,463);
 ref = "twodotsverticalabove-ar";
 }
 );

@@ -441,7 +441,7 @@ nodes = (
 },
 {
 alignment = -1;
-pos = (630,591);
+pos = (554,591);
 ref = "dotabove-ar";
 }
 );

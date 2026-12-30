@@ -5,15 +5,15 @@ layers = (
 anchors = (
 {
 name = _MarkDotBelow;
-pos = (0,128);
+pos = (128,128);
 },
 {
 name = _TwoDotsBelow;
-pos = (-54,68);
+pos = (74,68);
 },
 {
 name = _TwoDotsBelow.twodots;
-pos = (-54,68);
+pos = (74,68);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -23,21 +23,21 @@ alignment = -1;
 ref = "twodotshorizontalbelow-ar";
 }
 );
-width = 117;
+width = 255;
 },
 {
 anchors = (
 {
 name = _MarkDotBelow;
-pos = (0,128);
+pos = (128,128);
 },
 {
 name = _TwoDotsBelow;
-pos = (-54,68);
+pos = (74,68);
 },
 {
 name = _TwoDotsBelow.twodots;
-pos = (-54,68);
+pos = (74,68);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -47,7 +47,7 @@ alignment = -1;
 ref = "twodotshorizontalbelow-ar";
 }
 );
-width = 117;
+width = 255;
 }
 );
 sortName = arM1308;

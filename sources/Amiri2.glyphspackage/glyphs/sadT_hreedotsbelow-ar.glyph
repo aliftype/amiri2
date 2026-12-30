@@ -11,7 +11,7 @@ alignment = 1;
 ref = "sad-ar";
 },
 {
-pos = (886,-288);
+pos = (764,-288);
 ref = "threedotsdownbelow-ar";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "sad-ar";
 },
 {
-pos = (886,-288);
+pos = (764,-288);
 ref = "threedotsdownbelow-ar";
 }
 );

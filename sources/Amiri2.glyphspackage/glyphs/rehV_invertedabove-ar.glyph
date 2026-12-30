@@ -12,7 +12,7 @@ ref = "reh-ar";
 },
 {
 anchor = VAbove;
-pos = (185,-6);
+pos = (90,-6);
 ref = "vinvertedabove-ar";
 }
 );
@@ -27,7 +27,7 @@ ref = "reh-ar";
 },
 {
 anchor = VAbove;
-pos = (185,-6);
+pos = (90,-6);
 ref = "vinvertedabove-ar";
 }
 );

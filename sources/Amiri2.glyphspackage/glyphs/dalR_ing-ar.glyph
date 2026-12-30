@@ -11,7 +11,7 @@ alignment = 1;
 ref = "dal-ar";
 },
 {
-pos = (239,54);
+pos = (165,54);
 ref = "ring-ar.below";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "dal-ar";
 },
 {
-pos = (239,54);
+pos = (165,54);
 ref = "ring-ar.below";
 }
 );

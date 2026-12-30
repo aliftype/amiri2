@@ -6,10 +6,11 @@ layers = (
 anchors = (
 {
 name = _digits;
+pos = (-21,0);
 },
 {
 name = digits;
-pos = (292,0);
+pos = (271,0);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -19,7 +20,7 @@ alignment = -1;
 piece = {
 Weight = 600;
 };
-pos = (-29,32);
+pos = (-50,32);
 ref = "fourFarsi-ar";
 scale = (0.6,0.6);
 }
@@ -30,10 +31,11 @@ width = 292;
 anchors = (
 {
 name = _digits;
+pos = (-21,0);
 },
 {
 name = digits;
-pos = (292,0);
+pos = (271,0);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -43,7 +45,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (-27,33);
+pos = (-48,33);
 ref = "fourFarsi-ar";
 scale = (0.6,0.6);
 }

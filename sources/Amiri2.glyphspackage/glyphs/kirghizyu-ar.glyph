@@ -12,7 +12,7 @@ ref = "waw-ar";
 },
 {
 anchor = VAbove;
-pos = (243,-53);
+pos = (148,-53);
 ref = "vinvertedabove-ar";
 }
 );
@@ -27,7 +27,7 @@ ref = "waw-ar";
 },
 {
 anchor = VAbove;
-pos = (243,-53);
+pos = (148,-53);
 ref = "vinvertedabove-ar";
 }
 );

@@ -84,7 +84,7 @@ ref = "noonDotless-math";
 },
 {
 alignment = -1;
-pos = (269,483);
+pos = (193,483);
 ref = "dotabove-ar";
 }
 );

@@ -12,7 +12,7 @@ ref = "dal-ar";
 },
 {
 anchor = VAbove;
-pos = (205,73);
+pos = (110,73);
 ref = "vinvertedabove-ar";
 }
 );
@@ -27,7 +27,7 @@ ref = "dal-ar";
 },
 {
 anchor = VAbove;
-pos = (205,73);
+pos = (110,73);
 ref = "vinvertedabove-ar";
 }
 );

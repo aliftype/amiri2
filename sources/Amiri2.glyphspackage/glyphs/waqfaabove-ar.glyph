@@ -15,7 +15,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (61,1518);
+pos = (9,1518);
 ref = "twodotshorizontalabove-ar";
 scale = (0.4,0.4);
 },
@@ -33,7 +33,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (236,1615);
+pos = (205.6,1615);
 ref = "dotabove-ar";
 scale = (0.4,0.4);
 },
@@ -51,7 +51,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (337,1605);
+pos = (285,1605);
 ref = "twodotshorizontalabove-ar";
 scale = (0.4,0.4);
 },
@@ -90,7 +90,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (61,1518);
+pos = (9,1518);
 ref = "twodotshorizontalabove-ar";
 scale = (0.4,0.4);
 },
@@ -108,7 +108,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (236,1615);
+pos = (205.6,1615);
 ref = "dotabove-ar";
 scale = (0.4,0.4);
 },
@@ -126,7 +126,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (337,1613);
+pos = (285,1613);
 ref = "twodotshorizontalabove-ar";
 scale = (0.4,0.4);
 },

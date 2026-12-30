@@ -5,36 +5,37 @@ layers = (
 anchors = (
 {
 name = "#TashkilAboveDot";
-pos = (-10,220);
+pos = (120,220);
 },
 {
 name = "*MarkDotAbove";
-pos = (-10,171);
+pos = (120,171);
 userData = {
 GPOS_Context = "[seen-ar.init.SenBaaMemInit seen-ar.init.SenHaaInit seen-ar.init.SenMemInit] * &";
 };
 },
 {
 name = "*TashkilAboveDot";
-pos = (-10,171);
+pos = (120,171);
 userData = {
 GPOS_Context = "lookupflag UseMarkFilteringSet [@dotabove @mark_TashkilAboveDot]; @NoRoom.above * &";
 };
 },
 {
 name = MarkDotAbove;
-pos = (-10,220);
+pos = (120,220);
 },
 {
 name = _DotHmaza;
+pos = (130,0);
 },
 {
 name = _TwoDotsAbove;
-pos = (-54,68);
+pos = (76,68);
 },
 {
 name = _TwoDotsAbove.twodots;
-pos = (-54,68);
+pos = (76,68);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -42,79 +43,80 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(0,62,l),
-(34,42,o),
-(53,31,o),
-(57,27,cs),
-(62,23,o),
-(64,22,o),
-(66,25,cs),
-(114,101,ls),
-(116,104,o),
-(116,107,o),
-(113,110,cs),
-(92,129,o),
-(68,142,o),
-(42,151,cs),
-(38,152,o),
-(36,152,o),
-(34,149,cs),
-(-2,96,l),
-(-20,110,o),
-(-40,122,o),
-(-62,129,cs),
-(-66,130,o),
-(-68,130,o),
-(-70,127,cs),
-(-119,54,ls),
-(-121,52,o),
-(-121,50,o),
-(-118,48,cs),
-(-76,23,o),
-(-53,8,o),
-(-48,4,cs),
-(-43,0,o),
-(-40,0,o),
-(-38,3,cs)
+(130,62,l),
+(164,42,o),
+(183,31,o),
+(187,27,cs),
+(192,23,o),
+(194,22,o),
+(196,25,cs),
+(244,101,ls),
+(246,104,o),
+(246,107,o),
+(243,110,cs),
+(222,129,o),
+(198,142,o),
+(172,151,cs),
+(168,152,o),
+(166,152,o),
+(164,149,cs),
+(128,96,l),
+(110,110,o),
+(90,122,o),
+(68,129,cs),
+(64,130,o),
+(62,130,o),
+(60,127,cs),
+(11,54,ls),
+(9,52,o),
+(9,50,o),
+(12,48,cs),
+(54,23,o),
+(77,8,o),
+(82,4,cs),
+(87,0,o),
+(90,0,o),
+(92,3,cs)
 );
 }
 );
-width = 115;
+width = 255;
 },
 {
 anchors = (
 {
 name = "#TashkilAboveDot";
-pos = (-10,220);
+pos = (120,220);
 },
 {
 name = "*MarkDotAbove";
-pos = (-10,171);
+pos = (120,171);
 userData = {
 GPOS_Context = "[seen-ar.init.SenBaaMemInit seen-ar.init.SenHaaInit seen-ar.init.SenMemInit] * &";
 };
 },
 {
 name = "*TashkilAboveDot";
-pos = (-10,171);
+pos = (120,171);
 userData = {
 GPOS_Context = "lookupflag UseMarkFilteringSet [@dotabove @mark_TashkilAboveDot]; @NoRoom.above * &";
 };
 },
 {
 name = MarkDotAbove;
-pos = (-10,220);
+pos = (120,220);
 },
 {
 name = _DotHmaza;
+pos = (130,0);
 },
 {
 name = _TwoDotsAbove;
-pos = (-54,68);
+pos = (76,68);
 },
 {
 name = _TwoDotsAbove.twodots;
-pos = (-54,68);
+pos = (76,68);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -122,44 +124,44 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(2,53,l),
-(31,35,o),
-(49,24,o),
-(55,19,cs),
-(61,14,o),
-(68,14,o),
-(73,21,c),
-(121,97,l),
-(125,104,o),
-(124,109,o),
-(118,115,c),
-(97,134,o),
-(71,148,o),
-(44,158,c),
-(37,160,o),
-(31,159,o),
-(27,153,cs),
-(-4,107,l),
-(-21,119,o),
-(-40,129,o),
-(-60,136,c),
-(-67,138,o),
-(-73,137,o),
-(-77,131,cs),
-(-125,59,ls),
-(-130,52,o),
-(-129,46,o),
-(-122,42,cs),
-(-81,17,o),
-(-56,2,o),
-(-49,-3,cs),
-(-42,-8,o),
-(-36,-8,o),
-(-31,-1,c)
+(132,53,l),
+(161,35,o),
+(179,24,o),
+(185,19,cs),
+(191,14,o),
+(198,14,o),
+(203,21,c),
+(251,97,l),
+(255,104,o),
+(254,109,o),
+(248,115,c),
+(227,134,o),
+(201,148,o),
+(174,158,c),
+(167,160,o),
+(161,159,o),
+(157,153,cs),
+(126,107,l),
+(109,119,o),
+(90,129,o),
+(70,136,c),
+(63,138,o),
+(57,137,o),
+(53,131,cs),
+(5,59,ls),
+(0,52,o),
+(1,46,o),
+(8,42,cs),
+(49,17,o),
+(74,2,o),
+(81,-3,cs),
+(88,-8,o),
+(94,-8,o),
+(99,-1,c)
 );
 }
 );
-width = 115;
+width = 255;
 }
 );
 partsSettings = (

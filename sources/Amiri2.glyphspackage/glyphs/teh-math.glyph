@@ -112,7 +112,7 @@ ref = "behDotless-math";
 },
 {
 alignment = -1;
-pos = (461,356);
+pos = (331,356);
 ref = "twodotshorizontalabove-ar";
 }
 );

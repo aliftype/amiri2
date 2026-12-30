@@ -11,7 +11,7 @@ alignment = 1;
 ref = "alefMaksura-ar";
 },
 {
-pos = (105,146);
+pos = (-35,146);
 ref = yeh.tail;
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "alefMaksura-ar";
 },
 {
-pos = (105,146);
+pos = (-35,146);
 ref = yeh.tail;
 }
 );

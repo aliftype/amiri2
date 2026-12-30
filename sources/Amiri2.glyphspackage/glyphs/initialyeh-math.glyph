@@ -238,7 +238,7 @@ ref = aBaa.init;
 },
 {
 alignment = -1;
-pos = (245,-222);
+pos = (117,-222);
 ref = "twodotshorizontalbelow-ar";
 }
 );

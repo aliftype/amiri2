@@ -11,7 +11,7 @@ alignment = 1;
 ref = "keheh-ar";
 },
 {
-pos = (889,389);
+pos = (716,389);
 ref = "gafsarkashcenter-ar";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "keheh-ar";
 },
 {
-pos = (889,380);
+pos = (716,380);
 ref = "gafsarkashcenter-ar";
 }
 );

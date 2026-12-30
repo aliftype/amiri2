@@ -84,7 +84,7 @@ ref = "stretchedhah-math";
 },
 {
 alignment = -1;
-pos = (410,382);
+pos = (334,382);
 ref = "dotabove-ar";
 }
 );

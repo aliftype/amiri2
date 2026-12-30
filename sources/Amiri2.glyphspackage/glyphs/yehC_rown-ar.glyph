@@ -10,7 +10,7 @@ shapes = (
 ref = "behDotlessCrown-ar";
 },
 {
-pos = (323,-164);
+pos = (195,-164);
 ref = "twodotshorizontalbelow-ar";
 }
 );
@@ -23,7 +23,7 @@ shapes = (
 ref = "behDotlessCrown-ar";
 },
 {
-pos = (323,-164);
+pos = (195,-164);
 ref = "twodotshorizontalbelow-ar";
 }
 );

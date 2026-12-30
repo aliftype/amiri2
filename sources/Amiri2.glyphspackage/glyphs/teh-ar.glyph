@@ -11,7 +11,7 @@ alignment = 1;
 ref = "behDotless-ar";
 },
 {
-pos = (461,357);
+pos = (331,357);
 ref = "twodotshorizontalabove-ar";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "behDotless-ar";
 },
 {
-pos = (461,357);
+pos = (331,357);
 ref = "twodotshorizontalabove-ar";
 }
 );

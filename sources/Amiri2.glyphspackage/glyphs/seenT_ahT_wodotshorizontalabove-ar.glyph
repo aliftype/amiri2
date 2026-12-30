@@ -11,11 +11,11 @@ alignment = 1;
 ref = "seen-ar";
 },
 {
-pos = (748,454);
+pos = (618,454);
 ref = "twodotshorizontalabove-ar";
 },
 {
-pos = (738,674);
+pos = (592,674);
 ref = "tahabove-ar.alt";
 }
 );
@@ -29,11 +29,11 @@ alignment = 1;
 ref = "seen-ar";
 },
 {
-pos = (748,454);
+pos = (618,454);
 ref = "twodotshorizontalabove-ar";
 },
 {
-pos = (738,674);
+pos = (592,674);
 ref = "tahabove-ar.alt";
 }
 );

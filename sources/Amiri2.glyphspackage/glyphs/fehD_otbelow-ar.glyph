@@ -12,7 +12,7 @@ ref = "fehDotmovedbelow-ar";
 },
 {
 alignment = 1;
-pos = (635,591);
+pos = (559,591);
 ref = "dotabove-ar";
 }
 );
@@ -27,7 +27,7 @@ ref = "fehDotmovedbelow-ar";
 },
 {
 alignment = 1;
-pos = (635,591);
+pos = (559,591);
 ref = "dotabove-ar";
 }
 );

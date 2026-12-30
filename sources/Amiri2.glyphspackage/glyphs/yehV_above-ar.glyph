@@ -12,7 +12,7 @@ ref = "alefMaksura-ar";
 },
 {
 anchor = VAbove;
-pos = (237,-60);
+pos = (135,-60);
 ref = "vabove-ar";
 }
 );
@@ -27,7 +27,7 @@ ref = "alefMaksura-ar";
 },
 {
 anchor = VAbove;
-pos = (237,-60);
+pos = (135,-60);
 ref = "vabove-ar";
 }
 );

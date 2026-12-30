@@ -10,12 +10,12 @@ ref = "heh-ar.fina.Lellah";
 },
 {
 alignment = -1;
-pos = (222,-79);
+pos = (310,-79);
 ref = "alefabove-ar";
 },
 {
 alignment = -1;
-pos = (217,-215);
+pos = (295,-215);
 ref = "shadda-ar";
 },
 {
@@ -45,12 +45,12 @@ ref = "heh-ar.fina.Lellah";
 },
 {
 alignment = -1;
-pos = (222,-79);
+pos = (310,-79);
 ref = "alefabove-ar";
 },
 {
 alignment = -1;
-pos = (217,-215);
+pos = (295,-215);
 ref = "shadda-ar";
 },
 {

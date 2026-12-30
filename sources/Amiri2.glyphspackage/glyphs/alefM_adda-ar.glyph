@@ -11,7 +11,7 @@ alignment = 1;
 ref = "alef-ar";
 },
 {
-pos = (98,-44);
+pos = (-131,-44);
 ref = "madda-ar";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "alef-ar";
 },
 {
-pos = (98,-44);
+pos = (-131,-44);
 ref = "madda-ar";
 }
 );

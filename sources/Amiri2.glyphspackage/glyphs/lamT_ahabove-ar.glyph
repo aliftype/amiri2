@@ -11,7 +11,7 @@ alignment = 1;
 ref = "lam-ar";
 },
 {
-pos = (462,802);
+pos = (316,802);
 ref = "tahabove-ar.alt";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "lam-ar";
 },
 {
-pos = (462,802);
+pos = (316,802);
 ref = "tahabove-ar.alt";
 }
 );

@@ -84,7 +84,7 @@ ref = "hah-math";
 },
 {
 alignment = -1;
-pos = (391,90);
+pos = (315,90);
 ref = "dotbelow-ar";
 }
 );

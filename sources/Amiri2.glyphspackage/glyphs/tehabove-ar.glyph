@@ -7,7 +7,7 @@ layers = (
 anchors = (
 {
 name = _TaaAbove;
-pos = (0,120);
+pos = (170,120);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -17,7 +17,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (-185,150);
+pos = (-15,150);
 ref = "beh-ar.isol";
 scale = (0.4,0.4);
 },
@@ -26,18 +26,18 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (-1,293);
+pos = (117,293);
 ref = "twodotshorizontalabove-ar";
 scale = (0.4,0.4);
 }
 );
-width = 160;
+width = 340;
 },
 {
 anchors = (
 {
 name = _TaaAbove;
-pos = (0,120);
+pos = (170,120);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -47,7 +47,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (-185,150);
+pos = (-15,150);
 ref = "beh-ar.isol";
 scale = (0.4,0.4);
 },
@@ -56,12 +56,12 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (-1,293);
+pos = (117,293);
 ref = "twodotshorizontalabove-ar";
 scale = (0.4,0.4);
 }
 );
-width = 160;
+width = 340;
 }
 );
 script = arabic;

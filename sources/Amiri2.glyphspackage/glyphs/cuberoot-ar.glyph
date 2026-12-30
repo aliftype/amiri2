@@ -10,7 +10,7 @@ ref = radical.rtlm;
 },
 {
 alignment = -1;
-pos = (168,403);
+pos = (164,403);
 ref = "three-ar.small";
 }
 );
@@ -25,7 +25,7 @@ ref = radical.rtlm;
 },
 {
 alignment = -1;
-pos = (168,403);
+pos = (164,403);
 ref = "three-ar.small";
 }
 );

@@ -11,11 +11,11 @@ alignment = 1;
 ref = "noonghunna-ar";
 },
 {
-pos = (269,484);
+pos = (193,484);
 ref = "dotabove-ar";
 },
 {
-pos = (280,-18);
+pos = (206,-18);
 ref = "ring-ar.below";
 }
 );
@@ -29,11 +29,11 @@ alignment = 1;
 ref = "noonghunna-ar";
 },
 {
-pos = (269,484);
+pos = (193,484);
 ref = "dotabove-ar";
 },
 {
-pos = (280,-18);
+pos = (206,-18);
 ref = "ring-ar.below";
 }
 );

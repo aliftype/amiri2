@@ -451,7 +451,7 @@ nodes = (
 },
 {
 alignment = -1;
-pos = (469,580);
+pos = (339,580);
 ref = "twodotshorizontalabove-ar";
 }
 );

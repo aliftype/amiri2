@@ -12,7 +12,7 @@ ref = "lam-ar";
 },
 {
 anchor = VAbove;
-pos = (323,233);
+pos = (221,233);
 ref = "vabove-ar";
 }
 );
@@ -27,7 +27,7 @@ ref = "lam-ar";
 },
 {
 anchor = VAbove;
-pos = (323,233);
+pos = (221,233);
 ref = "vabove-ar";
 }
 );

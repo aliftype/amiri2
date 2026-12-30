@@ -11,11 +11,11 @@ alignment = 1;
 ref = "keheh-ar";
 },
 {
-pos = (923,664);
+pos = (632,664);
 ref = "gafsarkashabove-ar";
 },
 {
-pos = (846,604);
+pos = (772,604);
 ref = "ring-ar.below";
 }
 );
@@ -29,11 +29,11 @@ alignment = 1;
 ref = "keheh-ar";
 },
 {
-pos = (923,664);
+pos = (632,664);
 ref = "gafsarkashabove-ar";
 },
 {
-pos = (846,604);
+pos = (772,604);
 ref = "ring-ar.below";
 }
 );

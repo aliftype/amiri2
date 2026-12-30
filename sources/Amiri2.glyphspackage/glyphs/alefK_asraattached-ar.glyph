@@ -11,7 +11,7 @@ alignment = 1;
 ref = "alef-ar";
 },
 {
-pos = (-140,400);
+pos = (16,400);
 ref = "kasrasmall-ar.bottom";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "alef-ar";
 },
 {
-pos = (-143,400);
+pos = (13,400);
 ref = "kasrasmall-ar.bottom";
 }
 );

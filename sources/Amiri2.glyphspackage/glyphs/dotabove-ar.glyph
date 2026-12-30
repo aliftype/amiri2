@@ -5,25 +5,26 @@ layers = (
 anchors = (
 {
 name = "#TashkilAboveDot";
-pos = (-24,195);
+pos = (52,195);
 },
 {
 name = "*TashkilAboveDot";
-pos = (-24,146);
+pos = (52,146);
 userData = {
 GPOS_Context = "lookupflag UseMarkFilteringSet [@dotabove @mark_TashkilAboveDot]; @NoRoom.above * &";
 };
 },
 {
 name = MarkDotAbove;
-pos = (-24,195);
+pos = (52,195);
 },
 {
 name = _DotAbove;
-pos = (0,68);
+pos = (76,68);
 },
 {
 name = _DotHmaza;
+pos = (76,0);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -31,54 +32,55 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(64,79,ls),
-(66,82,o),
-(66,84,o),
-(63,87,cs),
-(42,106,o),
-(18,120,o),
-(-8,129,cs),
-(-12,130,o),
-(-14,130,o),
-(-16,127,cs),
-(-65,54,ls),
-(-67,52,o),
-(-66,50,o),
-(-63,48,cs),
-(-21,23,o),
-(2,8,o),
-(7,4,cs),
-(12,0,o),
-(15,0,o),
-(17,3,cs)
+(140,79,ls),
+(142,82,o),
+(142,84,o),
+(139,87,cs),
+(118,106,o),
+(94,120,o),
+(68,129,cs),
+(64,130,o),
+(62,130,o),
+(60,127,cs),
+(11,54,ls),
+(9,52,o),
+(10,50,o),
+(13,48,cs),
+(55,23,o),
+(78,8,o),
+(83,4,cs),
+(88,0,o),
+(91,0,o),
+(93,3,cs)
 );
 }
 );
-width = 65;
+width = 151;
 },
 {
 anchors = (
 {
 name = "#TashkilAboveDot";
-pos = (-24,195);
+pos = (52,195);
 },
 {
 name = "*TashkilAboveDot";
-pos = (-24,146);
+pos = (52,146);
 userData = {
 GPOS_Context = "lookupflag UseMarkFilteringSet [@dotabove @mark_TashkilAboveDot]; @NoRoom.above * &";
 };
 },
 {
 name = MarkDotAbove;
-pos = (-24,195);
+pos = (52,195);
 },
 {
 name = _DotAbove;
-pos = (0,68);
+pos = (76,68);
 },
 {
 name = _DotHmaza;
+pos = (76,0);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -86,30 +88,30 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(71,75,l),
-(75,82,o),
-(74,87,o),
-(68,93,c),
-(47,112,o),
-(22,126,o),
-(-5,136,c),
-(-12,138,o),
-(-18,137,o),
-(-22,131,cs),
-(-71,59,ls),
-(-76,52,o),
-(-74,46,o),
-(-67,42,cs),
-(-26,17,o),
-(-2,2,o),
-(5,-3,cs),
-(12,-8,o),
-(18,-8,o),
-(23,-1,c)
+(147,75,l),
+(151,82,o),
+(150,87,o),
+(144,93,c),
+(123,112,o),
+(98,126,o),
+(71,136,c),
+(64,138,o),
+(58,137,o),
+(54,131,cs),
+(5,59,ls),
+(0,52,o),
+(2,46,o),
+(9,42,cs),
+(50,17,o),
+(74,2,o),
+(81,-3,cs),
+(88,-8,o),
+(94,-8,o),
+(99,-1,c)
 );
 }
 );
-width = 65;
+width = 151;
 }
 );
 partsSettings = (

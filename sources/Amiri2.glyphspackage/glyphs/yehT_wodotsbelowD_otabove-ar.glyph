@@ -11,11 +11,11 @@ alignment = 1;
 ref = "alefMaksura-ar";
 },
 {
-pos = (355,-414);
+pos = (227,-414);
 ref = "twodotshorizontalbelow-ar";
 },
 {
-pos = (286,336);
+pos = (210,336);
 ref = "dotabove-ar";
 }
 );
@@ -29,11 +29,11 @@ alignment = 1;
 ref = "alefMaksura-ar";
 },
 {
-pos = (355,-414);
+pos = (227,-414);
 ref = "twodotshorizontalbelow-ar";
 },
 {
-pos = (286,336);
+pos = (210,336);
 ref = "dotabove-ar";
 }
 );

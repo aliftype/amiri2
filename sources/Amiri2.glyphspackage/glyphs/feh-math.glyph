@@ -84,7 +84,7 @@ ref = "fehDotless-math";
 },
 {
 alignment = -1;
-pos = (635,591);
+pos = (559,591);
 ref = "dotabove-ar";
 }
 );

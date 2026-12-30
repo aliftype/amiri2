@@ -10,7 +10,7 @@ shapes = (
 ref = "seenCrown-ar";
 },
 {
-pos = (415,407);
+pos = (291,407);
 ref = "threedotsupabove-ar";
 }
 );
@@ -23,7 +23,7 @@ shapes = (
 ref = "seenCrown-ar";
 },
 {
-pos = (415,407);
+pos = (291,407);
 ref = "threedotsupabove-ar";
 }
 );

@@ -10,12 +10,12 @@ shapes = (
 ref = "kaf-ar.isol";
 },
 {
-pos = (205,303);
+pos = (76,303);
 ref = "miniKeheh-ar";
 },
 {
 anchor = DotHmaza;
-pos = (254,635);
+pos = (178,635);
 ref = "dotabove-ar";
 }
 );
@@ -28,12 +28,12 @@ shapes = (
 ref = "kaf-ar.isol";
 },
 {
-pos = (205,303);
+pos = (76,303);
 ref = "miniKeheh-ar";
 },
 {
 anchor = DotHmaza;
-pos = (254,635);
+pos = (178,635);
 ref = "dotabove-ar";
 }
 );

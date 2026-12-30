@@ -11,7 +11,7 @@ alignment = 1;
 ref = "keheh-ar";
 },
 {
-pos = (519,337);
+pos = (417,337);
 ref = "vabove-ar";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "keheh-ar";
 },
 {
-pos = (519,337);
+pos = (417,337);
 ref = "vabove-ar";
 }
 );

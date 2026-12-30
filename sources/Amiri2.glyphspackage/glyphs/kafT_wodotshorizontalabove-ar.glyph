@@ -10,11 +10,11 @@ shapes = (
 ref = "kaf-ar.isol";
 },
 {
-pos = (205,303);
+pos = (76,303);
 ref = "miniKeheh-ar";
 },
 {
-pos = (254,635);
+pos = (124,635);
 ref = "twodotshorizontalabove-ar";
 }
 );
@@ -27,11 +27,11 @@ shapes = (
 ref = "kaf-ar.isol";
 },
 {
-pos = (205,303);
+pos = (76,303);
 ref = "miniKeheh-ar";
 },
 {
-pos = (254,635);
+pos = (124,635);
 ref = "twodotshorizontalabove-ar";
 }
 );

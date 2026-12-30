@@ -84,7 +84,7 @@ ref = "tailedhah-math";
 },
 {
 alignment = -1;
-pos = (342,686);
+pos = (266,686);
 ref = "dotabove-ar";
 }
 );

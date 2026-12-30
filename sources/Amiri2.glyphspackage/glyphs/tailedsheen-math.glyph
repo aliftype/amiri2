@@ -162,7 +162,7 @@ ref = "tailedseen-math";
 },
 {
 alignment = -1;
-pos = (869,582);
+pos = (745,582);
 ref = "threedotsupabove-ar";
 }
 );

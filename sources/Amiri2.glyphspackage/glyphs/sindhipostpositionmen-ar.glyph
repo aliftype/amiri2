@@ -15,7 +15,7 @@ ref = "meem-ar";
 },
 {
 alignment = -1;
-pos = (264,-146);
+pos = (197,-146);
 ref = twostrokes.below;
 }
 );
@@ -35,7 +35,7 @@ ref = "meem-ar";
 },
 {
 alignment = -1;
-pos = (264,-146);
+pos = (197,-146);
 ref = twostrokes.below;
 }
 );

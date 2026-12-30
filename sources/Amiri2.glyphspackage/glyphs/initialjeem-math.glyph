@@ -84,7 +84,7 @@ ref = "initialhah-math";
 },
 {
 alignment = -1;
-pos = (519,-167);
+pos = (443,-167);
 ref = "dotbelow-ar";
 }
 );

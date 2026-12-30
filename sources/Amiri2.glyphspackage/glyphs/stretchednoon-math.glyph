@@ -84,7 +84,7 @@ ref = "stretcheddotlessbeh-math";
 },
 {
 alignment = -1;
-pos = (315,371);
+pos = (239,371);
 ref = "dotabove-ar";
 }
 );

@@ -10,7 +10,7 @@ alignment = 1;
 ref = "qafAfrican-ar";
 },
 {
-pos = (474,469);
+pos = (350,469);
 ref = "threedotsupabove-ar";
 }
 );
@@ -24,7 +24,7 @@ alignment = 1;
 ref = "qafAfrican-ar";
 },
 {
-pos = (474,469);
+pos = (350,469);
 ref = "threedotsupabove-ar";
 }
 );

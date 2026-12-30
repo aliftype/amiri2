@@ -5,15 +5,15 @@ layers = (
 anchors = (
 {
 name = _MarkBelow;
-pos = (298,-312);
+pos = (308,-312);
 },
 {
 name = _TashkilBelow;
-pos = (298,-327);
+pos = (308,-327);
 },
 {
 name = _TashkilBelowDot;
-pos = (298,-327);
+pos = (308,-327);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -23,7 +23,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (-21,-639);
+pos = (-11,-639);
 ref = "meem-ar.isol";
 scale = (0.4,0.4);
 },
@@ -32,7 +32,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (160,-639);
+pos = (170,-639);
 ref = "alef-ar.fina";
 scale = (0.4,0.4);
 },
@@ -41,7 +41,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (252,-639);
+pos = (262,-639);
 ref = "meem-ar.medi.LamBaaMemInit";
 scale = (0.4,0.4);
 },
@@ -50,7 +50,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (422,-451);
+pos = (380,-451);
 ref = "twodotshorizontalabove-ar";
 scale = (0.4,0.4);
 },
@@ -59,7 +59,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (412,-392);
+pos = (391.6,-392);
 ref = "dotabove-ar";
 scale = (0.4,0.4);
 },
@@ -68,7 +68,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (321,-639);
+pos = (331,-639);
 ref = "seen-ar.init.SenMemInit";
 scale = (0.4,0.4);
 },
@@ -77,26 +77,26 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (531,-639);
+pos = (541,-639);
 ref = "alef-ar.isol";
 scale = (0.4,0.4);
 }
 );
-width = 596;
+width = 616;
 },
 {
 anchors = (
 {
 name = _MarkBelow;
-pos = (298,-312);
+pos = (308,-312);
 },
 {
 name = _TashkilBelow;
-pos = (298,-327);
+pos = (308,-327);
 },
 {
 name = _TashkilBelowDot;
-pos = (298,-327);
+pos = (308,-327);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -106,7 +106,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (-21,-639);
+pos = (-11,-639);
 ref = "meem-ar.isol";
 scale = (0.4,0.4);
 },
@@ -115,7 +115,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (160,-639);
+pos = (170,-639);
 ref = "alef-ar.fina";
 scale = (0.4,0.4);
 },
@@ -124,7 +124,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (252,-639);
+pos = (262,-639);
 ref = "meem-ar.medi.LamBaaMemInit";
 scale = (0.4,0.4);
 },
@@ -133,7 +133,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (422,-451);
+pos = (380,-451);
 ref = "twodotshorizontalabove-ar";
 scale = (0.4,0.4);
 },
@@ -142,7 +142,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (412,-385);
+pos = (391.6,-385);
 ref = "dotabove-ar";
 scale = (0.4,0.4);
 },
@@ -151,7 +151,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (321,-639);
+pos = (331,-639);
 ref = "seen-ar.init.SenMemInit";
 scale = (0.4,0.4);
 },
@@ -160,12 +160,12 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (531,-639);
+pos = (541,-639);
 ref = "alef-ar.isol";
 scale = (0.4,0.4);
 }
 );
-width = 596;
+width = 616;
 }
 );
 sortName = arM4204;

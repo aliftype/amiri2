@@ -11,11 +11,11 @@ alignment = 1;
 ref = "fehDotless-ar";
 },
 {
-pos = (830,-117);
+pos = (754,-117);
 ref = "dotbelow-ar";
 },
 {
-pos = (635,591);
+pos = (511,591);
 ref = "threedotsupabove-ar";
 }
 );
@@ -29,11 +29,11 @@ alignment = 1;
 ref = "fehDotless-ar";
 },
 {
-pos = (830,-117);
+pos = (754,-117);
 ref = "dotbelow-ar";
 },
 {
-pos = (635,591);
+pos = (511,591);
 ref = "threedotsupabove-ar";
 }
 );

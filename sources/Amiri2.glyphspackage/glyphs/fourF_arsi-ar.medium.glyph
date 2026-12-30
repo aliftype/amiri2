@@ -6,43 +6,45 @@ layers = (
 anchors = (
 {
 name = _digits;
+pos = (-63,0);
 },
 {
 name = digits;
-pos = (439,0);
+pos = (376,0);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
 alignment = -1;
-pos = (-15,95);
+pos = (-78,95);
 ref = "fourFarsi-ar";
 scale = (0.8,0.8);
 }
 );
-width = 439;
+width = 368;
 },
 {
 anchors = (
 {
 name = _digits;
+pos = (-63,0);
 },
 {
 name = digits;
-pos = (439,0);
+pos = (376,0);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
 alignment = -1;
-pos = (-15,95);
+pos = (-78,95);
 ref = "fourFarsi-ar";
 scale = (0.8,0.8);
 }
 );
-width = 439;
+width = 368;
 }
 );
 sortName = zmedium.ar3168;

@@ -10,7 +10,7 @@ shapes = (
 ref = "ainCrown-ar";
 },
 {
-pos = (308,525);
+pos = (232,525);
 ref = "dotabove-ar";
 }
 );
@@ -23,7 +23,7 @@ shapes = (
 ref = "ainCrown-ar";
 },
 {
-pos = (308,525);
+pos = (232,525);
 ref = "dotabove-ar";
 }
 );

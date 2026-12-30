@@ -12,7 +12,7 @@ ref = "noonghunna-ar";
 },
 {
 anchor = VAbove;
-pos = (269,24);
+pos = (174,24);
 ref = "vinvertedabove-ar";
 }
 );
@@ -27,7 +27,7 @@ ref = "noonghunna-ar";
 },
 {
 anchor = VAbove;
-pos = (269,24);
+pos = (174,24);
 ref = "vinvertedabove-ar";
 }
 );

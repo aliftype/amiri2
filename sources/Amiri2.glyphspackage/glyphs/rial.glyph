@@ -14,7 +14,7 @@ ref = "beh-ar.init";
 },
 {
 alignment = -1;
-pos = (795,-239);
+pos = (667,-239);
 ref = "twodotshorizontalbelow-ar";
 },
 {
@@ -40,7 +40,7 @@ ref = "beh-ar.init";
 },
 {
 alignment = -1;
-pos = (745,-239);
+pos = (617,-239);
 ref = "twodotshorizontalbelow-ar";
 },
 {

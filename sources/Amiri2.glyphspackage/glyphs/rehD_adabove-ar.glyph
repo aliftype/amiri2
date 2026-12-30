@@ -28,7 +28,7 @@ alignment = -1;
 piece = {
 Weight = 600;
 };
-pos = (206,1112);
+pos = (168,1112);
 ref = "dotabove-ar";
 scale = (0.5,0.5);
 }
@@ -62,7 +62,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (206,1112);
+pos = (168,1112);
 ref = "dotabove-ar";
 scale = (0.5,0.5);
 }

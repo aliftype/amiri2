@@ -5,75 +5,75 @@ layers = (
 anchors = (
 {
 name = TashkilBelowHamza;
-pos = (0,-547);
+pos = (120,-547);
 },
 {
 name = TashkilTashkilBelow;
-pos = (0,-547);
+pos = (120,-547);
 },
 {
 name = _MarkBelow;
-pos = (0,-225);
+pos = (120,-225);
 },
 {
 name = _TashkilBelow;
-pos = (0,-244);
+pos = (120,-244);
 },
 {
 name = _TashkilBelow.hamza;
-pos = (0,-244);
+pos = (120,-244);
 },
 {
 name = _TashkilBelowDot;
-pos = (0,-244);
+pos = (120,-244);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
 alignment = -1;
-pos = (0,-920);
+pos = (120,-920);
 ref = "hamzaabove-ar";
 }
 );
-width = 110;
+width = 240;
 },
 {
 anchors = (
 {
 name = TashkilBelowHamza;
-pos = (0,-547);
+pos = (120,-547);
 },
 {
 name = TashkilTashkilBelow;
-pos = (0,-547);
+pos = (120,-547);
 },
 {
 name = _MarkBelow;
-pos = (0,-225);
+pos = (120,-225);
 },
 {
 name = _TashkilBelow;
-pos = (0,-244);
+pos = (120,-244);
 },
 {
 name = _TashkilBelow.hamza;
-pos = (0,-244);
+pos = (120,-244);
 },
 {
 name = _TashkilBelowDot;
-pos = (0,-244);
+pos = (120,-244);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
 alignment = -1;
-pos = (0,-920);
+pos = (120,-920);
 ref = "hamzaabove-ar";
 }
 );
-width = 110;
+width = 240;
 }
 );
 sortName = arM1232;

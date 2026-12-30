@@ -11,7 +11,7 @@ alignment = 1;
 ref = "seen-ar";
 },
 {
-pos = (748,351);
+pos = (661,351);
 ref = "fourabove-ar";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "seen-ar";
 },
 {
-pos = (748,351);
+pos = (661,351);
 ref = "fourabove-ar";
 }
 );

@@ -84,7 +84,7 @@ ref = "behDotless-math";
 },
 {
 alignment = -1;
-pos = (488,-264);
+pos = (412,-264);
 ref = "dotbelow-ar";
 }
 );

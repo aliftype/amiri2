@@ -11,7 +11,7 @@ alignment = 1;
 ref = "fehDotless-ar";
 },
 {
-pos = (830,-117);
+pos = (754,-117);
 ref = "dotbelow-ar";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "fehDotless-ar";
 },
 {
-pos = (830,-117);
+pos = (754,-117);
 ref = "dotbelow-ar";
 }
 );

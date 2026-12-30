@@ -21,7 +21,7 @@ alignment = 1;
 ref = "yehbarree-ar";
 },
 {
-pos = (293,366);
+pos = (189,366);
 ref = "threeabove-ar";
 }
 );
@@ -45,7 +45,7 @@ alignment = 1;
 ref = "yehbarree-ar";
 },
 {
-pos = (293,366);
+pos = (189,366);
 ref = "threeabove-ar";
 }
 );

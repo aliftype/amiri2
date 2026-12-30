@@ -5,23 +5,23 @@ layers = (
 anchors = (
 {
 name = TashkilTashkilBelow;
-pos = (145,-434);
+pos = (15,-434);
 },
 {
 name = _MarkBelow;
-pos = (244,-278);
+pos = (114,-278);
 },
 {
 name = _TashkilBelow;
-pos = (327,-278);
+pos = (197,-278);
 },
 {
 name = _TashkilBelowDot;
-pos = (327,-278);
+pos = (197,-278);
 },
 {
 name = _TashkilBelowHamza;
-pos = (327,-278);
+pos = (197,-278);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -32,29 +32,29 @@ pos = (0,-1473);
 ref = "openfathatan-ar";
 }
 );
-width = 439;
+width = 319;
 },
 {
 anchors = (
 {
 name = TashkilTashkilBelow;
-pos = (145,-434);
+pos = (15,-434);
 },
 {
 name = _MarkBelow;
-pos = (244,-278);
+pos = (114,-278);
 },
 {
 name = _TashkilBelow;
-pos = (327,-278);
+pos = (197,-278);
 },
 {
 name = _TashkilBelowDot;
-pos = (327,-278);
+pos = (197,-278);
 },
 {
 name = _TashkilBelowHamza;
-pos = (327,-278);
+pos = (197,-278);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -65,7 +65,7 @@ pos = (0,-1473);
 ref = "openfathatan-ar";
 }
 );
-width = 439;
+width = 319;
 }
 );
 sortName = arM3112;

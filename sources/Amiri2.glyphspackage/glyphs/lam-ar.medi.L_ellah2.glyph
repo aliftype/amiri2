@@ -10,12 +10,12 @@ ref = "lam-ar.medi.Lellah";
 },
 {
 alignment = -1;
-pos = (-135,-215);
+pos = (-57,-215);
 ref = "shadda-ar";
 },
 {
 alignment = -1;
-pos = (-130,-79);
+pos = (-42,-79);
 ref = "alefabove-ar";
 }
 );
@@ -30,12 +30,12 @@ ref = "lam-ar.medi.Lellah";
 },
 {
 alignment = -1;
-pos = (-135,-215);
+pos = (-57,-215);
 ref = "shadda-ar";
 },
 {
 alignment = -1;
-pos = (-130,-79);
+pos = (-42,-79);
 ref = "alefabove-ar";
 }
 );

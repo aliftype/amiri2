@@ -7,15 +7,15 @@ layers = (
 anchors = (
 {
 name = _MarkBelow;
-pos = (546,-312);
+pos = (556,-312);
 },
 {
 name = _TashkilBelow;
-pos = (546,-327);
+pos = (556,-327);
 },
 {
 name = _TashkilBelowDot;
-pos = (546,-327);
+pos = (556,-327);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -25,7 +25,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (-22,-601);
+pos = (-12,-601);
 ref = "hehgoal-ar.fina";
 scale = (0.4,0.4);
 },
@@ -34,7 +34,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (186,-484);
+pos = (144,-484);
 ref = "twodotshorizontalabove-ar";
 scale = (0.4,0.4);
 },
@@ -43,7 +43,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (141,-601);
+pos = (151,-601);
 ref = "beh-ar.medi";
 scale = (0.4,0.4);
 },
@@ -52,7 +52,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (238,-601);
+pos = (248,-601);
 ref = "kafswash-ar.medi";
 scale = (0.4,0.4);
 },
@@ -61,26 +61,26 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (887,-601);
+pos = (897,-601);
 ref = "seen-ar.init";
 scale = (0.4,0.4);
 }
 );
-width = 1093;
+width = 1114;
 },
 {
 anchors = (
 {
 name = _MarkBelow;
-pos = (546,-312);
+pos = (556,-312);
 },
 {
 name = _TashkilBelow;
-pos = (546,-327);
+pos = (556,-327);
 },
 {
 name = _TashkilBelowDot;
-pos = (546,-327);
+pos = (556,-327);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -90,7 +90,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (-22,-601);
+pos = (-12,-601);
 ref = "hehgoal-ar.fina";
 scale = (0.4,0.4);
 },
@@ -99,7 +99,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (186,-484);
+pos = (144,-484);
 ref = "twodotshorizontalabove-ar";
 scale = (0.4,0.4);
 },
@@ -108,7 +108,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (141,-601);
+pos = (151,-601);
 ref = "beh-ar.medi";
 scale = (0.4,0.4);
 },
@@ -117,7 +117,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (238,-601);
+pos = (248,-601);
 ref = "kafswash-ar.medi";
 scale = (0.4,0.4);
 },
@@ -126,12 +126,12 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (887,-601);
+pos = (897,-601);
 ref = "seen-ar.init";
 scale = (0.4,0.4);
 }
 );
-width = 1093;
+width = 1114;
 }
 );
 script = arabic;

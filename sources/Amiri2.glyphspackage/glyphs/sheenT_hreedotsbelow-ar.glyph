@@ -11,11 +11,11 @@ alignment = 1;
 ref = "seen-ar";
 },
 {
-pos = (748,454);
+pos = (624,454);
 ref = "threedotsupabove-ar";
 },
 {
-pos = (788,-288);
+pos = (666,-288);
 ref = "threedotsdownbelow-ar";
 }
 );
@@ -29,11 +29,11 @@ alignment = 1;
 ref = "seen-ar";
 },
 {
-pos = (748,454);
+pos = (624,454);
 ref = "threedotsupabove-ar";
 },
 {
-pos = (788,-288);
+pos = (666,-288);
 ref = "threedotsdownbelow-ar";
 }
 );

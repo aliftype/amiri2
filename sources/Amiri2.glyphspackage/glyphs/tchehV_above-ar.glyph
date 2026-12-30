@@ -11,12 +11,12 @@ alignment = 1;
 ref = "hah-ar";
 },
 {
-pos = (393,-269);
+pos = (271,-269);
 ref = "threedotsdownbelow-ar";
 },
 {
 anchor = VAbove;
-pos = (342,-25);
+pos = (240,-25);
 ref = "vabove-ar";
 }
 );
@@ -30,12 +30,12 @@ alignment = 1;
 ref = "hah-ar";
 },
 {
-pos = (393,-269);
+pos = (271,-269);
 ref = "threedotsdownbelow-ar";
 },
 {
 anchor = VAbove;
-pos = (342,-25);
+pos = (240,-25);
 ref = "vabove-ar";
 }
 );

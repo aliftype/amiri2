@@ -10,7 +10,7 @@ shapes = (
 ref = "fehDotlessCrown-ar";
 },
 {
-pos = (374,558);
+pos = (298,558);
 ref = "dotabove-ar";
 }
 );
@@ -23,7 +23,7 @@ shapes = (
 ref = "fehDotlessCrown-ar";
 },
 {
-pos = (374,558);
+pos = (298,558);
 ref = "dotabove-ar";
 }
 );

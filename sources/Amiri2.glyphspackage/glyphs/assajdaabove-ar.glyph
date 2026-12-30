@@ -15,7 +15,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (52,1578);
+pos = (0,1578);
 ref = "twodotshorizontalabove-ar";
 scale = (0.4,0.4);
 },
@@ -42,7 +42,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (428,1316);
+pos = (397.6,1316);
 ref = "dotabove-ar";
 scale = (0.4,0.4);
 },
@@ -99,7 +99,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (52,1578);
+pos = (0,1578);
 ref = "twodotshorizontalabove-ar";
 scale = (0.4,0.4);
 },
@@ -126,7 +126,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (428,1316);
+pos = (397.6,1316);
 ref = "dotabove-ar";
 scale = (0.4,0.4);
 },

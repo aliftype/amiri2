@@ -79,7 +79,7 @@ nodes = (
 },
 {
 alignment = -1;
-pos = (325,-215);
+pos = (197,-215);
 ref = "twodotshorizontalbelow-ar";
 },
 {
@@ -183,7 +183,7 @@ nodes = (
 },
 {
 alignment = -1;
-pos = (325,-215);
+pos = (197,-215);
 ref = "twodotshorizontalbelow-ar";
 },
 {

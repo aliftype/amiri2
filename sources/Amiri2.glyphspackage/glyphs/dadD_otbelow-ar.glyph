@@ -11,11 +11,11 @@ alignment = 1;
 ref = "sad-ar";
 },
 {
-pos = (821,474);
+pos = (745,474);
 ref = "dotabove-ar";
 },
 {
-pos = (879,-166);
+pos = (803,-166);
 ref = "dotbelow-ar";
 }
 );
@@ -29,11 +29,11 @@ alignment = 1;
 ref = "sad-ar";
 },
 {
-pos = (821,474);
+pos = (745,474);
 ref = "dotabove-ar";
 },
 {
-pos = (879,-166);
+pos = (803,-166);
 ref = "dotbelow-ar";
 }
 );

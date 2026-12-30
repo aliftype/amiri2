@@ -11,11 +11,11 @@ alignment = 1;
 ref = "alef-ar";
 },
 {
-pos = (-35,-194);
+pos = (87,-194);
 ref = "fathasmall-ar.topright";
 },
 {
-pos = (103,727);
+pos = (27,727);
 ref = "dotabove-ar";
 }
 );
@@ -29,11 +29,11 @@ alignment = 1;
 ref = "alef-ar";
 },
 {
-pos = (-28,-180);
+pos = (94,-180);
 ref = "fathasmall-ar.topright";
 },
 {
-pos = (103,742);
+pos = (27,742);
 ref = "dotabove-ar";
 }
 );

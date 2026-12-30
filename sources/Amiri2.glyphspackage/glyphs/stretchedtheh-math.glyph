@@ -162,7 +162,7 @@ ref = "stretcheddotlessbeh-math";
 },
 {
 alignment = -1;
-pos = (313,322);
+pos = (189,322);
 ref = "threedotsupabove-ar";
 }
 );

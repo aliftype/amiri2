@@ -12,7 +12,7 @@ ref = "seen-ar";
 },
 {
 anchor = VAbove;
-pos = (748,58);
+pos = (653,58);
 ref = "vinvertedabove-ar";
 }
 );
@@ -27,7 +27,7 @@ ref = "seen-ar";
 },
 {
 anchor = VAbove;
-pos = (748,58);
+pos = (653,58);
 ref = "vinvertedabove-ar";
 }
 );

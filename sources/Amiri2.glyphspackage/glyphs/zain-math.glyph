@@ -84,7 +84,7 @@ ref = "reh-math";
 },
 {
 alignment = -1;
-pos = (302,599);
+pos = (226,599);
 ref = "dotabove-ar";
 }
 );

@@ -5,77 +5,77 @@ layers = (
 anchors = (
 {
 name = TashkilTashkilBelow;
-pos = (169,-519);
+pos = (193,-519);
 },
 {
 name = _MarkBelow;
-pos = (38,-220);
+pos = (62,-220);
 },
 {
 name = _TashkilBelow;
-pos = (121,-220);
+pos = (145,-220);
 },
 {
 name = _TashkilBelowDot;
-pos = (121,-220);
+pos = (145,-220);
 },
 {
 name = _TashkilTashkilBelow;
-pos = (121,-220);
+pos = (145,-220);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
 alignment = -1;
-pos = (-142,-1274);
+pos = (0,-1274);
 ref = "fatha-ar";
 },
 {
 alignment = -1;
-pos = (11,-70);
+pos = (129,-70);
 ref = "toneonedotbelow-ar";
 }
 );
-width = 232;
+width = 266;
 },
 {
 anchors = (
 {
 name = TashkilTashkilBelow;
-pos = (169,-519);
+pos = (193,-519);
 },
 {
 name = _MarkBelow;
-pos = (38,-220);
+pos = (62,-220);
 },
 {
 name = _TashkilBelow;
-pos = (121,-220);
+pos = (145,-220);
 },
 {
 name = _TashkilBelowDot;
-pos = (121,-220);
+pos = (145,-220);
 },
 {
 name = _TashkilTashkilBelow;
-pos = (121,-220);
+pos = (145,-220);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
 alignment = -1;
-pos = (-142,-1274);
+pos = (0,-1274);
 ref = "fatha-ar";
 },
 {
 alignment = -1;
-pos = (11,-70);
+pos = (129,-70);
 ref = "toneonedotbelow-ar";
 }
 );
-width = 232;
+width = 266;
 }
 );
 sortName = arM3116;

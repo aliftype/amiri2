@@ -6,15 +6,15 @@ layers = (
 anchors = (
 {
 name = _MarkBelow;
-pos = (125,-273);
+pos = (98,-273);
 },
 {
 name = _TashkilBelow;
-pos = (212,-273);
+pos = (185,-273);
 },
 {
 name = _TashkilBelowDot;
-pos = (212,-273);
+pos = (185,-273);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -22,26 +22,26 @@ shapes = (
 {
 alignment = -1;
 angle = 45;
-pos = (-314,-312);
+pos = (-341,-312);
 ref = "rhombusStopbelow-ar";
 scale = (1,0.586);
 }
 );
-width = 242;
+width = 195;
 },
 {
 anchors = (
 {
 name = _MarkBelow;
-pos = (125,-273);
+pos = (98,-273);
 },
 {
 name = _TashkilBelow;
-pos = (218,-273);
+pos = (191,-273);
 },
 {
 name = _TashkilBelowDot;
-pos = (218,-273);
+pos = (191,-273);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -49,12 +49,12 @@ shapes = (
 {
 alignment = -1;
 angle = 45;
-pos = (-314,-318);
+pos = (-341,-318);
 ref = "rhombusStopbelow-ar";
 scale = (1,0.586);
 }
 );
-width = 242;
+width = 195;
 }
 );
 script = arabic;

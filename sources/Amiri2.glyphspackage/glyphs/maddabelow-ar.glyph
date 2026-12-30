@@ -7,15 +7,15 @@ layers = (
 anchors = (
 {
 name = _MarkBelow;
-pos = (150,-312);
+pos = (160,-312);
 },
 {
 name = _TashkilBelow;
-pos = (150,-327);
+pos = (160,-327);
 },
 {
 name = _TashkilBelowDot;
-pos = (150,-327);
+pos = (160,-327);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -25,7 +25,7 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (-25,-543);
+pos = (-15,-543);
 ref = "dal-ar.fina";
 scale = (0.4,0.4);
 },
@@ -34,26 +34,26 @@ alignment = -1;
 piece = {
 Weight = 800;
 };
-pos = (164,-543);
+pos = (174,-543);
 ref = "meem-ar.init";
 scale = (0.4,0.4);
 }
 );
-width = 299;
+width = 319;
 },
 {
 anchors = (
 {
 name = _MarkBelow;
-pos = (150,-312);
+pos = (160,-312);
 },
 {
 name = _TashkilBelow;
-pos = (150,-327);
+pos = (160,-327);
 },
 {
 name = _TashkilBelowDot;
-pos = (150,-327);
+pos = (160,-327);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -63,7 +63,7 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (-25,-543);
+pos = (-15,-543);
 ref = "dal-ar.fina";
 scale = (0.4,0.4);
 },
@@ -72,12 +72,12 @@ alignment = -1;
 piece = {
 Weight = 1000;
 };
-pos = (164,-543);
+pos = (174,-543);
 ref = "meem-ar.init";
 scale = (0.4,0.4);
 }
 );
-width = 299;
+width = 319;
 }
 );
 script = arabic;

@@ -11,7 +11,7 @@ alignment = 1;
 ref = "alef-ar";
 },
 {
-pos = (13,454);
+pos = (-69,454);
 ref = "twoabove-ar";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "alef-ar";
 },
 {
-pos = (13,454);
+pos = (-69,454);
 ref = "twoabove-ar";
 }
 );

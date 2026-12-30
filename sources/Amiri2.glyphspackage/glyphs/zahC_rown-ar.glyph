@@ -10,7 +10,7 @@ shapes = (
 ref = "tahCrown-ar";
 },
 {
-pos = (559,522);
+pos = (483,522);
 ref = "dotabove-ar";
 }
 );
@@ -23,7 +23,7 @@ shapes = (
 ref = "tahCrown-ar";
 },
 {
-pos = (529,512);
+pos = (453,512);
 ref = "dotabove-ar";
 }
 );

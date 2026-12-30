@@ -5,23 +5,23 @@ layers = (
 anchors = (
 {
 name = TashkilTashkilAbove;
-pos = (156,1060);
+pos = (107,1060);
 },
 {
 name = _MarkAbove;
-pos = (156,845);
+pos = (107,845);
 },
 {
 name = _TashkilAbove;
-pos = (156,845);
+pos = (107,845);
 },
 {
 name = _TashkilAboveDot;
-pos = (156,845);
+pos = (107,845);
 },
 {
 name = _TashkilTashkilAbove;
-pos = (156,845);
+pos = (107,845);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
@@ -29,42 +29,42 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(263,878,l),
-(256,891,l),
-(130,965,l),
-(216,1006,l),
-(266,1035,l),
-(259,1048,l),
-(110,977,l),
-(59,947,l),
-(67,935,l),
-(212,849,l)
+(214,878,l),
+(207,891,l),
+(81,965,l),
+(167,1006,l),
+(217,1035,l),
+(210,1048,l),
+(61,977,l),
+(10,947,l),
+(18,935,l),
+(163,849,l)
 );
 }
 );
-width = 266;
+width = 227;
 },
 {
 anchors = (
 {
 name = TashkilTashkilAbove;
-pos = (156,1060);
+pos = (107,1060);
 },
 {
 name = _MarkAbove;
-pos = (156,845);
+pos = (107,845);
 },
 {
 name = _TashkilAbove;
-pos = (156,845);
+pos = (107,845);
 },
 {
 name = _TashkilAboveDot;
-pos = (156,845);
+pos = (107,845);
 },
 {
 name = _TashkilTashkilAbove;
-pos = (156,845);
+pos = (107,845);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
@@ -72,20 +72,20 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(273,876,l),
-(261,896,l),
-(146,964,l),
-(219,999,l),
-(276,1032,l),
-(262,1057,l),
-(107,983,l),
-(49,950,l),
-(61,929,l),
-(212,841,l)
+(224,876,l),
+(212,896,l),
+(97,964,l),
+(170,999,l),
+(227,1032,l),
+(213,1057,l),
+(58,983,l),
+(0,950,l),
+(12,929,l),
+(163,841,l)
 );
 }
 );
-width = 266;
+width = 227;
 }
 );
 sortName = arM2208;

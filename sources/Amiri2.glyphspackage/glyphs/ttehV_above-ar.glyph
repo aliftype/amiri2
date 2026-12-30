@@ -11,11 +11,11 @@ alignment = 1;
 ref = "behDotless-ar";
 },
 {
-pos = (461,327);
+pos = (315,327);
 ref = "tahabove-ar.alt";
 },
 {
-pos = (441,229);
+pos = (339,229);
 ref = "vabove-ar";
 }
 );
@@ -29,11 +29,11 @@ alignment = 1;
 ref = "behDotless-ar";
 },
 {
-pos = (461,327);
+pos = (315,327);
 ref = "tahabove-ar.alt";
 },
 {
-pos = (441,229);
+pos = (339,229);
 ref = "vabove-ar";
 }
 );

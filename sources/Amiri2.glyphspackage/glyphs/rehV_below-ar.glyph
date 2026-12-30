@@ -11,7 +11,7 @@ alignment = 1;
 ref = "reh-ar";
 },
 {
-pos = (253,73);
+pos = (151,73);
 ref = "vbelow-ar";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "reh-ar";
 },
 {
-pos = (253,73);
+pos = (151,73);
 ref = "vbelow-ar";
 }
 );

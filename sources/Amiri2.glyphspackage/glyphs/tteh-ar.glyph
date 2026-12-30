@@ -11,7 +11,7 @@ alignment = 1;
 ref = "behDotless-ar";
 },
 {
-pos = (461,327);
+pos = (315,327);
 ref = "tahabove-ar.alt";
 }
 );
@@ -25,7 +25,7 @@ alignment = 1;
 ref = "behDotless-ar";
 },
 {
-pos = (461,327);
+pos = (315,327);
 ref = "tahabove-ar.alt";
 }
 );

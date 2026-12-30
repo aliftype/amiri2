@@ -5,67 +5,67 @@ layers = (
 anchors = (
 {
 name = TashkilTashkilBelow;
-pos = (340,-614);
+pos = (220,-614);
 },
 {
 name = _MarkBelow;
-pos = (220,-327);
+pos = (100,-327);
 },
 {
 name = _TashkilBelow;
-pos = (244,-327);
+pos = (124,-327);
 },
 {
 name = _TashkilBelowDot;
-pos = (244,-327);
+pos = (124,-327);
 },
 {
 name = _TashkilTashkilBelow;
-pos = (244,-327);
+pos = (124,-327);
 }
 );
 layerId = "7FE84AD5-D318-40C5-A81A-3CDC73FF77D2";
 shapes = (
 {
 alignment = -1;
-pos = (6,-1489);
+pos = (0,-1489);
 ref = "fathatanCurly-ar";
 }
 );
-width = 366;
+width = 256;
 },
 {
 anchors = (
 {
 name = TashkilTashkilBelow;
-pos = (340,-614);
+pos = (220,-614);
 },
 {
 name = _MarkBelow;
-pos = (220,-327);
+pos = (100,-327);
 },
 {
 name = _TashkilBelow;
-pos = (244,-327);
+pos = (124,-327);
 },
 {
 name = _TashkilBelowDot;
-pos = (244,-327);
+pos = (124,-327);
 },
 {
 name = _TashkilTashkilBelow;
-pos = (244,-327);
+pos = (124,-327);
 }
 );
 layerId = "037FF2D3-C03F-44B0-90AB-89AFD43EFA27";
 shapes = (
 {
 alignment = -1;
-pos = (6,-1489);
+pos = (0,-1489);
 ref = "fathatanCurly-ar";
 }
 );
-width = 366;
+width = 256;
 }
 );
 sortName = arM3128;

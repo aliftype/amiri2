@@ -32,7 +32,7 @@ ref = "kashida-ar.2";
 {
 alignment = -1;
 angle = 78;
-pos = (193,26);
+pos = (190.921,16.219);
 ref = "stroke-ar";
 }
 );
@@ -69,7 +69,7 @@ ref = "kashida-ar.2";
 {
 alignment = -1;
 angle = 78;
-pos = (195,45);
+pos = (192.921,35.219);
 ref = "stroke-ar";
 }
 );

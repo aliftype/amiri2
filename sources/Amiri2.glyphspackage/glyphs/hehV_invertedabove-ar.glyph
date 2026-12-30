@@ -12,7 +12,7 @@ ref = "hehDoachashmee-ar";
 },
 {
 anchor = VAbove;
-pos = (368,-37);
+pos = (273,-37);
 ref = "vinvertedabove-ar";
 }
 );
@@ -26,7 +26,7 @@ alignment = 1;
 ref = "hehDoachashmee-ar";
 },
 {
-pos = (366,337);
+pos = (271,337);
 ref = "vinvertedabove-ar";
 }
 );
