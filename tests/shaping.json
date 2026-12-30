@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "256c09def1749cb184d4b39dcc87d32239656988"
+    "Amiri2.ttf": "d8e34bbb71cb6dad2f2f671bf03750b3d3a634c5"
   },
   "tests": [
     {
@@ -30692,6 +30692,35 @@
     },
     {
       "only": "Amiri2.ttf",
+      "input": "نَ࣌",
+      "expectation": "sahabove-ar=0+0|fatha-ar=0@-2,0+0|dotabove-ar=0@269,484+0|noon-ar.isol=0+572"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "نَ࣌",
+      "expectation": "sahabove-ar=0+0|fatha-ar=0@-2,0+0|dotabove-ar=0@269,484+0|noon-ar.isol=0+572",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "نَ࣌",
+      "expectation": "sahabove-ar=0+0|fatha-ar=0@-2,0+0|dotabove-ar=0@269,484+0|noon-ar.isol=0+572",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "نَ࣌",
+      "expectation": "sahabove-ar=0+0|fatha-ar=0@-2,0+0|dotabove-ar=0@269,484+0|noon-ar.isol=0+572",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
       "input": "◌̅",
       "expectation": "overlinecomb=0+0|dottedCircle=0+679"
     },
@@ -32484,6 +32513,35 @@
       "only": "Amiri2.ttf",
       "input": "◌࣋",
       "expectation": "yehbarreeTwobelowabove-ar=0@185,-210+0|dottedCircle=0+679",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "◌࣌",
+      "expectation": "sahabove-ar=0@133,-679+0|dottedCircle=0+679"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "◌࣌",
+      "expectation": "sahabove-ar=0@133,-679+0|dottedCircle=0+679",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "◌࣌",
+      "expectation": "sahabove-ar=0@133,-679+0|dottedCircle=0+679",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "◌࣌",
+      "expectation": "sahabove-ar=0@133,-679+0|dottedCircle=0+679",
       "variations": {
         "wght": 700.0
       }
