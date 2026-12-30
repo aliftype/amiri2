@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "b78e702a8eee2bdf817d3ec3a26af472bbdc3b25"
+    "Amiri2.ttf": "fb6540e887ba3f762a413aa9873407994cf16997"
   },
   "tests": [
     {
@@ -30895,6 +30895,35 @@
     },
     {
       "only": "Amiri2.ttf",
+      "input": "تࢗࢴࢗس",
+      "expectation": "seen-ar.fina=4+1079|pepet-ar=2@124,0+0|dotbelow-ar=2@295,-166+0|kaf-ar.medi=2+588|pepet-ar=0@-3,0+0|twodotshorizontalabove-ar=0@7,432+0|beh-ar.init.wide=0+312"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "تࢗࢴࢗس",
+      "expectation": "seen-ar.fina=4+1079|pepet-ar=2@124,0+0|dotbelow-ar=2@295,-166+0|kaf-ar.medi=2+588|pepet-ar=0@-3,0+0|twodotshorizontalabove-ar=0@7,432+0|beh-ar.init.wide=0+312",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "تࢗࢴࢗس",
+      "expectation": "seen-ar.fina=4+1079|pepet-ar=2@124,0+0|dotbelow-ar=2@295,-166+0|kaf-ar.medi=2+588|pepet-ar=0@-3,0+0|twodotshorizontalabove-ar=0@7,432+0|beh-ar.init.wide=0+312",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "تࢗࢴࢗس",
+      "expectation": "seen-ar.fina=4+1079|pepet-ar=2@124,0+0|dotbelow-ar=2@295,-166+0|kaf-ar.medi=2+588|pepet-ar=0@-3,0+0|twodotshorizontalabove-ar=0@7,432+0|beh-ar.init.wide=0+312",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
       "input": "◌̅",
       "expectation": "overlinecomb=0+0|dottedCircle=0+679"
     },
@@ -32426,6 +32455,35 @@
       "only": "Amiri2.ttf",
       "input": "◌ۭ",
       "expectation": "meembelow-ar=0@249,63+0|dottedCircle=0+679",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "◌ࢗ",
+      "expectation": "pepet-ar=0@191,-210+0|dottedCircle=0+679"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "◌ࢗ",
+      "expectation": "pepet-ar=0@191,-210+0|dottedCircle=0+679",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "◌ࢗ",
+      "expectation": "pepet-ar=0@191,-210+0|dottedCircle=0+679",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "◌ࢗ",
+      "expectation": "pepet-ar=0@191,-210+0|dottedCircle=0+679",
       "variations": {
         "wght": 700.0
       }
