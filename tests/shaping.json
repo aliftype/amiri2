@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "fb6540e887ba3f762a413aa9873407994cf16997"
+    "Amiri2.ttf": "e5388c0a3bf172423ae0d13f54a1f71e2069762e"
   },
   "tests": [
     {
@@ -30316,12 +30316,12 @@
     {
       "only": "Amiri2.ttf",
       "input": "ࢭب",
-      "expectation": "dotbelow-ar=1@412,-263+0|beh-ar.isol=1+926|aleflow-ar.isol=0+200"
+      "expectation": "dotbelow-ar=1@412,-263+0|beh-ar.isol=1+926|aleflow-ar=0+200"
     },
     {
       "only": "Amiri2.ttf",
       "input": "ࢭب",
-      "expectation": "dotbelow-ar=1@412,-263+0|beh-ar.isol=1+926|aleflow-ar.isol=0+200",
+      "expectation": "dotbelow-ar=1@412,-263+0|beh-ar.isol=1+926|aleflow-ar=0+200",
       "variations": {
         "wght": 500.0
       }
@@ -30329,7 +30329,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ࢭب",
-      "expectation": "dotbelow-ar=1@412,-263+0|beh-ar.isol=1+926|aleflow-ar.isol=0+200",
+      "expectation": "dotbelow-ar=1@412,-263+0|beh-ar.isol=1+926|aleflow-ar=0+200",
       "variations": {
         "wght": 600.0
       }
@@ -30337,7 +30337,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ࢭب",
-      "expectation": "dotbelow-ar=1@412,-263+0|beh-ar.isol=1+926|aleflow-ar.isol=0+200",
+      "expectation": "dotbelow-ar=1@412,-263+0|beh-ar.isol=1+926|aleflow-ar=0+200",
       "variations": {
         "wght": 700.0
       }
@@ -30345,12 +30345,12 @@
     {
       "only": "Amiri2.ttf",
       "input": "ࢭه",
-      "expectation": "heh-ar.isol=1+369|aleflow-ar.isol=0+200"
+      "expectation": "heh-ar.isol=1+369|aleflow-ar=0+200"
     },
     {
       "only": "Amiri2.ttf",
       "input": "ࢭه",
-      "expectation": "heh-ar.isol=1+369|aleflow-ar.isol=0+200",
+      "expectation": "heh-ar.isol=1+369|aleflow-ar=0+200",
       "variations": {
         "wght": 500.0
       }
@@ -30358,7 +30358,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ࢭه",
-      "expectation": "heh-ar.isol=1+369|aleflow-ar.isol=0+200",
+      "expectation": "heh-ar.isol=1+369|aleflow-ar=0+200",
       "variations": {
         "wght": 600.0
       }
@@ -30366,7 +30366,7 @@
     {
       "only": "Amiri2.ttf",
       "input": "ࢭه",
-      "expectation": "heh-ar.isol=1+369|aleflow-ar.isol=0+200",
+      "expectation": "heh-ar.isol=1+369|aleflow-ar=0+200",
       "variations": {
         "wght": 700.0
       }
