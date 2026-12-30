@@ -2,7 +2,7 @@
   "harfbuzz": "15.0.0",
   "uharfbuzz": "0.57.0",
   "fonts": {
-    "Amiri2.ttf": "e5388c0a3bf172423ae0d13f54a1f71e2069762e"
+    "Amiri2.ttf": "34a61923241ed14bc28eb7fef7fa3bc922d7a0eb"
   },
   "tests": [
     {
@@ -30367,6 +30367,35 @@
       "only": "Amiri2.ttf",
       "input": "ࢭه",
       "expectation": "heh-ar.isol=1+369|aleflow-ar=0+200",
+      "variations": {
+        "wght": 700.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "𐻅ه",
+      "expectation": "heh-ar.isol=1+369|yehbarreeTwobelowSmall-ar=0+407"
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "𐻅ه",
+      "expectation": "heh-ar.isol=1+369|yehbarreeTwobelowSmall-ar=0+407",
+      "variations": {
+        "wght": 500.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "𐻅ه",
+      "expectation": "heh-ar.isol=1+369|yehbarreeTwobelowSmall-ar=0+407",
+      "variations": {
+        "wght": 600.0
+      }
+    },
+    {
+      "only": "Amiri2.ttf",
+      "input": "𐻅ه",
+      "expectation": "heh-ar.isol=1+369|yehbarreeTwobelowSmall-ar=0+407",
       "variations": {
         "wght": 700.0
       }
