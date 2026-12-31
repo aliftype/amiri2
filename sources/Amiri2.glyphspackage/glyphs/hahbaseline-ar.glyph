@@ -1,5 +1,6 @@
 {
 category = Letter;
+color = 4;
 direction = RTL;
 glyphname = "hahbaseline-ar";
 layers = (

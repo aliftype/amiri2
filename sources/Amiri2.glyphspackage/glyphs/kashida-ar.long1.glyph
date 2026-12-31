@@ -1,4 +1,5 @@
 {
+color = 2;
 glyphname = "kashida-ar.long1";
 layers = (
 {
@@ -56,4 +57,5 @@ nodes = (
 width = 292;
 }
 );
+sortName = ar2763.8;
 }

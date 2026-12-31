@@ -1,4 +1,5 @@
 {
+color = (100,37,68,255);
 glyphname = "beh-ar.init.thin";
 layers = (
 {
@@ -314,4 +315,5 @@ nodes = (
 width = 285;
 }
 );
+sortName = ar12766;
 }

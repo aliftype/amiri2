@@ -1,4 +1,5 @@
 {
+color = (175,64,120,255);
 glyphname = "beh-ar.medi.thin";
 layers = (
 {
@@ -77,4 +78,5 @@ width = 371;
 }
 );
 metricWidth = "=kashida-ar.2";
+sortName = ar12765;
 }
