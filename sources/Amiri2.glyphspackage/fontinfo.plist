@@ -3790,6 +3790,13 @@ lookup kern_2 {
 	pos @Raa_2 @side2_4 <-195 0 -195 0>;
 } kern_2;
 
+# The ring at the end of the waw tail needs more space.
+lookup kern_12 {
+	lookupflag 0;
+
+	pos [waw-ar.fina waw-ar.fina.LamWawFina waw-ar.isol] <40 0 40 0> ring-ar.below;
+} kern_12;
+
 # the dots of teh marbuta are very close to exclamation mark
 lookup kern_8 {
 	lookupflag UseMarkFilteringSet [twodotshorizontalabove-ar];

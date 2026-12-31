@@ -29,7 +29,7 @@ pos = (197,377);
 },
 {
 name = RingBelow;
-pos = (123,-63);
+pos = (-24,-58);
 },
 {
 name = Stroke;
@@ -170,7 +170,7 @@ pos = (197,377);
 },
 {
 name = RingBelow;
-pos = (123,-63);
+pos = (-24,-58);
 },
 {
 name = Stroke;

@@ -12,7 +12,7 @@ alignment = 1;
 ref = "waw-ar";
 },
 {
-pos = (44,-10);
+pos = (-113,-23);
 ref = "ring-ar.below";
 }
 );
@@ -26,7 +26,7 @@ alignment = 1;
 ref = "waw-ar";
 },
 {
-pos = (44,-10);
+pos = (-113,-23);
 ref = "ring-ar.below";
 }
 );
